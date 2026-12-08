@@ -1,0 +1,121 @@
+{
+  "repository": "https://github.com/geniusdapeng-collab/WorkLoom-video-edit",
+  "commit": "a544ab8b068790bfb14b7977efc81b33897fc9de",
+  "tree": "2f1a5835d4363496efd692fd4434506e28254e70",
+  "verifiedAt": "2026-11-08T14:45:00.000000+00:00",
+  "license": "Apache-2.0; vendored components retain their own licenses and required authorization gates",
+  "integration": "complete-contained-edit-runtime",
+  "codeCopied": true,
+  "engineRoot": "engines/video-edit",
+  "sourceFileCount": 3650,
+  "sourceBytes": 336706560,
+  "snapshot": "upstreams/workloom-video-edit.snapshot.json",
+  "snapshotSha256": "6ac944273583cc684ab008d3e29faf8c12cca03f7b11dc09ca2361d7e03f83ad",
+  "capabilityCatalog": "engines/video-edit/pengmanager-capabilities.json",
+  "capabilities": [
+    "ai-video-generation",
+    "ai-video-editing",
+    "ai-talking-head-explainer",
+    "all-bundled-roles-skills-tools",
+    "graphics-compositor",
+    "whiteboard",
+    "model-routing-authorization-budget-recovery",
+    "post-production-delivery"
+  ],
+  "validationStatus": "complete-byte-inventory-of-current-upstream-plus-reviewed-host-integration",
+  "targetOwnedFileCount": 112,
+  "sourceOverlayCount": 190,
+  "pendingAfterV1": [],
+  "assetOverlays": [],
+  "compatibilityOverlays": [],
+  "targetAdaptationOverlays": [
+    {
+      "id": "pengmanager-host-integration",
+      "receipt": "upstreams/pengmanager-host-integration.target-overlay.json",
+      "receiptSha256": "1da4470effd276584b2cabaed6283b1020fc5efa911fd4eda636b2255b9f4f3b",
+      "scope": "Post-rebind PengManager host integration: process-only model configuration, marketing fact and product visual authority, host-bound portraits, local runtime/capability entrypoints, PengManager tools and tests.",
+      "upstreamUpgradeClaimed": true,
+      "wholeEngineUpgradeClaimed": true
+    },
+    {
+      "id": "project-wardrobe-override",
+      "receipt": "upstreams/project-wardrobe-override.target-overlay.json",
+      "receiptSha256": "afabf482daced135bd4acfbfc5fd2316d80e59f4b794f0431d1a6d92859e2d2f",
+      "scope": "Owner-authorized project wardrobe overrides registered with id, version and approval; preserve the canonical default wardrobe unless explicitly selected.",
+      "upstreamUpgradeClaimed": false,
+      "wholeEngineUpgradeClaimed": false
+    },
+    {
+      "id": "prompt-fusion-dialogue-free",
+      "receipt": "upstreams/prompt-fusion-dialogue-free.target-overlay.json",
+      "receiptSha256": "cfac66f860573ecce9117bc2380c0ac5cab5ef5e71b0a00d6f600ceec7935dbc",
+      "scope": "Do not fabricate a dialogue placeholder for explicitly dialogue-free or textless shots and therefore do not mark those shots degraded.",
+      "upstreamUpgradeClaimed": false,
+      "wholeEngineUpgradeClaimed": false
+    },
+    {
+      "id": "risk-array-capacity",
+      "receipt": "upstreams/risk-array-capacity.target-overlay.json",
+      "receiptSha256": "f73a3b3a95aecd0fc016dab1704fcc620d7892ff080393dfa6a5f0088247059c",
+      "scope": "Align RiskAssessor business constraints and mitigation suggestions with the same 1-5 bounded capacity as technical risks, preserving strict schema validation and bounded retry feedback.",
+      "upstreamUpgradeClaimed": false,
+      "wholeEngineUpgradeClaimed": false
+    },
+    {
+      "id": "manual-bridge-and-marketing-resume",
+      "receipt": "upstreams/manual-bridge-and-marketing-resume.target-overlay.json",
+      "receiptSha256": "45695efe51bd762d46f8b277df6cc38fc5f9d155f0a5e99cc6bb360475b1e6e4",
+      "scope": "Marketing resume carries current metadata, and the video guide requires a byte-bound, schema-validated, disclosed manual bridge only after three failures of the same subtask.",
+      "upstreamUpgradeClaimed": false,
+      "wholeEngineUpgradeClaimed": false
+    },
+    {
+      "id": "review-transport-timeout",
+      "receipt": "upstreams/review-transport-timeout.target-overlay.json",
+      "receiptSha256": "adfb248c073aa870d6fa10568f77a4e50594b01d3717bdb0f581096437c9cef9",
+      "scope": "Long complete model reviews use bounded native HTTP so the undici 300-second body timeout cannot terminate a response inside the documented 600-second producer-review budget.",
+      "upstreamUpgradeClaimed": false,
+      "wholeEngineUpgradeClaimed": false
+    },
+    {
+      "id": "manual-bridge-runtime",
+      "receipt": "upstreams/manual-bridge-runtime.target-overlay.json",
+      "receiptSha256": "56be6baf142f1aa74d0a8ce4f09c497f013f878f1ff6c15d9ee04b88609505aa",
+      "scope": "Runtime enforcement for the three-failure manual bridge, archive evidence and downstream acceptance, zero-side-effect limits, CLI/MCP capabilities, AI guidance and final delivery disclosure.",
+      "upstreamUpgradeClaimed": false,
+      "wholeEngineUpgradeClaimed": false
+    },
+    {
+      "id": "prd-production-disambiguation",
+      "receipt": "upstreams/prd-production-disambiguation.target-overlay.json",
+      "receiptSha256": "e93cb85bc002cb6e7a41a62a5bf20cdbadf8e734ef5f668e8fd545fe99f9cfcd",
+      "scope": "PRD separates final-master/content timing, removes model-authored tag annotations, renders shot-level policy tags, product claim and rights plans, disambiguates subtitles, and carries content duration into script/production projection.",
+      "upstreamUpgradeClaimed": false,
+      "wholeEngineUpgradeClaimed": false
+    },
+    {
+      "id": "requirement-duration-and-visual-authority",
+      "receipt": "upstreams/requirement-duration-and-visual-authority.target-overlay.json",
+      "receiptSha256": "bb0b1efa002afefd391b6098f661ebf475f2a109340adfbb5f83a4a5ddc28948",
+      "scope": "G3 derives content duration behind a silent cover, rejects invented product parts while allowing negative omission constraints, uses the selected project wardrobe, and carries image-rights and subtitle timing into review.",
+      "upstreamUpgradeClaimed": false,
+      "wholeEngineUpgradeClaimed": false
+    },
+    {
+      "id": "marketing-evidence-and-risk-feedback",
+      "receipt": "upstreams/marketing-evidence-and-risk-feedback.target-overlay.json",
+      "receiptSha256": "9d394a165cc4a0a82e5fc511e72216fb8cebece0f6d3ded7d6ecec6ce65b07b3",
+      "scope": "G1 preserves complete source evidence and uses the model token budget; G3 and PRD policy tags use product, cast, actions and approved claims from the current contract rather than a fixed film; model-authored tag annotations are removed; discovery deadlines cancel live requests; subtitle timing/style, cover rights, competitor isolation and character presentation boundaries are deterministic; unknown evidence and structures fail closed.",
+      "upstreamUpgradeClaimed": false,
+      "wholeEngineUpgradeClaimed": false
+    },
+    {
+      "id": "yaoayi-article-visual-preflight",
+      "receipt": "upstreams/yaoayi-article-visual-preflight.target-overlay.json",
+      "receiptSha256": "e738436e9bb4fcc6a1e843b9e660d0f37f2ec4237e03a0937b621712a92439b9",
+      "scope": "Yao Ayi article illustration preparation: a trusted host can record independent model-backed review of the exact local compositor recipe and open-license asset before low-risk composition. Hard blocks and final delivery authorizations are retained.",
+      "upstreamUpgradeClaimed": false,
+      "wholeEngineUpgradeClaimed": false
+    }
+  ]
+}

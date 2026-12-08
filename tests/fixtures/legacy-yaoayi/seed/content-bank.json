@@ -1,0 +1,3482 @@
+[
+  {
+    "id": "C001",
+    "track": "沂蒙山风物",
+    "theme": "首批内容总纲",
+    "title": "沂蒙山特产不是一张清单，是一村一季的来处",
+    "hook": "从鲜果到干果，从畜禽到粮油，名字越多，越不能省掉来处。",
+    "thesis": "用第一人称图文说明首批内容只做分类与事实核验，不把品类清单写成实时库存、价格或供应承诺。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "关心沂蒙山风土人情和山货来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "沂蒙山",
+      "风土人情",
+      "山货",
+      "姚阿姨"
+    ],
+    "interactionQuestion": "你最想先听哪一件沂蒙山物产的来处？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "品类清单不代表实时在售、库存、价格或供应能力",
+    "state": "待立项"
+  },
+  {
+    "id": "C002",
+    "track": "鲜果风物",
+    "theme": "蒙阴蜜桃",
+    "title": "我在小院里怎么讲蒙阴蜜桃",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清蒙阴蜜桃的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙阴蜜桃",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴蜜桃，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C003",
+    "track": "鲜果风物",
+    "theme": "蒙阴蜜桃",
+    "title": "蒙阴蜜桃先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录蒙阴蜜桃，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙阴蜜桃",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴蜜桃，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C004",
+    "track": "鲜果风物",
+    "theme": "蒙阴蜜桃",
+    "title": "客人问“蒙阴蜜桃有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲蒙阴蜜桃的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙阴蜜桃",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴蜜桃，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C005",
+    "track": "鲜果风物",
+    "theme": "蒙阴蜜桃",
+    "title": "一张手写卡片怎么讲清蒙阴蜜桃",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示蒙阴蜜桃五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙阴蜜桃",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴蜜桃，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C006",
+    "track": "鲜果风物",
+    "theme": "蒙阴蜜桃",
+    "title": "蒙阴蜜桃的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲蒙阴蜜桃的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙阴蜜桃",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴蜜桃，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C007",
+    "track": "鲜果风物",
+    "theme": "蒙阴蜜桃",
+    "title": "蒙阴蜜桃背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与蒙阴蜜桃有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙阴蜜桃",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴蜜桃，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C008",
+    "track": "鲜果风物",
+    "theme": "蒙阴蜜桃",
+    "title": "外地人第一次认识蒙阴蜜桃，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍蒙阴蜜桃，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙阴蜜桃",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴蜜桃，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C009",
+    "track": "鲜果风物",
+    "theme": "蒙阴苹果",
+    "title": "我在小院里怎么讲蒙阴苹果",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清蒙阴苹果的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙阴苹果",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴苹果，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C010",
+    "track": "鲜果风物",
+    "theme": "蒙阴苹果",
+    "title": "蒙阴苹果先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录蒙阴苹果，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙阴苹果",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴苹果，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C011",
+    "track": "鲜果风物",
+    "theme": "蒙阴苹果",
+    "title": "客人问“蒙阴苹果有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲蒙阴苹果的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙阴苹果",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴苹果，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C012",
+    "track": "鲜果风物",
+    "theme": "蒙阴苹果",
+    "title": "一张手写卡片怎么讲清蒙阴苹果",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示蒙阴苹果五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙阴苹果",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴苹果，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C013",
+    "track": "鲜果风物",
+    "theme": "蒙阴苹果",
+    "title": "蒙阴苹果的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲蒙阴苹果的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙阴苹果",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴苹果，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C014",
+    "track": "鲜果风物",
+    "theme": "蒙阴苹果",
+    "title": "蒙阴苹果背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与蒙阴苹果有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙阴苹果",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴苹果，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C015",
+    "track": "鲜果风物",
+    "theme": "蒙阴苹果",
+    "title": "外地人第一次认识蒙阴苹果，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍蒙阴苹果，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙阴苹果",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于蒙阴苹果，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C016",
+    "track": "鲜果风物",
+    "theme": "天宝黄梨",
+    "title": "我在小院里怎么讲天宝黄梨",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清天宝黄梨的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "天宝黄梨",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于天宝黄梨，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C017",
+    "track": "鲜果风物",
+    "theme": "天宝黄梨",
+    "title": "天宝黄梨先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录天宝黄梨，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "天宝黄梨",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于天宝黄梨，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C018",
+    "track": "鲜果风物",
+    "theme": "天宝黄梨",
+    "title": "客人问“天宝黄梨有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲天宝黄梨的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "天宝黄梨",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于天宝黄梨，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C019",
+    "track": "鲜果风物",
+    "theme": "天宝黄梨",
+    "title": "一张手写卡片怎么讲清天宝黄梨",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示天宝黄梨五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "天宝黄梨",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于天宝黄梨，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C020",
+    "track": "鲜果风物",
+    "theme": "天宝黄梨",
+    "title": "天宝黄梨的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲天宝黄梨的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "天宝黄梨",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于天宝黄梨，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C021",
+    "track": "鲜果风物",
+    "theme": "天宝黄梨",
+    "title": "天宝黄梨背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与天宝黄梨有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "天宝黄梨",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于天宝黄梨，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C022",
+    "track": "鲜果风物",
+    "theme": "天宝黄梨",
+    "title": "外地人第一次认识天宝黄梨，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍天宝黄梨，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "天宝黄梨",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于天宝黄梨，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C023",
+    "track": "鲜果风物",
+    "theme": "费县山楂",
+    "title": "我在小院里怎么讲费县山楂",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清费县山楂的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "费县山楂",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于费县山楂，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C024",
+    "track": "鲜果风物",
+    "theme": "费县山楂",
+    "title": "费县山楂先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录费县山楂，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "费县山楂",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于费县山楂，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C025",
+    "track": "鲜果风物",
+    "theme": "费县山楂",
+    "title": "客人问“费县山楂有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲费县山楂的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "费县山楂",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于费县山楂，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C026",
+    "track": "鲜果风物",
+    "theme": "费县山楂",
+    "title": "一张手写卡片怎么讲清费县山楂",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示费县山楂五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "费县山楂",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于费县山楂，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C027",
+    "track": "鲜果风物",
+    "theme": "费县山楂",
+    "title": "费县山楂的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲费县山楂的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "费县山楂",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于费县山楂，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C028",
+    "track": "鲜果风物",
+    "theme": "费县山楂",
+    "title": "费县山楂背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与费县山楂有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "费县山楂",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于费县山楂，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C029",
+    "track": "鲜果风物",
+    "theme": "费县山楂",
+    "title": "外地人第一次认识费县山楂，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍费县山楂，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "费县山楂",
+      "沂蒙山",
+      "姚阿姨",
+      "鲜果"
+    ],
+    "interactionQuestion": "关于费县山楂，你最想先问来处、吃法还是时令？",
+    "priority": "P0",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C030",
+    "track": "畜禽风物",
+    "theme": "蒙山黑山羊",
+    "title": "我在小院里怎么讲蒙山黑山羊",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清蒙山黑山羊的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙山黑山羊",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山黑山羊，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C031",
+    "track": "畜禽风物",
+    "theme": "蒙山黑山羊",
+    "title": "蒙山黑山羊先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录蒙山黑山羊，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙山黑山羊",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山黑山羊，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C032",
+    "track": "畜禽风物",
+    "theme": "蒙山黑山羊",
+    "title": "客人问“蒙山黑山羊有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲蒙山黑山羊的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山黑山羊",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山黑山羊，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C033",
+    "track": "畜禽风物",
+    "theme": "蒙山黑山羊",
+    "title": "一张手写卡片怎么讲清蒙山黑山羊",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示蒙山黑山羊五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山黑山羊",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山黑山羊，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C034",
+    "track": "畜禽风物",
+    "theme": "蒙山黑山羊",
+    "title": "蒙山黑山羊的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲蒙山黑山羊的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山黑山羊",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山黑山羊，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C035",
+    "track": "畜禽风物",
+    "theme": "蒙山黑山羊",
+    "title": "蒙山黑山羊背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与蒙山黑山羊有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙山黑山羊",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山黑山羊，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C036",
+    "track": "畜禽风物",
+    "theme": "蒙山黑山羊",
+    "title": "外地人第一次认识蒙山黑山羊，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍蒙山黑山羊，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙山黑山羊",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山黑山羊，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C037",
+    "track": "畜禽风物",
+    "theme": "沂蒙黑猪",
+    "title": "我在小院里怎么讲沂蒙黑猪",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清沂蒙黑猪的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "沂蒙黑猪",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于沂蒙黑猪，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C038",
+    "track": "畜禽风物",
+    "theme": "沂蒙黑猪",
+    "title": "沂蒙黑猪先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录沂蒙黑猪，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "沂蒙黑猪",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于沂蒙黑猪，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C039",
+    "track": "畜禽风物",
+    "theme": "沂蒙黑猪",
+    "title": "客人问“沂蒙黑猪有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲沂蒙黑猪的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙黑猪",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于沂蒙黑猪，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C040",
+    "track": "畜禽风物",
+    "theme": "沂蒙黑猪",
+    "title": "一张手写卡片怎么讲清沂蒙黑猪",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示沂蒙黑猪五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙黑猪",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于沂蒙黑猪，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C041",
+    "track": "畜禽风物",
+    "theme": "沂蒙黑猪",
+    "title": "沂蒙黑猪的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲沂蒙黑猪的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙黑猪",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于沂蒙黑猪，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C042",
+    "track": "畜禽风物",
+    "theme": "沂蒙黑猪",
+    "title": "沂蒙黑猪背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与沂蒙黑猪有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "沂蒙黑猪",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于沂蒙黑猪，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C043",
+    "track": "畜禽风物",
+    "theme": "沂蒙黑猪",
+    "title": "外地人第一次认识沂蒙黑猪，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍沂蒙黑猪，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "沂蒙黑猪",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于沂蒙黑猪，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C044",
+    "track": "畜禽风物",
+    "theme": "蒙山草鸡蛋",
+    "title": "我在小院里怎么讲蒙山草鸡蛋",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清蒙山草鸡蛋的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙山草鸡蛋",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山草鸡蛋，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C045",
+    "track": "畜禽风物",
+    "theme": "蒙山草鸡蛋",
+    "title": "蒙山草鸡蛋先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录蒙山草鸡蛋，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙山草鸡蛋",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山草鸡蛋，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C046",
+    "track": "畜禽风物",
+    "theme": "蒙山草鸡蛋",
+    "title": "客人问“蒙山草鸡蛋有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲蒙山草鸡蛋的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山草鸡蛋",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山草鸡蛋，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C047",
+    "track": "畜禽风物",
+    "theme": "蒙山草鸡蛋",
+    "title": "一张手写卡片怎么讲清蒙山草鸡蛋",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示蒙山草鸡蛋五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山草鸡蛋",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山草鸡蛋，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C048",
+    "track": "畜禽风物",
+    "theme": "蒙山草鸡蛋",
+    "title": "蒙山草鸡蛋的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲蒙山草鸡蛋的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山草鸡蛋",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山草鸡蛋，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C049",
+    "track": "畜禽风物",
+    "theme": "蒙山草鸡蛋",
+    "title": "蒙山草鸡蛋背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与蒙山草鸡蛋有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙山草鸡蛋",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山草鸡蛋，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C050",
+    "track": "畜禽风物",
+    "theme": "蒙山草鸡蛋",
+    "title": "外地人第一次认识蒙山草鸡蛋，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍蒙山草鸡蛋，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙山草鸡蛋",
+      "沂蒙山",
+      "姚阿姨",
+      "畜禽"
+    ],
+    "interactionQuestion": "关于蒙山草鸡蛋，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C051",
+    "track": "干果风物",
+    "theme": "蒙山板栗",
+    "title": "我在小院里怎么讲蒙山板栗",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清蒙山板栗的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙山板栗",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于蒙山板栗，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C052",
+    "track": "干果风物",
+    "theme": "蒙山板栗",
+    "title": "蒙山板栗先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录蒙山板栗，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙山板栗",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于蒙山板栗，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C053",
+    "track": "干果风物",
+    "theme": "蒙山板栗",
+    "title": "客人问“蒙山板栗有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲蒙山板栗的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山板栗",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于蒙山板栗，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C054",
+    "track": "干果风物",
+    "theme": "蒙山板栗",
+    "title": "一张手写卡片怎么讲清蒙山板栗",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示蒙山板栗五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山板栗",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于蒙山板栗，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C055",
+    "track": "干果风物",
+    "theme": "蒙山板栗",
+    "title": "蒙山板栗的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲蒙山板栗的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山板栗",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于蒙山板栗，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C056",
+    "track": "干果风物",
+    "theme": "蒙山板栗",
+    "title": "蒙山板栗背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与蒙山板栗有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙山板栗",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于蒙山板栗，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C057",
+    "track": "干果风物",
+    "theme": "蒙山板栗",
+    "title": "外地人第一次认识蒙山板栗，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍蒙山板栗，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙山板栗",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于蒙山板栗，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C058",
+    "track": "干果风物",
+    "theme": "费县核桃",
+    "title": "我在小院里怎么讲费县核桃",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清费县核桃的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "费县核桃",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于费县核桃，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C059",
+    "track": "干果风物",
+    "theme": "费县核桃",
+    "title": "费县核桃先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录费县核桃，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "费县核桃",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于费县核桃，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C060",
+    "track": "干果风物",
+    "theme": "费县核桃",
+    "title": "客人问“费县核桃有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲费县核桃的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "费县核桃",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于费县核桃，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C061",
+    "track": "干果风物",
+    "theme": "费县核桃",
+    "title": "一张手写卡片怎么讲清费县核桃",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示费县核桃五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "费县核桃",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于费县核桃，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C062",
+    "track": "干果风物",
+    "theme": "费县核桃",
+    "title": "费县核桃的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲费县核桃的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "费县核桃",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于费县核桃，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C063",
+    "track": "干果风物",
+    "theme": "费县核桃",
+    "title": "费县核桃背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与费县核桃有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "费县核桃",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于费县核桃，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C064",
+    "track": "干果风物",
+    "theme": "费县核桃",
+    "title": "外地人第一次认识费县核桃，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍费县核桃，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "费县核桃",
+      "沂蒙山",
+      "姚阿姨",
+      "干果"
+    ],
+    "interactionQuestion": "关于费县核桃，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C065",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山松菇",
+    "title": "我在小院里怎么讲蒙山松菇",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清蒙山松菇的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙山松菇",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山松菇，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C066",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山松菇",
+    "title": "蒙山松菇先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录蒙山松菇，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙山松菇",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山松菇，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C067",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山松菇",
+    "title": "客人问“蒙山松菇有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲蒙山松菇的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山松菇",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山松菇，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C068",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山松菇",
+    "title": "一张手写卡片怎么讲清蒙山松菇",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示蒙山松菇五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山松菇",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山松菇，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C069",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山松菇",
+    "title": "蒙山松菇的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲蒙山松菇的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山松菇",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山松菇，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C070",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山松菇",
+    "title": "蒙山松菇背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与蒙山松菇有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙山松菇",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山松菇，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C071",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山松菇",
+    "title": "外地人第一次认识蒙山松菇，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍蒙山松菇，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙山松菇",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山松菇，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C072",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山全蝎",
+    "title": "我在小院里怎么讲蒙山全蝎",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清蒙山全蝎的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙山全蝎",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山全蝎，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C073",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山全蝎",
+    "title": "蒙山全蝎先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录蒙山全蝎，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "蒙山全蝎",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山全蝎，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C074",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山全蝎",
+    "title": "客人问“蒙山全蝎有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲蒙山全蝎的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山全蝎",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山全蝎，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C075",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山全蝎",
+    "title": "一张手写卡片怎么讲清蒙山全蝎",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示蒙山全蝎五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山全蝎",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山全蝎，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C076",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山全蝎",
+    "title": "蒙山全蝎的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲蒙山全蝎的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "蒙山全蝎",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山全蝎，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C077",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山全蝎",
+    "title": "蒙山全蝎背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与蒙山全蝎有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙山全蝎",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山全蝎，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C078",
+    "track": "菌菇山珍风物",
+    "theme": "蒙山全蝎",
+    "title": "外地人第一次认识蒙山全蝎，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍蒙山全蝎，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "蒙山全蝎",
+      "沂蒙山",
+      "姚阿姨",
+      "菌菇山珍"
+    ],
+    "interactionQuestion": "关于蒙山全蝎，你最想先问来处、吃法还是时令？",
+    "priority": "P1",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C079",
+    "track": "粮油风物",
+    "theme": "沂蒙花生油",
+    "title": "我在小院里怎么讲沂蒙花生油",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清沂蒙花生油的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "沂蒙花生油",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于沂蒙花生油，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C080",
+    "track": "粮油风物",
+    "theme": "沂蒙花生油",
+    "title": "沂蒙花生油先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录沂蒙花生油，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "沂蒙花生油",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于沂蒙花生油，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C081",
+    "track": "粮油风物",
+    "theme": "沂蒙花生油",
+    "title": "客人问“沂蒙花生油有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲沂蒙花生油的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙花生油",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于沂蒙花生油，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C082",
+    "track": "粮油风物",
+    "theme": "沂蒙花生油",
+    "title": "一张手写卡片怎么讲清沂蒙花生油",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示沂蒙花生油五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙花生油",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于沂蒙花生油，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C083",
+    "track": "粮油风物",
+    "theme": "沂蒙花生油",
+    "title": "沂蒙花生油的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲沂蒙花生油的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙花生油",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于沂蒙花生油，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C084",
+    "track": "粮油风物",
+    "theme": "沂蒙花生油",
+    "title": "沂蒙花生油背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与沂蒙花生油有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "沂蒙花生油",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于沂蒙花生油，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C085",
+    "track": "粮油风物",
+    "theme": "沂蒙花生油",
+    "title": "外地人第一次认识沂蒙花生油，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍沂蒙花生油，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "沂蒙花生油",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于沂蒙花生油，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C086",
+    "track": "粮油风物",
+    "theme": "孙祖小米",
+    "title": "我在小院里怎么讲孙祖小米",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清孙祖小米的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "孙祖小米",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于孙祖小米，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C087",
+    "track": "粮油风物",
+    "theme": "孙祖小米",
+    "title": "孙祖小米先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录孙祖小米，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "孙祖小米",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于孙祖小米，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C088",
+    "track": "粮油风物",
+    "theme": "孙祖小米",
+    "title": "客人问“孙祖小米有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲孙祖小米的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "孙祖小米",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于孙祖小米，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C089",
+    "track": "粮油风物",
+    "theme": "孙祖小米",
+    "title": "一张手写卡片怎么讲清孙祖小米",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示孙祖小米五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "孙祖小米",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于孙祖小米，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C090",
+    "track": "粮油风物",
+    "theme": "孙祖小米",
+    "title": "孙祖小米的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲孙祖小米的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "孙祖小米",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于孙祖小米，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C091",
+    "track": "粮油风物",
+    "theme": "孙祖小米",
+    "title": "孙祖小米背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与孙祖小米有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "孙祖小米",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于孙祖小米，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C092",
+    "track": "粮油风物",
+    "theme": "孙祖小米",
+    "title": "外地人第一次认识孙祖小米，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍孙祖小米，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "孙祖小米",
+      "沂蒙山",
+      "姚阿姨",
+      "粮油"
+    ],
+    "interactionQuestion": "关于孙祖小米，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C093",
+    "track": "茶与加工品风物",
+    "theme": "金银花",
+    "title": "我在小院里怎么讲金银花",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清金银花的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "金银花",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于金银花，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C094",
+    "track": "茶与加工品风物",
+    "theme": "金银花",
+    "title": "金银花先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录金银花，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "金银花",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于金银花，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C095",
+    "track": "茶与加工品风物",
+    "theme": "金银花",
+    "title": "客人问“金银花有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲金银花的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "金银花",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于金银花，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C096",
+    "track": "茶与加工品风物",
+    "theme": "金银花",
+    "title": "一张手写卡片怎么讲清金银花",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示金银花五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "金银花",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于金银花，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C097",
+    "track": "茶与加工品风物",
+    "theme": "金银花",
+    "title": "金银花的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲金银花的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "金银花",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于金银花，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C098",
+    "track": "茶与加工品风物",
+    "theme": "金银花",
+    "title": "金银花背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与金银花有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "金银花",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于金银花，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C099",
+    "track": "茶与加工品风物",
+    "theme": "金银花",
+    "title": "外地人第一次认识金银花，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍金银花，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "金银花",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于金银花，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C100",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙绿茶",
+    "title": "我在小院里怎么讲沂蒙绿茶",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清沂蒙绿茶的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "沂蒙绿茶",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙绿茶，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C101",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙绿茶",
+    "title": "沂蒙绿茶先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录沂蒙绿茶，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "沂蒙绿茶",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙绿茶，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C102",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙绿茶",
+    "title": "客人问“沂蒙绿茶有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲沂蒙绿茶的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙绿茶",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙绿茶，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C103",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙绿茶",
+    "title": "一张手写卡片怎么讲清沂蒙绿茶",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示沂蒙绿茶五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙绿茶",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙绿茶，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C104",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙绿茶",
+    "title": "沂蒙绿茶的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲沂蒙绿茶的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙绿茶",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙绿茶，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C105",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙绿茶",
+    "title": "沂蒙绿茶背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与沂蒙绿茶有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "沂蒙绿茶",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙绿茶，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C106",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙绿茶",
+    "title": "外地人第一次认识沂蒙绿茶，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍沂蒙绿茶，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "沂蒙绿茶",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙绿茶，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C107",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙煎饼",
+    "title": "我在小院里怎么讲沂蒙煎饼",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清沂蒙煎饼的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "沂蒙煎饼",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙煎饼，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C108",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙煎饼",
+    "title": "沂蒙煎饼先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录沂蒙煎饼，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "沂蒙煎饼",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙煎饼，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C109",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙煎饼",
+    "title": "客人问“沂蒙煎饼有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲沂蒙煎饼的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙煎饼",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙煎饼，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C110",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙煎饼",
+    "title": "一张手写卡片怎么讲清沂蒙煎饼",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示沂蒙煎饼五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙煎饼",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙煎饼，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C111",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙煎饼",
+    "title": "沂蒙煎饼的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲沂蒙煎饼的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "沂蒙煎饼",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙煎饼，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C112",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙煎饼",
+    "title": "沂蒙煎饼背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与沂蒙煎饼有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "沂蒙煎饼",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙煎饼，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C113",
+    "track": "茶与加工品风物",
+    "theme": "沂蒙煎饼",
+    "title": "外地人第一次认识沂蒙煎饼，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍沂蒙煎饼，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "沂蒙煎饼",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于沂蒙煎饼，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C114",
+    "track": "茶与加工品风物",
+    "theme": "八宝豆豉",
+    "title": "我在小院里怎么讲八宝豆豉",
+    "hook": "先说来处，再说味道；没核对的事不急着夸。",
+    "thesis": "以姚阿姨第一人称，用真实动作和手写卡片讲清八宝豆豉的名字、来处和待核实项。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "知乎",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "八宝豆豉",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于八宝豆豉，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 1,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C115",
+    "track": "茶与加工品风物",
+    "theme": "八宝豆豉",
+    "title": "八宝豆豉先别急着夸：从谁家的、哪里来开始记",
+    "hook": "一件山货先有来处，后面的话才站得住。",
+    "thesis": "用五栏笔记记录八宝豆豉，明确当前已确认事实与待核实字段。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "认知",
+    "keywords": [
+      "八宝豆豉",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于八宝豆豉，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 2,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C116",
+    "track": "茶与加工品风物",
+    "theme": "八宝豆豉",
+    "title": "客人问“八宝豆豉有什么特别”，我先这样回答",
+    "hook": "先请人尝、先听人问，不用夸张词替东西说话。",
+    "thesis": "围绕一次经授权的真实到访或评论问题，讲八宝豆豉的吃法、风味和来处；没有素材时不虚构对话。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "小红书",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "八宝豆豉",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于八宝豆豉，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 3,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C117",
+    "track": "茶与加工品风物",
+    "theme": "八宝豆豉",
+    "title": "一张手写卡片怎么讲清八宝豆豉",
+    "hook": "名字、来处、味道、吃法和笔记编号，缺一项就写待核实。",
+    "thesis": "展示八宝豆豉五栏卡片的结构、版式和事实核验方法。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "知乎",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "八宝豆豉",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于八宝豆豉，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "低",
+    "batch": 4,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C118",
+    "track": "茶与加工品风物",
+    "theme": "八宝豆豉",
+    "title": "八宝豆豉的时令和吃法，先去问清楚",
+    "hook": "季节不会照着脚本走，内容也不能颠倒农时。",
+    "thesis": "跟真实时令和请教记录走，讲八宝豆豉的收获、处理、吃法与保存；未确认字段不提。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "微信公众号",
+    "secondaryPlatform": "百度百家号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "信任",
+    "keywords": [
+      "八宝豆豉",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于八宝豆豉，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 5,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C119",
+    "track": "茶与加工品风物",
+    "theme": "八宝豆豉",
+    "title": "八宝豆豉背后的人，不是产品照片里的背景",
+    "hook": "乡亲有自己的判断和节奏，不是随时等候出镜的配角。",
+    "thesis": "在真实授权和事实基础上呈现与八宝豆豉有关的劳动、互助和来处，不虚构对白、感谢或增收。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "小红书",
+    "secondaryPlatform": "微信视频号",
+    "format": "图文卡片",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "八宝豆豉",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于八宝豆豉，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 6,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  },
+  {
+    "id": "C120",
+    "track": "茶与加工品风物",
+    "theme": "八宝豆豉",
+    "title": "外地人第一次认识八宝豆豉，我会从哪一句说起",
+    "hook": "不先讲传奇，先把一件具体的东西说清楚。",
+    "thesis": "以一个具体动作、物件或问题介绍八宝豆豉，结尾回到继续过日子，不强升价值。",
+    "sourceIds": [
+      "S01"
+    ],
+    "evidenceLevel": "B",
+    "primaryPlatform": "知乎",
+    "secondaryPlatform": "微信公众号",
+    "format": "图文长文",
+    "audience": "想了解沂蒙山人物、风土与真实物产来处的读者",
+    "funnelStage": "关系",
+    "keywords": [
+      "八宝豆豉",
+      "沂蒙山",
+      "姚阿姨",
+      "茶与加工品"
+    ],
+    "interactionQuestion": "关于八宝豆豉，你最想先问来处、吃法还是时令？",
+    "priority": "P2",
+    "productionDifficulty": "中",
+    "batch": 7,
+    "riskReview": "未确认的产地、农户、时令、风味、价格、库存、供应量和功效不得写成事实",
+    "state": "待立项"
+  }
+]

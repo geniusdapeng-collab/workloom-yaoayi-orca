@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "pengmanager.target-adaptation/v2",
+  "id": "requirement-duration-and-visual-authority",
+  "engineBaselineCommit": "c0aca4a62a1d53fd4eccab7865668b7250c22ebc",
+  "engineBaselineTree": "006fc470b6c911f5cc89daccbf3d16ebbe51c208",
+  "generatedAt": "2026-10-30T13:36:57+08:00",
+  "sourceOverlayCount": 9,
+  "scope": "G3 derives content duration behind the silent cover, rejects invented product parts without classified visual evidence while allowing explicit negative omission constraints, keeps the selected project wardrobe, and carries image-rights and persistent-text timing into review.",
+  "files": [
+    {
+      "path": "packages/video-studio/src/requirement-authority.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-authority.ts",
+      "sourceSha256": "5cb43f08041d0df1668684f5c378cd08e5d264f96fd86011ad6dcc2cc60e3eb2",
+      "targetSha256": "23f57bb286a5f533c67f50da57a2afcac2cad7985591b30171fd59c0edfb679c",
+      "sourceBytes": 12270,
+      "targetBytes": 15319
+    },
+    {
+      "path": "packages/video-studio/src/requirement-contract.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-contract.ts",
+      "sourceSha256": "10225700397bc24f0a98df8844e5b51e1df8650408d9a340a43967e88fcd4d16",
+      "targetSha256": "4583cf4f1bbfa1f5b78d7da12262b8a33931611554cd83ef51947c47775b1896",
+      "sourceBytes": 38883,
+      "targetBytes": 65591
+    },
+    {
+      "path": "packages/video-studio/src/requirement-contract-bridge.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-contract-bridge.ts",
+      "sourceSha256": "f170c254fc7e1a6dc0388a6ad7129a5fb9f68a0f421be0bb81505cacb5381993",
+      "targetSha256": "5542272fc15ff3ac41dfe771e316c8c3c8fb69756f6552fed87872dc559c4b8a",
+      "sourceBytes": 27675,
+      "targetBytes": 52757
+    },
+    {
+      "path": "packages/video-studio/src/requirement-contract.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-contract.test.ts",
+      "sourceSha256": "bce94809dcccd609c61dad9dcd68c10a909565abb0603da12d651f4d261420b0",
+      "targetSha256": "5087ffa9efc34e1ad6ce301ca1fe9566f403cdbad2c2f7e8bb9650c0aa35e427",
+      "sourceBytes": 52098,
+      "targetBytes": 66653
+    },
+    {
+      "path": "packages/video-studio/src/requirement-contract-production-bridge.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-contract-production-bridge.test.ts",
+      "sourceSha256": "4fd0cf15463e526f3f9768b6590298e1718c98bffb107e03514e5fc8ece6162d",
+      "targetSha256": "04bad529941ff0c0184db3ba99d941be700355a4766af0ed93cca37dc4ef28c4",
+      "sourceBytes": 59825,
+      "targetBytes": 78774
+    },
+    {
+      "path": "apps/server/src/video/builtin-character-selection.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/builtin-character-selection.ts",
+      "sourceSha256": "164eedde8740fc37068f9bec1788da057e2411b15978180467e08818d12ed7e9",
+      "targetSha256": "5d36206b0718f892a14aa482a31804e6391f3701098d7c0938c158ec67388687",
+      "sourceBytes": 23750,
+      "targetBytes": 30643
+    },
+    {
+      "path": "apps/server/src/video/builtin-character-selection.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/builtin-character-selection.test.ts",
+      "sourceSha256": "0a0e0e9044b410c07bb156189667ec36792c18c08bbd871e39dd2466527da4a0",
+      "targetSha256": "cfaff3707f561d19c95afc141efe525fd67b33471fd6e6288db03bf4a50236a0",
+      "sourceBytes": 9554,
+      "targetBytes": 13566
+    },
+    {
+      "path": "packages/video-studio/src/product-visual-authority.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/product-visual-authority.ts",
+      "targetOwned": true,
+      "targetSha256": "471c9fa3688d06178ab170081adbb53edb067051e1f960c2dd5bf1536c08fea0",
+      "targetBytes": 20362
+    },
+    {
+      "path": "packages/video-studio/src/product-visual-authority.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/product-visual-authority.test.ts",
+      "targetOwned": true,
+      "targetSha256": "4ba90702f8bbc3c2de91a98146384b7f4bf90585e1585d5948f798622df30562",
+      "targetBytes": 8446
+    }
+  ],
+  "targetDigestsRefreshedAt": "2026-11-03T19:43:30.477150+00:00"
+}

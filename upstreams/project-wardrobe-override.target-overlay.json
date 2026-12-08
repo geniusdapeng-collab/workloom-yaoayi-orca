@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "pengmanager.target-adaptation/v2",
+  "id": "project-wardrobe-override",
+  "engineBaselineCommit": "c0aca4a62a1d53fd4eccab7865668b7250c22ebc",
+  "engineBaselineTree": "006fc470b6c911f5cc89daccbf3d16ebbe51c208",
+  "generatedAt": "2026-10-30T02:55:00+08:00",
+  "sourceOverlayCount": 2,
+  "scope": "Owner-authorized project wardrobe overrides registered with id, version and approval; preserve default wardrobe unless explicitly selected. Includes regression coverage for conflicting wardrobe selectors.",
+  "files": [
+    {
+      "path": "apps/server/src/video/builtin-character-selection.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/builtin-character-selection.ts",
+      "sourceSha256": "164eedde8740fc37068f9bec1788da057e2411b15978180467e08818d12ed7e9",
+      "targetSha256": "5d36206b0718f892a14aa482a31804e6391f3701098d7c0938c158ec67388687",
+      "sourceBytes": 23750,
+      "targetBytes": 30643
+    },
+    {
+      "path": "apps/server/src/video/builtin-character-selection.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/builtin-character-selection.test.ts",
+      "sourceSha256": "0a0e0e9044b410c07bb156189667ec36792c18c08bbd871e39dd2466527da4a0",
+      "targetSha256": "cfaff3707f561d19c95afc141efe525fd67b33471fd6e6288db03bf4a50236a0",
+      "sourceBytes": 9554,
+      "targetBytes": 13566
+    }
+  ],
+  "targetDigestsRefreshedAt": "2026-11-03T19:43:30.477150+00:00"
+}

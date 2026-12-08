@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "pengmanager.compatibility-overlay/v1",
+  "id": "scene-contract",
+  "sourceRepository": "https://github.com/geniusdapeng-collab/WorkLoom-video-edit",
+  "sourceRef": "refs/heads/main",
+  "sourceCommit": "6dd6785ff4cb2a41ca2104cbb227f289096fc17c",
+  "sourceTree": "81d05c995a910bf2eaa10b04395703206012297e",
+  "sourceMainReadback": {
+    "commit": "6dd6785ff4cb2a41ca2104cbb227f289096fc17c",
+    "tree": "81d05c995a910bf2eaa10b04395703206012297e",
+    "method": "root-authorized-github-main-and-commit-tree-readback",
+    "observedAt": "2026-10-27T09:15:39.158Z"
+  },
+  "engineBaselineCommit": "8707ac5fb7503e48c698a5029bef860e52d93342",
+  "engineBaselineTree": "be80142a9acf0d1fee856a88f7b810f466c0ba9c",
+  "previousPmMain": "291c6e49596458f56358ac4769da7da3adfc734e",
+  "previousPinSha256": "f2aaf5e4b05a62ca6f1b47866bb0bd960ea830b09f790beef7f61fa6a5d6573b",
+  "previousSnapshotSha256": "10bcc2067075c33b05ae7094d2657a742084eef1c55490a312d81de659545cb1",
+  "scope": "exact5-approved-scene-contract-source-tests-and-documentation",
+  "files": [
+    {
+      "path": "packages/video-studio/src/requirement-contract.ts",
+      "sourceSha256": "6aa93b4026e350f761f605ca962e268d4b3e0fcdab3a2c2964c7048e3336b972",
+      "sourceBytes": 30622,
+      "sourceMode": "100644",
+      "sourceGitBlob": "52f18cd1bef5bada1a8a7956459f6ccf02516b04",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-contract.ts",
+      "targetMode": "100644",
+      "targetSha256": "4583cf4f1bbfa1f5b78d7da12262b8a33931611554cd83ef51947c47775b1896",
+      "targetBytes": 65591,
+      "transform": "none"
+    },
+    {
+      "path": "packages/video-studio/src/requirement-contract-bridge.ts",
+      "sourceSha256": "28631a2939ef870b2021d0396ca5065ad8eac5570025b161f332fea88e721603",
+      "sourceBytes": 23429,
+      "sourceMode": "100644",
+      "sourceGitBlob": "61508a2c33f735eeac21ce1553acd3f36ede9f04",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-contract-bridge.ts",
+      "targetMode": "100644",
+      "targetSha256": "5542272fc15ff3ac41dfe771e316c8c3c8fb69756f6552fed87872dc559c4b8a",
+      "targetBytes": 52757,
+      "transform": "none"
+    },
+    {
+      "path": "packages/video-studio/src/requirement-contract.test.ts",
+      "sourceSha256": "0d6aed944d6022e19e95135127211da0fd45e728eebb80527f7aac3960c9a887",
+      "sourceBytes": 40615,
+      "sourceMode": "100644",
+      "sourceGitBlob": "5fd3c604257b241359afef7fffca72ec2362f0d3",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-contract.test.ts",
+      "targetMode": "100644",
+      "targetSha256": "5087ffa9efc34e1ad6ce301ca1fe9566f403cdbad2c2f7e8bb9650c0aa35e427",
+      "targetBytes": 66653,
+      "transform": "none"
+    },
+    {
+      "path": "packages/video-studio/src/requirement-contract-production-bridge.test.ts",
+      "sourceSha256": "341f6ce1a316f9c3daccb7d8ad068fbb296f674c53cf129aa5e6c4b39a82c318",
+      "sourceBytes": 24549,
+      "sourceMode": "100644",
+      "sourceGitBlob": "5e86d7bd61b791e3b12fa3f422955ffd5bc01392",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-contract-production-bridge.test.ts",
+      "targetMode": "100644",
+      "targetSha256": "04bad529941ff0c0184db3ba99d941be700355a4766af0ed93cca37dc4ef28c4",
+      "targetBytes": 78774,
+      "transform": "none"
+    },
+    {
+      "path": "docs/ai-video-workbench-guide.md",
+      "sourceSha256": "e016a26ae719f052adafd5639831c32814a8d731d238c465ac0e5c33783dbc11",
+      "sourceBytes": 34391,
+      "sourceMode": "100644",
+      "sourceGitBlob": "9655a4016343076d8e67717bf00272c87ec28abc",
+      "targetPath": "engines/video-edit/docs/ai-video-workbench-guide.md",
+      "targetMode": "100644",
+      "targetSha256": "e016a26ae719f052adafd5639831c32814a8d731d238c465ac0e5c33783dbc11",
+      "targetBytes": 34391,
+      "transform": "none"
+    }
+  ],
+  "sourceMembershipEvidence": "exact successful candidate checks plus ordinary merged-main/blob readback; no mandatory source-main CI gate",
+  "wholeEngineUpgradeClaimed": false,
+  "bundleAssetsChanged": false,
+  "bundleAssetCount": 644,
+  "targetDigestsRefreshedAt": "2026-11-03T19:43:30.477150+00:00"
+}

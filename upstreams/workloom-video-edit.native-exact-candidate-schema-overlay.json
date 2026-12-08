@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "pengmanager.target-adaptation/v2",
+  "id": "T-2026-1104-0010",
+  "engineBaselineCommit": "a544ab8b068790bfb14b7977efc81b33897fc9de",
+  "engineBaselineTree": "2f1a5835d4363496efd692fd4434506e28254e70",
+  "generatedAt": "2026-11-03T19:21:58.715248+00:00",
+  "scope": "Bind the outbound creative-candidate JSON schema and example to the current exact production shot schedule; source upstream pin unchanged.",
+  "sourceOverlayCount": 1,
+  "files": [
+    {
+      "path": "apps/server/src/video/creative-api-service.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/creative-api-service.ts",
+      "targetSha256": "a44058b2e7ed4100261a93d5b9edc87595ae161f95268b79147b99d6be850a83",
+      "targetBytes": 50656,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/creative-candidate-wire.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/creative-candidate-wire.test.ts",
+      "targetSha256": "9db1647635cc1827dd7c8979664d3673388162fc13d1179aacc73d8356eb9d8b",
+      "targetBytes": 29665,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/video-studio/src/requirement-contract-production-bridge.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-contract-production-bridge.test.ts",
+      "targetSha256": "04bad529941ff0c0184db3ba99d941be700355a4766af0ed93cca37dc4ef28c4",
+      "targetBytes": 78774,
+      "evidence": "B",
+      "sourceSha256": "56ec4894fb3b0ccb923213f81ac42a8b40f8b0cb676333334223ded13f2dca7c",
+      "sourceBytes": 60734
+    }
+  ],
+  "targetDigestsRefreshedAt": "2026-11-03T19:43:30.477150+00:00"
+}

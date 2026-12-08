@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "pengmanager.target-adaptation/v2",
+  "id": "review-transport-timeout",
+  "engineBaselineCommit": "c0aca4a62a1d53fd4eccab7865668b7250c22ebc",
+  "engineBaselineTree": "006fc470b6c911f5cc89daccbf3d16ebbe51c208",
+  "generatedAt": "2026-10-30T10:31:00+08:00",
+  "sourceOverlayCount": 2,
+  "scope": "Long complete model reviews use bounded Node HTTP by default instead of undici global fetch, whose 300-second body timeout returns a bare terminated before the documented 600-second producer-review budget.",
+  "files": [
+    {
+      "path": "packages/video-studio/src/video-text-client.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/video-text-client.ts",
+      "targetSha256": "3c87d245ab22bdde93f68197b5c7eb4ebec7fda88ae2323b6fdba493fdaf3dae",
+      "targetBytes": 19162,
+      "reason": "Native HTTP buffering preserves the full 600-second business timeout while retaining the 8 MiB response bound and fetch-compatible fixture seam."
+    },
+    {
+      "path": "packages/video-studio/src/video-text-client.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/video-text-client.test.ts",
+      "targetSha256": "7a8cb3d799b829d0edd8414e13b670e7e135a9a198a99c2595abea3f395e0544",
+      "targetBytes": 18169,
+      "reason": "Loopback regression proves the default dispatcher uses Node HTTP and never invokes global fetch."
+    }
+  ],
+  "targetDigestsRefreshedAt": "2026-11-03T20:06:45.123244+00:00"
+}

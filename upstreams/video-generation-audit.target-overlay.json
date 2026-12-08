@@ -1,0 +1,547 @@
+{
+  "schemaVersion": "pengmanager.target-adaptation/v2",
+  "id": "T-2026-1103-0002",
+  "engineBaselineCommit": "a544ab8b068790bfb14b7977efc81b33897fc9de",
+  "engineBaselineTree": "2f1a5835d4363496efd692fd4434506e28254e70",
+  "generatedAt": "2026-11-03T04:46:19.066218+00:00",
+  "scope": "Host-owned approved creative architecture implementation and subsequent audit; source upstream pin unchanged.",
+  "sourceOverlayCount": 47,
+  "files": [
+    {
+      "path": "apps/server/src/video/archive-host.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/archive-host.test.ts",
+      "targetSha256": "88a54d32878acca9090fa0ad2ef2acf2840ef866c57d2827ab26ae201d7c7507",
+      "targetBytes": 6262,
+      "evidence": "B",
+      "sourceSha256": "7386003b7112f77d7ae562fe138ce76327080b538ef78cbf4018e37bab7a215c",
+      "sourceBytes": 5846
+    },
+    {
+      "path": "apps/server/src/video/archive-host.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/archive-host.ts",
+      "targetSha256": "0cf4e8c2326e30d064ccccd45df2bc9c1458e62889c83fd74ed9a356a0038739",
+      "targetBytes": 13890,
+      "evidence": "B",
+      "sourceSha256": "e8cba5b39a8b95cc465e8d49c408f0be64d5c49e34be4e76f996ee86006b4eff",
+      "sourceBytes": 13651
+    },
+    {
+      "path": "apps/server/src/video/archive-resume.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/archive-resume.test.ts",
+      "targetSha256": "64537a5b396852b446abc7d377236d8d79d76c744c377cc9579dec35c8e26f7c",
+      "targetBytes": 12491,
+      "evidence": "B",
+      "sourceSha256": "b8fd05c91570c5ac3aaf7b60ba08f3110c7373cd85ac701b65ff8fae92702a48",
+      "sourceBytes": 8915
+    },
+    {
+      "path": "apps/server/src/video/archive-resume.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/archive-resume.ts",
+      "targetSha256": "a477c3aefbc54ce651e57cb3ab995586e9895a1b5951e4ad9f4c7dbe7e1e1601",
+      "targetBytes": 24274,
+      "evidence": "B",
+      "sourceSha256": "741f323cc54f2f37516b9ea54c1d9ff9467f03c06023a379146d622ba20138d6",
+      "sourceBytes": 20036
+    },
+    {
+      "path": "apps/server/src/video/creative-service.pg.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/creative-service.pg.test.ts",
+      "targetSha256": "a0687390c40e5c9bf3773bb660f25dce90779c0c4ee1622e407b844979c4c999",
+      "targetBytes": 49121,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/creative-service.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/creative-service.ts",
+      "targetSha256": "1725be3691461db3c83ee94fa2a0e0965a30681ecac5313f70bcd7794c326b5a",
+      "targetBytes": 57407,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/explainer/db.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/explainer/db.ts",
+      "targetSha256": "0ed010c6d90d4663166ea8edf3f59749ca03415f20f3ee0476d04e53d28909a7",
+      "targetBytes": 10315,
+      "evidence": "B",
+      "sourceSha256": "3e80d727e157a696b3938d2bd89249c7a370746c499d733be43edd8b7b668c5d",
+      "sourceBytes": 10027
+    },
+    {
+      "path": "apps/server/src/video/explainer/explainer.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/explainer/explainer.test.ts",
+      "targetSha256": "459a9831a483aa813aee547c4c6d1d9abc0d25bac47633ad92a2a07d9807ddcb",
+      "targetBytes": 59237,
+      "evidence": "B",
+      "sourceSha256": "d35bf3274daa82e584b7d43120aad3a78fddacba1531d7de0df737c6e682bb07",
+      "sourceBytes": 57341
+    },
+    {
+      "path": "apps/server/src/video/explainer/pipeline.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/explainer/pipeline.ts",
+      "targetSha256": "dd04372a4a375afe19a59babcc87c5bad04a7527076e01e7f0c828239a75731e",
+      "targetBytes": 33355,
+      "evidence": "B",
+      "sourceSha256": "eb76afe3d464e2c34ae936af90e8adbc347709a151f37c891ea3c26e7faa4598",
+      "sourceBytes": 33099
+    },
+    {
+      "path": "apps/server/src/video/explainer/project-builder.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/explainer/project-builder.ts",
+      "targetSha256": "8426a9971d2c2320eb28250a1e90078e3d4b6d1adaffeb5bcd9e888f67710fc6",
+      "targetBytes": 20305,
+      "evidence": "B",
+      "sourceSha256": "76d44cf07a31f934de28bb9fc1a4f3c41f9ae5d4c6da7f6daa68d738ddf266c8",
+      "sourceBytes": 19361
+    },
+    {
+      "path": "apps/server/src/video/explainer/qa-gates.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/explainer/qa-gates.ts",
+      "targetSha256": "b6f92c993c96ca5a51dac1aa4d11c67930dcbf517406a0bbab8e6098aa72e243",
+      "targetBytes": 5880,
+      "evidence": "B",
+      "sourceSha256": "53fe3118c05d0c38533f3c32e3d284187f2570959358469e03db1b85eb7e1eaa",
+      "sourceBytes": 5580
+    },
+    {
+      "path": "apps/server/src/video/explainer/router.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/explainer/router.test.ts",
+      "targetSha256": "77269f0dd1cc7d68d196c831d19f47de508ad2f17c444fb6bec539e612ed2037",
+      "targetBytes": 7923,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/explainer/router.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/explainer/router.ts",
+      "targetSha256": "7647fa6ea19922ab8b47fea7dad0d290dd79b0c4b3f24d549ad20ef91554be44",
+      "targetBytes": 39157,
+      "evidence": "B",
+      "sourceSha256": "34f0fe2350429108ef7ceabc70da9f3f129f4e83e81baf9d053a44d47cb686e5",
+      "sourceBytes": 29987
+    },
+    {
+      "path": "apps/server/src/video/explainer/voice-prep-scoped.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/explainer/voice-prep-scoped.test.ts",
+      "targetSha256": "e0bec184b28919f1a22c9adb7ede8b1947cf71dad4325df4a07bbf6f6996cffe",
+      "targetBytes": 3556,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/explainer/voice-prep.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/explainer/voice-prep.ts",
+      "targetSha256": "e41a13858aaead090017e1540ceb05af03f3e9cd133a906e43ff243051a117d7",
+      "targetBytes": 19941,
+      "evidence": "B",
+      "sourceSha256": "e98b3999809487f7395565127ca81f63c01dc7ab269d404f4dabe5bf66c215e7",
+      "sourceBytes": 16212
+    },
+    {
+      "path": "apps/server/src/video/film-ledger.pg.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/film-ledger.pg.test.ts",
+      "targetSha256": "29944cac314d00713befadf37d1ecdbffa709b6f45c5a83b08c3bddf70f7755a",
+      "targetBytes": 10474,
+      "evidence": "B",
+      "sourceSha256": "3260d71cd272f014c8723739f75fdfab483d60920717a8e5623fc123c8df2527",
+      "sourceBytes": 7998
+    },
+    {
+      "path": "apps/server/src/video/film-ledger.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/film-ledger.ts",
+      "targetSha256": "b79f04f55d445902e0c8727750bf4cbdf6b8e445e56a199b3dd47a72f216c799",
+      "targetBytes": 27208,
+      "evidence": "B",
+      "sourceSha256": "f8a1d7c9d1b77058b5ceccb1f1511b93c85d85a406639be04d9505f9bee48b42",
+      "sourceBytes": 24521
+    },
+    {
+      "path": "apps/server/src/video/film-worker.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/film-worker.test.ts",
+      "targetSha256": "5950a152ad5139a2d9d898dd4b1fd0809c4d207ea62ea787db1eccb23c30faa1",
+      "targetBytes": 13084,
+      "evidence": "B",
+      "sourceSha256": "f081163d01434dc9ebc9b89723ea23982ddada13e0be286cfb60e5330ae03987",
+      "sourceBytes": 8054
+    },
+    {
+      "path": "apps/server/src/video/film-worker.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/film-worker.ts",
+      "targetSha256": "0b064cacb7df5c29eca899d5c471ccf715e2ab57c923546a6d2ca593328d8c1b",
+      "targetBytes": 61140,
+      "evidence": "B",
+      "sourceSha256": "ab4daab2e8a7ac0d046cf82cc4a5b596cd428316c0c2e45b1787bf1e1a2b0b1b",
+      "sourceBytes": 57863
+    },
+    {
+      "path": "apps/server/src/video/gen/compiled-request.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/compiled-request.test.ts",
+      "targetSha256": "77fa5aeb012e8d2ef7ac4ee5e56338c9044933a7b988610d1f5c537f91c3508e",
+      "targetBytes": 5264,
+      "evidence": "B",
+      "sourceSha256": "1eaa4d456329f593bb9c95bdb475a33e67ea7c1910d6f94a7835d1e5ad1f4ca0",
+      "sourceBytes": 5242
+    },
+    {
+      "path": "apps/server/src/video/gen/compiled-request.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/compiled-request.ts",
+      "targetSha256": "84f8c272ca70f4bb2b69c5ca8283a506fafc291f6fd22dd44b080f49b29fb007",
+      "targetBytes": 10158,
+      "evidence": "B",
+      "sourceSha256": "8eef97897d6da113c56f2543098c0f27f0fbda171443869db29095ff965f181a",
+      "sourceBytes": 9890
+    },
+    {
+      "path": "apps/server/src/video/gen/cost.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/cost.ts",
+      "targetSha256": "3921d77ce13ed610eb1efc679d489762b5534ba05c130ffaa2231588f19d9ffa",
+      "targetBytes": 6339,
+      "evidence": "B",
+      "sourceSha256": "917f72908053925e579d939f34b51d693ab24d6c3280fe98083ef97846f5f930",
+      "sourceBytes": 6446
+    },
+    {
+      "path": "apps/server/src/video/gen/gen.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/gen.test.ts",
+      "targetSha256": "adedb81cec8ff3bef5bf1abbee7013bf2498aaf60be1d26ab00247ab04f4c449",
+      "targetBytes": 25154,
+      "evidence": "B",
+      "sourceSha256": "019aaa100c949e6f349d66e90268830272cdc49dd8750f427126409e69e2872f",
+      "sourceBytes": 23721
+    },
+    {
+      "path": "apps/server/src/video/gen/ingest.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/ingest.test.ts",
+      "targetSha256": "8207c83860a74d83d0d2e329bbc452645293bfbed7d3cbf39ccd11d405f82eb2",
+      "targetBytes": 4275,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/gen/ingest.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/ingest.ts",
+      "targetSha256": "008a6a5259d637d3c145acac8c33c860022cee03e53bf84acce92a06d294bd56",
+      "targetBytes": 17064,
+      "evidence": "B",
+      "sourceSha256": "1e6445bae0eee9bef061ba64007ef41ed60511c50bd09685ab226c70c7cadf91",
+      "sourceBytes": 12650
+    },
+    {
+      "path": "apps/server/src/video/gen/providers.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/providers.ts",
+      "targetSha256": "11a6ffa41a8fa041266b8a7c8bf3b531013bbd2fe965e37b952272e1d2210c72",
+      "targetBytes": 18594,
+      "evidence": "B",
+      "sourceSha256": "344138a7285580d068db2354b752038f3e568ca052b64f65022b392f249ce77d",
+      "sourceBytes": 16999
+    },
+    {
+      "path": "apps/server/src/video/gen/public-provider-media.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/public-provider-media.ts",
+      "targetSha256": "e2570d76ab825233d8768c281a1f3d9cd77a22d3104e5bbd7d1cd8103eba5178",
+      "targetBytes": 2232,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/gen/submission-ledger.pg.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/submission-ledger.pg.test.ts",
+      "targetSha256": "10f3fb04ed9615885756579658b89c87551f78b956aaed144d26ea06fb869ccd",
+      "targetBytes": 15403,
+      "evidence": "B",
+      "sourceSha256": "965fc9e996e9e96fa69931d0250920cafdb7669a83ad8cd2b8f663da9edb84a0",
+      "sourceBytes": 15228
+    },
+    {
+      "path": "apps/server/src/video/gen/submission-ledger.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/submission-ledger.ts",
+      "targetSha256": "80002827b4603fe3cc3c4295b754350acbfe09697357301835e2fb1b401578af",
+      "targetBytes": 18386,
+      "evidence": "B",
+      "sourceSha256": "c4ec9d7df53b103e3e1eb4d5684726fbd26db472e307ae844d908d96e7b14738",
+      "sourceBytes": 12046
+    },
+    {
+      "path": "apps/server/src/video/gen/submit.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/submit.test.ts",
+      "targetSha256": "a74e57ed96627d5c06452f80d1aec82ef13a76ad98699ddb6b79b3b531b7566f",
+      "targetBytes": 16954,
+      "evidence": "B",
+      "sourceSha256": "fcc8eab976c86c8cb0e53be2bdb0cb36096ece9dcac342b994fe75aba10badea",
+      "sourceBytes": 15744
+    },
+    {
+      "path": "apps/server/src/video/gen/submit.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gen/submit.ts",
+      "targetSha256": "d51f4519be307645d7f604a6ac1c5dbd6a7e82887c5f2c4df3170f9adf004495",
+      "targetBytes": 15088,
+      "evidence": "B",
+      "sourceSha256": "5681ed3c2cdb1f943ecdba9ff8e7c73f485c32c0a2d99041b68c46cc6e2e19c1",
+      "sourceBytes": 14701
+    },
+    {
+      "path": "apps/server/src/video/marketing-source-fetcher.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/marketing-source-fetcher.ts",
+      "targetSha256": "28c656b18b2efc0f1b235a0c60480b64e55f94f4af9fd6b053055989d347601e",
+      "targetBytes": 20261,
+      "evidence": "B",
+      "sourceSha256": "f9bb308fece028ee3186f7c7b5431aec20dabcee2e81b818bf5fa26d9aca628b",
+      "sourceBytes": 17872
+    },
+    {
+      "path": "apps/server/src/video/media/ffmpeg.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/media/ffmpeg.ts",
+      "targetSha256": "a7433061fefb72c7ac9a2103034e68831a01b51d21bc6bfbb665a119fab27aa4",
+      "targetBytes": 8406,
+      "evidence": "B",
+      "sourceSha256": "88b30a14b5ee7208299f6f4c01cc5669352b3a68a523a60afd3022fd9bd4c191",
+      "sourceBytes": 8275
+    },
+    {
+      "path": "apps/server/src/video/media/products.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/media/products.ts",
+      "targetSha256": "1a269060629f7588b420a3b4c104db6cb7ed9e4e2a5dba4bbc4ab664ffb92d3e",
+      "targetBytes": 15105,
+      "evidence": "B",
+      "sourceSha256": "c5e938fa084d6dcd3cc6e8dfc03288f6fb084a01d9068c87f349c0bfc91fb0e4",
+      "sourceBytes": 15011
+    },
+    {
+      "path": "apps/server/src/video/media/register-local.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/media/register-local.ts",
+      "targetSha256": "58a6edd042cc5fdacb2c1350c440a263a39334762ece3139b376eaf54f27ea4e",
+      "targetBytes": 11100,
+      "evidence": "B",
+      "sourceSha256": "7aa54392058e9b7756fc755ebffdd38871bd2e78c9ad79edfbb431fd8001d10f",
+      "sourceBytes": 11116
+    },
+    {
+      "path": "apps/server/src/video/production-authority.pg.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/production-authority.pg.test.ts",
+      "targetSha256": "9a2a349f27211b4f9e2a733336b844b157e44f9ca2505854efa1a5147ba6cca6",
+      "targetBytes": 58251,
+      "evidence": "B",
+      "sourceSha256": "ce8b6c4963155e5fc98b07103c631c110ea1df8e478c6ae0fbd0d353cc3dff8e",
+      "sourceBytes": 23233
+    },
+    {
+      "path": "apps/server/src/video/production-authority.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/production-authority.test.ts",
+      "targetSha256": "5f43c556807856685c1cc4d142dab0e7e85fb4c71383c8191aed356f17eefea3",
+      "targetBytes": 28887,
+      "evidence": "B",
+      "sourceSha256": "0e597409ed11ceea793bfa3b08266a330d12a008ba85ee5bb25cdc7eaf8c86f0",
+      "sourceBytes": 28552
+    },
+    {
+      "path": "apps/server/src/video/production-authority.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/production-authority.ts",
+      "targetSha256": "32e7fbe8199d2a45a20bdd0f4e946f0594b70d8b73826e5e50ef2c1ef6dae41e",
+      "targetBytes": 58499,
+      "evidence": "B",
+      "sourceSha256": "ac7bbb5a4e7b0962a21b30e89332b997d98c03dc137c77ec1472c5e87aecbe2e",
+      "sourceBytes": 40321
+    },
+    {
+      "path": "apps/server/src/video/production-router.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/production-router.test.ts",
+      "targetSha256": "9604d322569e7cb369ac81fa89c0b631a66ac67d390e031af13a537683353d54",
+      "targetBytes": 11191,
+      "evidence": "B",
+      "sourceSha256": "49f1cf2348015fd89915bcc7989776b48c7f9f0d69eff869349c89f495aa6b2a",
+      "sourceBytes": 9482
+    },
+    {
+      "path": "apps/server/src/video/render-poller.pg.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/render-poller.pg.test.ts",
+      "targetSha256": "0d68bbd1d82a9dd0d53696de69fe5ddeaeee5f3cc7c6b744c634cf6ab2579ca7",
+      "targetBytes": 15826,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/render-poller.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/render-poller.ts",
+      "targetSha256": "6643813e5baaed15514b73d327c6d25d2abcf8fc11b9a84cc7d32ce625d1beb8",
+      "targetBytes": 26543,
+      "evidence": "B",
+      "sourceSha256": "2ad8ca7e875702f8921759ecf2dceb71c67127fc382f678fe3a44e682984f151",
+      "sourceBytes": 19651
+    },
+    {
+      "path": "apps/server/src/video/router.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/router.ts",
+      "targetSha256": "2387a38f603955e472f6b0117ddc92225efc25a2aee3e892ad88c0d8ffd5094c",
+      "targetBytes": 93296,
+      "evidence": "B",
+      "sourceSha256": "d6d20e0704d355d51841e792982bc16081ed62b9f3c010a924dcb491de7155bf",
+      "sourceBytes": 85845
+    },
+    {
+      "path": "apps/server/src/video/studio-product-references.pg.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/studio-product-references.pg.test.ts",
+      "targetSha256": "9519dba88692bf71bfeef7a89ce77ad296cf1ebbf9a38244f640e936e2ebb8ad",
+      "targetBytes": 16421,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/studio-product-references.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/studio-product-references.ts",
+      "targetSha256": "45b3b47d2068035719dcaed8fd50358b1f0a43c2715ecc9ca4238707fe16b1fd",
+      "targetBytes": 14300,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/studio-start.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/studio-start.test.ts",
+      "targetSha256": "258e3caf95cec37a5d17280ca98c29056714618ac5fc188e43e1f86be7cc6f1c",
+      "targetBytes": 13701,
+      "evidence": "B",
+      "sourceSha256": "954bf6f7b51b30547b2ddbdb5c1ff041f7f8e608cc0ed6fe288d05fb7b78d93b",
+      "sourceBytes": 10054
+    },
+    {
+      "path": "apps/server/src/video/studio-worker.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/studio-worker.test.ts",
+      "targetSha256": "13b9fb490a83ca470f1b2d58b671be6fe7b0e812f517b11f55ea1f655ff463be",
+      "targetBytes": 82698,
+      "evidence": "B",
+      "sourceSha256": "6ffe5195ed769abebb9c94c361075854fd6e35442b82538bcf3f3a3ec6e8af1b",
+      "sourceBytes": 71267
+    },
+    {
+      "path": "apps/server/src/video/studio-worker.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/studio-worker.ts",
+      "targetSha256": "97418e913d46e3165ea79d2d8235a7ae169c11de5fc5ecdf1e2e5e8eaa0a9603",
+      "targetBytes": 104088,
+      "evidence": "B",
+      "sourceSha256": "7d2daeecf78627f1e22f6b385b332e649da655922606626aac843a3bcadcf418",
+      "sourceBytes": 92419
+    },
+    {
+      "path": "docs/talkcraft-explainer.md",
+      "targetPath": "engines/video-edit/docs/talkcraft-explainer.md",
+      "targetSha256": "9e8d868a04cadc3814b477c60511ee5188f438f2a9e84fd55ca32750a0f505d8",
+      "targetBytes": 8576,
+      "evidence": "B",
+      "sourceSha256": "f1da7720c946b947b2e545b49c65591220f209d2e20107d1a57efdaecb2d1aad",
+      "sourceBytes": 7742
+    },
+    {
+      "path": "packages/base/model-router/gen-pool.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/gen-pool.ts",
+      "targetSha256": "1f193aa271bc5cbe9fcb3bdafb310503747b7a4a556f86ee711069702a10d90d",
+      "targetBytes": 18614,
+      "evidence": "B",
+      "sourceSha256": "9b111d204d88dbc6d26566514f427f4efb1c5741ebe4c7064d60fe12bcb09826",
+      "sourceBytes": 17302
+    },
+    {
+      "path": "packages/db/migrations/0063_render_dispatch_cash_holds.sql",
+      "targetPath": "engines/video-edit/packages/db/migrations/0063_render_dispatch_cash_holds.sql",
+      "targetSha256": "5ad33497de47166a6a2a2f6c143ff4daae5d4151f05ee9b3f441acb1e5bcd28a",
+      "targetBytes": 956,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/db/migrations/0064_render_undispatched_owner_recovery.sql",
+      "targetPath": "engines/video-edit/packages/db/migrations/0064_render_undispatched_owner_recovery.sql",
+      "targetSha256": "dc2e415928349446499f784f8ffac82fc422a618d359b2049faa2a4cd98ad877",
+      "targetBytes": 3388,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/video-studio/src/index.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/index.ts",
+      "targetSha256": "de4c82f085a228fe3b4feeba1f54487db7b44494b86e4886dae088c6de807911",
+      "targetBytes": 3901,
+      "evidence": "B",
+      "sourceSha256": "ef19d9737a7d80ee1a983a53074f934ac28b15b3e6f8571667c15ecc094ab8de",
+      "sourceBytes": 3451
+    },
+    {
+      "path": "packages/video-studio/src/portrait-runtime.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/portrait-runtime.test.ts",
+      "targetSha256": "7a2d409c9aca3fb7f0d9b854046d7ac924a897c94c9e5e3550bfc54748e49da2",
+      "targetBytes": 32965,
+      "evidence": "B",
+      "sourceSha256": "1c122b3acf94e47c24dfb9a44a820c682d106e236a8d981ee6f1662e54934624",
+      "sourceBytes": 26704
+    },
+    {
+      "path": "packages/video-studio/src/portrait-runtime.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/portrait-runtime.ts",
+      "targetSha256": "2352cd37ff9fc5af3bbecba0e92ddd900377dd0a2fa0057891b3c1d2265e0f1b",
+      "targetBytes": 49907,
+      "evidence": "B",
+      "sourceSha256": "6b3bb0d9e043390e66a781d5ec75e9ecebf29e897e3483b5c062812db4820ec0",
+      "sourceBytes": 42457
+    },
+    {
+      "path": "packages/video-studio/src/portrait-submission.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/portrait-submission.ts",
+      "targetSha256": "836ee5bcc96a46f22e6e676d4e21708020e8ba91637a33a5d519237d065a3766",
+      "targetBytes": 5892,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/video-studio/src/producer-gate.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/producer-gate.test.ts",
+      "targetSha256": "94de3a01696d80137db0accb058861dd053853151483b0c537f05a3bd8a73750",
+      "targetBytes": 21067,
+      "evidence": "B",
+      "sourceSha256": "7285c2949e62d2f59dff44e57458be4df5e32d8005c2b5d9e6aec7df8cad0b78",
+      "sourceBytes": 9866
+    },
+    {
+      "path": "packages/video-studio/src/producer-gate.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/producer-gate.ts",
+      "targetSha256": "146bd47fb5b49a077ea534282141dee485fb516fe387e906cf2bd1ef64822c75",
+      "targetBytes": 36985,
+      "evidence": "B",
+      "sourceSha256": "42acea30e0f749e9dfab13145d2ebf15da0a86a351a29343dbe3a00374a52380",
+      "sourceBytes": 32345
+    },
+    {
+      "path": "packages/video-studio/src/product-archive.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/product-archive.test.ts",
+      "targetSha256": "5baa55cbc6cc71ebc5c9db5e157e08ec945a727d07b5c8d9b048b435359bfd43",
+      "targetBytes": 12126,
+      "evidence": "B",
+      "sourceSha256": "722c5507f847dd8a7a8b6ac144eb26159ec24bcb7087ead9989bd6d66666ea96",
+      "sourceBytes": 10953
+    },
+    {
+      "path": "packages/video-studio/src/product-archive.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/product-archive.ts",
+      "targetSha256": "e77453b73b25df98b2229959e7a32de3cde696fe4d899dc9e6d4b4a544d21863",
+      "targetBytes": 27393,
+      "evidence": "B",
+      "sourceSha256": "468f7987619015b313aaf126e408c2b16d63b1a1bc3b2a73faf2947e3b11154c",
+      "sourceBytes": 24898
+    },
+    {
+      "path": "packages/video-studio/src/video-text-client.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/video-text-client.test.ts",
+      "targetSha256": "7a8cb3d799b829d0edd8414e13b670e7e135a9a198a99c2595abea3f395e0544",
+      "targetBytes": 18169,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/video-studio/src/video-text-client.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/video-text-client.ts",
+      "targetSha256": "3c87d245ab22bdde93f68197b5c7eb4ebec7fda88ae2323b6fdba493fdaf3dae",
+      "targetBytes": 19162,
+      "evidence": "B",
+      "targetOwned": true
+    }
+  ],
+  "targetDigestsRefreshedAt": "2026-11-03T20:06:45.123244+00:00"
+}

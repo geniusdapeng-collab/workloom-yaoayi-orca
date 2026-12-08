@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "pengmanager.target-adaptation/v2",
+  "id": "T-2026-1104-0004",
+  "engineBaselineCommit": "a544ab8b068790bfb14b7977efc81b33897fc9de",
+  "engineBaselineTree": "2f1a5835d4363496efd692fd4434506e28254e70",
+  "generatedAt": "2026-11-03T17:15:47.210137+00:00",
+  "scope": "Bind native typed video duration across start and scoped resume; source upstream pin unchanged.",
+  "sourceOverlayCount": 4,
+  "files": [
+    {
+      "path": "apps/server/src/video/router.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/router.ts",
+      "targetSha256": "2387a38f603955e472f6b0117ddc92225efc25a2aee3e892ad88c0d8ffd5094c",
+      "targetBytes": 93296,
+      "evidence": "B",
+      "sourceSha256": "d6d20e0704d355d51841e792982bc16081ed62b9f3c010a924dcb491de7155bf",
+      "sourceBytes": 85845
+    },
+    {
+      "path": "apps/server/src/video/studio-start.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/studio-start.test.ts",
+      "targetSha256": "258e3caf95cec37a5d17280ca98c29056714618ac5fc188e43e1f86be7cc6f1c",
+      "targetBytes": 13701,
+      "evidence": "B",
+      "sourceSha256": "954bf6f7b51b30547b2ddbdb5c1ff041f7f8e608cc0ed6fe288d05fb7b78d93b",
+      "sourceBytes": 10054
+    },
+    {
+      "path": "packages/video-studio/src/constraint-compiler.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/constraint-compiler.test.ts",
+      "targetSha256": "a68114ec9fe96a7c6316088bbd4721e3c805a5f32ab06324d7115a8aa223dabe",
+      "targetBytes": 13660,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/video-studio/src/constraint-compiler.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/constraint-compiler.ts",
+      "targetSha256": "7591113e569d3a957303d541cdd98cda233308355c6dab51d5b5aa9536fcbcd8",
+      "targetBytes": 31219,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/video-studio/src/studio.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/studio.test.ts",
+      "targetSha256": "95ae7020f82f28f022d7827de42ebbba4e789b8e7c8f4f84868f4a72f5df5b33",
+      "targetBytes": 56467,
+      "evidence": "B",
+      "sourceSha256": "d7c9e3958490e67a1bdf42c05b3791200ca474b6e667885c591cb832d03ccaf8",
+      "sourceBytes": 37741
+    },
+    {
+      "path": "packages/video-studio/src/studio.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/studio.ts",
+      "targetSha256": "0284bc329ca3a85b45ee2f251c7bf22ffc02b1375501fcbc1547a1ac28aa5234",
+      "targetBytes": 56469,
+      "evidence": "B",
+      "sourceSha256": "14c37bfe06bb8e723e6c7c50a7871b6276592eb770a4b2b273a96a6ff35c431b",
+      "sourceBytes": 41259
+    }
+  ],
+  "targetDigestsRefreshedAt": "2026-11-03T19:33:47.608435+00:00"
+}

@@ -1,0 +1,1159 @@
+{
+  "schemaVersion": "pengmanager.target-adaptation/v2",
+  "id": "pengmanager-host-integration",
+  "engineBaselineCommit": "c0aca4a62a1d53fd4eccab7865668b7250c22ebc",
+  "engineBaselineTree": "006fc470b6c911f5cc89daccbf3d16ebbe51c208",
+  "generatedAt": "2026-10-29T18:55:24.000Z",
+  "scope": "Post-rebind PengManager host integration: process-only model configuration, marketing fact and product visual authority, host-bound portraits, local runtime/capability entrypoints, PengManager tools and tests.",
+  "upstreamUpgradeClaimed": true,
+  "wholeEngineUpgradeClaimed": true,
+  "sourceOverlayCount": 91,
+  "targetOwnedFileCount": 53,
+  "targetOwnedByTop": {
+    "apps": 7,
+    "bundles": 8,
+    "docs": 1,
+    "NOTICE": 1,
+    "packages": 18,
+    "PENGMANAGER_RUNTIME.md": 1,
+    "pengmanager-capabilities.json": 1,
+    "pengmanager-toolchain.lock.json": 1,
+    "scripts": 10,
+    "UPSTREAM_README.md": 1,
+    "vendor": 4
+  },
+  "files": [
+    {
+      "path": ".env.example",
+      "targetPath": "engines/video-edit/.env.example",
+      "sourceSha256": "60de238c1a1c3ce445402dc44c40a8d640bcbded1ff012e17d021380756a1f7f",
+      "targetSha256": "773b3d1bcd3b6af077e8a09c96259108d1898b3a61c2a61365d43da48155ba31",
+      "sourceBytes": 12560,
+      "targetBytes": 13100
+    },
+    {
+      "path": "apps/server/src/index.ts",
+      "targetPath": "engines/video-edit/apps/server/src/index.ts",
+      "sourceSha256": "aaade3806bebe0001e8c46af0e7f0076f1fc2b098f741736a6a92dd0f81f3274",
+      "targetSha256": "b548f8ebb9935b3ac0580d07a3fe550b1c5b52a125cec3eeeac10aeb3ca8bba0",
+      "sourceBytes": 21028,
+      "targetBytes": 21327
+    },
+    {
+      "path": "apps/server/src/service/bundle.ts",
+      "targetPath": "engines/video-edit/apps/server/src/service/bundle.ts",
+      "sourceSha256": "486b8661226e6ccfbe5502d4715286f288657639e8a64275b5c751bddfb046ea",
+      "targetSha256": "964d2b1c474047e4dd6ae09f4a49f96b6910dd72b3af98bf031957ff1dffbb9f",
+      "sourceBytes": 60993,
+      "targetBytes": 61000
+    },
+    {
+      "path": "apps/server/src/service/llm.ts",
+      "targetPath": "engines/video-edit/apps/server/src/service/llm.ts",
+      "sourceSha256": "ab4794f52733bdf57806cd033070f1d07b38a3994d30d397a5bfc16f380e9eb4",
+      "targetSha256": "b57b10c6466ef9500c096359c89b3a220d3cf48f2b9ec67a3b261f217f5f1765",
+      "sourceBytes": 5027,
+      "targetBytes": 5128
+    },
+    {
+      "path": "apps/server/src/trpc/router.ts",
+      "targetPath": "engines/video-edit/apps/server/src/trpc/router.ts",
+      "sourceSha256": "e6bc963831c986cd5d671a024a3882586494be8d016ca5677d5cf796c6d0340a",
+      "targetSha256": "e6c52188aaab3dd93add44e77c90de902e58c23911041b0063d5c18244184912",
+      "sourceBytes": 206606,
+      "targetBytes": 206315
+    },
+    {
+      "path": "apps/server/src/video/film-worker.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/film-worker.test.ts",
+      "sourceSha256": "f081163d01434dc9ebc9b89723ea23982ddada13e0be286cfb60e5330ae03987",
+      "targetSha256": "5950a152ad5139a2d9d898dd4b1fd0809c4d207ea62ea787db1eccb23c30faa1",
+      "sourceBytes": 8054,
+      "targetBytes": 13084
+    },
+    {
+      "path": "apps/server/src/video/film-worker.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/film-worker.ts",
+      "sourceSha256": "ab4daab2e8a7ac0d046cf82cc4a5b596cd428316c0c2e45b1787bf1e1a2b0b1b",
+      "targetSha256": "0b064cacb7df5c29eca899d5c471ccf715e2ab57c923546a6d2ca593328d8c1b",
+      "sourceBytes": 57863,
+      "targetBytes": 61140
+    },
+    {
+      "path": "apps/server/src/video/gate-policy.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gate-policy.test.ts",
+      "sourceSha256": "b1645d72c9990cd758892684cb2f6f6d30f6e9ae9c31450955ef32d25ff3fcd3",
+      "targetSha256": "ed57df42d2f004f922616191b4ca3f9c18b9acaccc4a05b11a71c21392396717",
+      "sourceBytes": 5411,
+      "targetBytes": 10276
+    },
+    {
+      "path": "apps/server/src/video/gate-policy.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/gate-policy.ts",
+      "sourceSha256": "eab9513a95830cb23472792957f6d6002277254360ef6d75464ac93b591c4d0c",
+      "targetSha256": "67acbd661022503575f54cb44f7f67c68576f0fa19fff1450217350114ee7983",
+      "sourceBytes": 15416,
+      "targetBytes": 17820
+    },
+    {
+      "path": "apps/server/src/video/marketing-authority.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/marketing-authority.test.ts",
+      "sourceSha256": "b9e697a9568fed920fb0c138505f97ebb8dbdd8c8ae5b244461f34c9d834b5c5",
+      "targetSha256": "58ccd0e21692b5585531ff80d12ec21bc006ddb4182941525c4134bfefee5584",
+      "sourceBytes": 34358,
+      "targetBytes": 46111
+    },
+    {
+      "path": "apps/server/src/video/marketing-authority.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/marketing-authority.ts",
+      "sourceSha256": "6e7dac86e9f1509d270fbdf619d2d13f162ab5e892556df86dbc6bfcfd59dcc6",
+      "targetSha256": "953a0702c6e273e3a00fecaf20546b5c8ae4d93eba42edcca84e6fd103ea52b9",
+      "sourceBytes": 38033,
+      "targetBytes": 53270
+    },
+    {
+      "path": "apps/server/src/video/marketing-facts.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/marketing-facts.test.ts",
+      "sourceSha256": "3a5d7590d24ef14d71ca17fd95ad489b037ed9bb4b093459e7b88f86ab4100a8",
+      "targetSha256": "4bc28a162849b418d110f0f3b3ba814470331b2e86a4170c38ed8cf225452ff0",
+      "sourceBytes": 9029,
+      "targetBytes": 9966
+    },
+    {
+      "path": "apps/server/src/video/marketing-facts.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/marketing-facts.ts",
+      "sourceSha256": "1365253356d3ab14c8d7e411a13b19b21b5ea9371bbf0cd2f083b073fc6c883b",
+      "targetSha256": "d98c83ac86e0aa7d4303fe00d4debf9b95b4cae2cb511ffc8ca2a6e3f4509462",
+      "sourceBytes": 9725,
+      "targetBytes": 18314
+    },
+    {
+      "path": "apps/server/src/video/marketing-gate-evidence.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/marketing-gate-evidence.test.ts",
+      "sourceSha256": "7969af87410331faaea0517ae5c7fda1b4cc7ae657b26341373e58c3c795140f",
+      "targetSha256": "9f6876000142a9b84c6a78008bd53fa1c913965a686db96afcb73a44dfd34861",
+      "sourceBytes": 18370,
+      "targetBytes": 21716
+    },
+    {
+      "path": "apps/server/src/video/marketing-gate-evidence.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/marketing-gate-evidence.ts",
+      "sourceSha256": "562aac782279c145445238000b7e82f30af713fd7ee3bed7dc64dcf06c6138c0",
+      "targetSha256": "9b590b5e6cea3485e9768fc09d8042eef297d8625eeebc03611b4cf25aeb9f4e",
+      "sourceBytes": 11184,
+      "targetBytes": 12892
+    },
+    {
+      "path": "apps/server/src/video/studio-worker.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/studio-worker.test.ts",
+      "sourceSha256": "e1c773ba82f946fb5d96b01a849add09690f9bec2c784e0fb22090f68b11c563",
+      "targetSha256": "13b9fb490a83ca470f1b2d58b671be6fe7b0e812f517b11f55ea1f655ff463be",
+      "sourceBytes": 70710,
+      "targetBytes": 82698
+    },
+    {
+      "path": "apps/server/src/video/studio-worker.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/studio-worker.ts",
+      "sourceSha256": "07354cb03c4056746be5cec40cb0f6fc11ff027f9a059c66ec872844cc896576",
+      "targetSha256": "97418e913d46e3165ea79d2d8235a7ae169c11de5fc5ecdf1e2e5e8eaa0a9603",
+      "sourceBytes": 90435,
+      "targetBytes": 104088
+    },
+    {
+      "path": "apps/server/src/voice/station.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/voice/station.test.ts",
+      "sourceSha256": "d5d3f29b519607c2affd013151b54a918210d2a013aae1a4ab6a292c018dce2c",
+      "targetSha256": "e9645dd4de678a38be6b2a1f88639f6d5752fea74363ea8273f8d89c62597d60",
+      "sourceBytes": 11833,
+      "targetBytes": 12728
+    },
+    {
+      "path": "apps/server/src/voice/station.ts",
+      "targetPath": "engines/video-edit/apps/server/src/voice/station.ts",
+      "sourceSha256": "731cde7f13fc89989ec3062728c0e487af0ae7a07d3430f83d996896160a3e84",
+      "targetSha256": "4c7b5d55c37614f1b9ca0176a99064e14ccec98f25d622013d421bd45bd04e20",
+      "sourceBytes": 11640,
+      "targetBytes": 11775
+    },
+    {
+      "path": "apps/web/src/components/SimBanner.tsx",
+      "targetPath": "engines/video-edit/apps/web/src/components/SimBanner.tsx",
+      "sourceSha256": "cfd0b5cc6fba1bc02a8da030cb4661a81c382783f87f73dfefd197de3087cf6c",
+      "targetSha256": "cf7d386642547071442b62504ecef388c716e0df96e8bf862d0df47e0956bdce",
+      "sourceBytes": 3714,
+      "targetBytes": 3753
+    },
+    {
+      "path": "apps/web/src/pages/onboarding/Onboarding.tsx",
+      "targetPath": "engines/video-edit/apps/web/src/pages/onboarding/Onboarding.tsx",
+      "sourceSha256": "b708c03659be52cfa619b4140aceef57e67e2400f10def14202701893a60c273",
+      "targetSha256": "2e1cf2e07a97f718b676482b1bfd883d668a7ed58f930d78b01acbc0ea3ad4d7",
+      "sourceBytes": 36606,
+      "targetBytes": 37097
+    },
+    {
+      "path": "bundles/ai-video/bundle.json",
+      "targetPath": "engines/video-edit/bundles/ai-video/bundle.json",
+      "sourceSha256": "95b2feeac7f88559aaba3d9f98f765e2a7997cfd8e25d371d14d790d13c387ff",
+      "targetSha256": "20f00798c3d887c96698fd0f9bd0101d0ab9af64d0f883be1e3b13178e0642de",
+      "sourceBytes": 142775,
+      "targetBytes": 143389
+    },
+    {
+      "path": "bundles/ai-video/connectors/post-bridge/core.mjs",
+      "targetPath": "engines/video-edit/bundles/ai-video/connectors/post-bridge/core.mjs",
+      "sourceSha256": "d863174e00a80a015434ae937caefce279ddaa1ab038558e48ac69a900cbdd10",
+      "targetSha256": "2db54c59f42cb01bd2b5acf4b069cde0d0522ac8bc93126f5797e3751ef16bdc",
+      "sourceBytes": 293792,
+      "targetBytes": 294896
+    },
+    {
+      "path": "bundles/ai-video/connectors/post-bridge/post-cli-media.test.ts",
+      "targetPath": "engines/video-edit/bundles/ai-video/connectors/post-bridge/post-cli-media.test.ts",
+      "sourceSha256": "f44eb9a1acf1cfa5c718fe9c89a2457ac89de9a47792ab214ab138b94f578ad1",
+      "targetSha256": "cec3e3bee261ff166862577181e9bc03fad1f46dd0247f75fff1fdaf325095c5",
+      "sourceBytes": 23375,
+      "targetBytes": 23319
+    },
+    {
+      "path": "bundles/ai-video/connectors/post-bridge/quality-gate.mjs",
+      "targetPath": "engines/video-edit/bundles/ai-video/connectors/post-bridge/quality-gate.mjs",
+      "sourceSha256": "607ab07f064ed8f412ca8037555afcb64051c995f99a991b6670f4affaf1d310",
+      "targetSha256": "ecca53aa3fbd99c8fa86e43493d3e851cc0d56456102b902bb7e7235632ae607",
+      "sourceBytes": 45673,
+      "targetBytes": 45868
+    },
+    {
+      "path": "bundles/ai-video/library/characters/model-01-chen-zhuo/gates.jsonl",
+      "targetPath": "engines/video-edit/bundles/ai-video/library/characters/model-01-chen-zhuo/gates.jsonl",
+      "sourceSha256": "e781d77b20357a1bc049fff8c2865c66e9ac32f618e6934d95db0900c9e7f0c3",
+      "targetSha256": "745e5b8a34c93103ac2212a83565d07e15ea95e0c5db11874a3252c46c1cb814",
+      "sourceBytes": 3820,
+      "targetBytes": 3553
+    },
+    {
+      "path": "bundles/ai-video/library/characters/model-01-chen-zhuo/reviews/v3-2026-09-24T16-22-40-535Z.json",
+      "targetPath": "engines/video-edit/bundles/ai-video/library/characters/model-01-chen-zhuo/reviews/v3-2026-09-24T16-22-40-535Z.json",
+      "sourceSha256": "adc96cc7e0dc213442b2128319fb4ad25ae805c9715c0f5889ba2e701a1d0946",
+      "targetSha256": "98e56fa2e5880f470913430327e5e30dc44483e0f4030cdbe4767cf1b9fa78e5",
+      "sourceBytes": 1727,
+      "targetBytes": 1015
+    },
+    {
+      "path": "bundles/ai-video/library/characters/model-01-chen-zhuo/reviews/v3-2026-09-24T16-23-24-545Z.json",
+      "targetPath": "engines/video-edit/bundles/ai-video/library/characters/model-01-chen-zhuo/reviews/v3-2026-09-24T16-23-24-545Z.json",
+      "sourceSha256": "b749b81b525005c56c90f5b0f60bd07b433a46a39d10ec095dd1f24ce39c2ae2",
+      "targetSha256": "365d40f6dd1ae9b142db33d195bb703a07975e853418452d92fb01154113cb18",
+      "sourceBytes": 1727,
+      "targetBytes": 1015
+    },
+    {
+      "path": "bundles/ai-video/library/characters/model-01-chen-zhuo/reviews/v3-2026-09-24T16-42-00-544Z.json",
+      "targetPath": "engines/video-edit/bundles/ai-video/library/characters/model-01-chen-zhuo/reviews/v3-2026-09-24T16-42-00-544Z.json",
+      "sourceSha256": "0ab11ea3c79aa4dbb0207e5544cfd073d9007723be89692f711cc2c408c80e1e",
+      "targetSha256": "a157129bc5c5a5693b2508ca17122e595f8ab86fad44d2402561406aae53599f",
+      "sourceBytes": 2833,
+      "targetBytes": 2121
+    },
+    {
+      "path": "bundles/ai-video/library/characters/model-01-young-rider/gates.jsonl",
+      "targetPath": "engines/video-edit/bundles/ai-video/library/characters/model-01-young-rider/gates.jsonl",
+      "sourceSha256": "8a6817477c270b7b0f29e651fd311a5d6e1f5c70bdfe16539857c60124c35da8",
+      "targetSha256": "f522137c406294b897702b5962443166e55f23e86ace0f0b5c3292c5d7b63ce9",
+      "sourceBytes": 4672,
+      "targetBytes": 8360
+    },
+    {
+      "path": "bundles/geo-growth/connectors/visual-bridge/executor.ts",
+      "targetPath": "engines/video-edit/bundles/geo-growth/connectors/visual-bridge/executor.ts",
+      "sourceSha256": "239bbabb4e59e09000e3e9c27b04bc34c619ae44bf525ca6866982bb5fc8ef59",
+      "targetSha256": "9e49fe927a7e3f9c429d389350f97d4f942cce3cc7e555e6566a37a062d25355",
+      "sourceBytes": 9598,
+      "targetBytes": 9627
+    },
+    {
+      "path": "docs/ai-video-workbench-guide.md",
+      "targetPath": "engines/video-edit/docs/ai-video-workbench-guide.md",
+      "sourceSha256": "6effdf4eba7dc4192c157d555b6d615a3b74e09026aeb1a5f883bce22608284c",
+      "targetSha256": "767a13c62c1980949094c186f0f19ee659f6e9f686c45f66535136154a5306e6",
+      "sourceBytes": 50616,
+      "targetBytes": 52888
+    },
+    {
+      "path": "packages/base/bundles/assembly.ts",
+      "targetPath": "engines/video-edit/packages/base/bundles/assembly.ts",
+      "sourceSha256": "fe1ca75d162df195379b42700f080bf9f0ed47e966df952b3f1713fc6f9d2e46",
+      "targetSha256": "f11b33e9eae58ea4c208f10f945135d1221a03123440b40707a71b8802bd7f07",
+      "sourceBytes": 87801,
+      "targetBytes": 89158
+    },
+    {
+      "path": "packages/base/model-router/index.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/index.ts",
+      "sourceSha256": "50d387ef5479e9bebfc2125236d201006e539fc2c2bdda488ac939699b559ade",
+      "targetSha256": "71464ee5c55a02651ca8cf0ea401c60474bc84e4f1a16fe0bffeae29f88c6047",
+      "sourceBytes": 815,
+      "targetBytes": 853
+    },
+    {
+      "path": "packages/base/model-router/pool.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/pool.ts",
+      "sourceSha256": "eeb063c22c69a19e9372f2cce7f23a5bcbaeaac999694c8030e93394500594a6",
+      "targetSha256": "40424d1cb3764752a4430424c45aac39be57c49367cedcc24e3f2da3e38c9bf2",
+      "sourceBytes": 5575,
+      "targetBytes": 7450
+    },
+    {
+      "path": "packages/base/model-router/providers-options.test.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/providers-options.test.ts",
+      "sourceSha256": "eff64128f298149f5fa937aac1e027b9754702b3f87c9d0e01f55dee3d646d49",
+      "targetSha256": "8e1fca65c1e4f5d19848d7e7b2b98701a9a6353678f8d6887b6e68af91c92345",
+      "sourceBytes": 4413,
+      "targetBytes": 6268
+    },
+    {
+      "path": "packages/base/model-router/providers.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/providers.ts",
+      "sourceSha256": "8e36abcac47cd856b5ff7b72df36f970237ae4b8534867fddc17928f47025f34",
+      "targetSha256": "9f97991305adf80c84a09a6a2c25ec0170818dca3ca9acbddc04297872455afb",
+      "sourceBytes": 7183,
+      "targetBytes": 20277
+    },
+    {
+      "path": "packages/base/model-router/router-v3.test.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/router-v3.test.ts",
+      "sourceSha256": "d5b5f11e8e38c76780754ecc2197ea310967fe2a40ebe6408477c53b88e77811",
+      "targetSha256": "e0de83009268c0c33976ba6c32265c0c185a57f43d0b7785501c6db1f8549241",
+      "sourceBytes": 18405,
+      "targetBytes": 25159
+    },
+    {
+      "path": "packages/base/model-router/router.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/router.ts",
+      "sourceSha256": "ea2ca5f52a035f18071bf918f3e188f4330567cf50e10bbd966fc5d2a7f16ddf",
+      "targetSha256": "7717d2b3a3eb7e9c49ca942de32a0a5b05a984ebc236f4dec6062c720d5f1923",
+      "sourceBytes": 23504,
+      "targetBytes": 18560
+    },
+    {
+      "path": "packages/base/model-router/token-budget.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/token-budget.ts",
+      "sourceSha256": "2ba45a8fec1bccee763541e30d7a28a131a8c34e8f87897da522222999dda372",
+      "targetSha256": "da1298f16877b36def65b6e580a318213bf7314a33ec1f840115282b5402f64a",
+      "sourceBytes": 1354,
+      "targetBytes": 3970
+    },
+    {
+      "path": "packages/base/package.json",
+      "targetPath": "engines/video-edit/packages/base/package.json",
+      "sourceSha256": "d6b309b67a0a23b7465b758210e3647194c44489ad2b9a3e19d68af8ebfe6e2a",
+      "targetSha256": "28e8e733a0308cf1221e4dafb294c55e8b92dd01c0061fb317d3ea18cbcda7d8",
+      "sourceBytes": 2039,
+      "targetBytes": 2067
+    },
+    {
+      "path": "packages/base/workdata/recall.ts",
+      "targetPath": "engines/video-edit/packages/base/workdata/recall.ts",
+      "sourceSha256": "6c7a88607aca9ef3b3d9949e5a9e8d46d0f4182b42643169dbed3062ed54859e",
+      "targetSha256": "5a88d9248ec252cb4900243d4d94fd88af97726305504924e36b718790287581",
+      "sourceBytes": 11425,
+      "targetBytes": 11674
+    },
+    {
+      "path": "packages/runtime/src/assembly.ts",
+      "targetPath": "engines/video-edit/packages/runtime/src/assembly.ts",
+      "sourceSha256": "24dc365fb6eade190f825a5bc1effd2ae78c84bf65def0891c7bbaa4723a3007",
+      "targetSha256": "6cb52b4873a5a3b3351096c34ec10238314adb7c5c485a9cd1fd4ac73853a130",
+      "sourceBytes": 4702,
+      "targetBytes": 5593
+    },
+    {
+      "path": "packages/runtime/src/loop.ts",
+      "targetPath": "engines/video-edit/packages/runtime/src/loop.ts",
+      "sourceSha256": "ae4ec887d54baf5af27591f6c1a1a3684e761bf6c2c31a622b2fa2f3bfbc9d7e",
+      "targetSha256": "d317846ccc76f366748e431b56e22c9618bec022a73524567eb4a7f3c7b247d4",
+      "sourceBytes": 68116,
+      "targetBytes": 68232
+    },
+    {
+      "path": "packages/video-studio/src/archive/stage-runner.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/archive/stage-runner.test.ts",
+      "sourceSha256": "9593451732355ae263cc3a73cfafac4e2b722e23f577332e388a10364b456bbc",
+      "targetSha256": "c2df5e739e32f2ce492569d607888d3c31b6b2bb9eec3e146661e6d33406d39e",
+      "sourceBytes": 16017,
+      "targetBytes": 16432
+    },
+    {
+      "path": "packages/video-studio/src/archive/stage-runner.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/archive/stage-runner.ts",
+      "sourceSha256": "0eb64a0ecffde9f967da552f30506f7ee8042467335ee704ac9a55d4819d60e0",
+      "targetSha256": "6ce1577725a27f96345503ce5940ba358fe1795d36e8d61d75801cee27b207e7",
+      "sourceBytes": 15503,
+      "targetBytes": 15648
+    },
+    {
+      "path": "packages/video-studio/src/data-mining-engine.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/data-mining-engine.test.ts",
+      "sourceSha256": "4e36ae85e7a2d6518f8418e705b8a6cca1838b53420279c94e13ce7255c9f12f",
+      "targetSha256": "d7660fb9954f0edb022a56096ff5651db0a9c27bb69b456a6de4abb7a93445e9",
+      "sourceBytes": 10708,
+      "targetBytes": 11766
+    },
+    {
+      "path": "packages/video-studio/src/film-contracts.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/film-contracts.test.ts",
+      "sourceSha256": "f06311b3134a1ce1361e91484182e01e982c58d1cf3d23a1fa293858000a06a5",
+      "targetSha256": "f63ca05f63e2571414c0f4a971a43f6d359f5609cd5f86d6df7c9566361192d4",
+      "sourceBytes": 13258,
+      "targetBytes": 13004
+    },
+    {
+      "path": "packages/video-studio/src/film-contracts.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/film-contracts.ts",
+      "sourceSha256": "637fe1edac5c355925e16ea661baf065d0a49717adbee24116361236a19fb3f8",
+      "targetSha256": "8cddbe02059ea5f845ca59aaee33591655d20f6bdad2e1215532c2e5d516e2a7",
+      "sourceBytes": 11184,
+      "targetBytes": 10277
+    },
+    {
+      "path": "packages/video-studio/src/film-worker-channel.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/film-worker-channel.ts",
+      "sourceSha256": "e927e41b52a840b8f82dcc5a3390c6e2ab07e073b9347ef5dff17189a247c8b2",
+      "targetSha256": "32f0e3a4556bc02e2bca48faab0f8121df234874873a5278f13f12070bd2488a",
+      "sourceBytes": 16682,
+      "targetBytes": 16705
+    },
+    {
+      "path": "packages/video-studio/src/index.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/index.ts",
+      "sourceSha256": "f0eda1fc928506ea98308bb23e5b83ca2cce7e0bc305742c8134da55b99f7924",
+      "targetSha256": "de4c82f085a228fe3b4feeba1f54487db7b44494b86e4886dae088c6de807911",
+      "sourceBytes": 3291,
+      "targetBytes": 3901
+    },
+    {
+      "path": "packages/video-studio/src/llm-adapter.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/llm-adapter.ts",
+      "sourceSha256": "36fe2821fb973c76222061c965a026a12c710c488aa962e8f64c6c48f005bac5",
+      "targetSha256": "56cee08f3c453dbbda7ea2e36eada8946e4d135017708507551ec4f848c3e101",
+      "sourceBytes": 20113,
+      "targetBytes": 20016
+    },
+    {
+      "path": "packages/video-studio/src/llm-config.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/llm-config.test.ts",
+      "sourceSha256": "e2129f599042f003380d01e6a0bf1bf41e0ff1494d59f8024263aebf547a245d",
+      "targetSha256": "d8cd326c50822fd1ff29a72fb9da05080ed5704e590d2c13618b05a40988bec5",
+      "sourceBytes": 2479,
+      "targetBytes": 3626
+    },
+    {
+      "path": "packages/video-studio/src/llm-config.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/llm-config.ts",
+      "sourceSha256": "db39e68179b0ed10fa631496accc9953f09006d975f3f8573090fb8ec4699ab0",
+      "targetSha256": "40ddafc4e0419966a250bcf0f4814afeace80cf7688135b3946617e62dd1a877",
+      "sourceBytes": 2878,
+      "targetBytes": 3983
+    },
+    {
+      "path": "packages/video-studio/src/plausibility-review.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/plausibility-review.test.ts",
+      "sourceSha256": "7cf21d4b868ee70ec7f9eb9a402ed8bcb67808fd6186af36f1a3666485ab01a5",
+      "targetSha256": "e3ba059e620e34a48a1e64fd3793793e65e55d845a7d06272155febb2f318569",
+      "sourceBytes": 7137,
+      "targetBytes": 8111
+    },
+    {
+      "path": "packages/video-studio/src/plausibility-review.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/plausibility-review.ts",
+      "sourceSha256": "37243f85ce9f852df6a2ff572796aeac6c23f120acef5947f6b74b6579629644",
+      "targetSha256": "1e74b8770e444800b3d21cae924048b3c208f1a4f82e9e933988031988f642c9",
+      "sourceBytes": 18381,
+      "targetBytes": 18904
+    },
+    {
+      "path": "packages/video-studio/src/prd-authority-bridge.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/prd-authority-bridge.test.ts",
+      "sourceSha256": "d68173f607842fdf1ff7d18d8d7c327b4abeaae4163a71026b80e0ed933abd7f",
+      "targetSha256": "a1f2340ec0c830ca121bdb16f40ee314b32c7c6dd0cf3eca4c5c7e1deb04be38",
+      "sourceBytes": 152458,
+      "targetBytes": 157155
+    },
+    {
+      "path": "packages/video-studio/src/prd-authority-bridge.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/prd-authority-bridge.ts",
+      "sourceSha256": "47e98fbc5e7e24807d40b23cce667bad57045b518d2d1c7ed95844f149cf165a",
+      "targetSha256": "30e8319334704d6ef2d152099cce9c862577ef7c61c4e3edb42283efe199604f",
+      "sourceBytes": 81284,
+      "targetBytes": 115300
+    },
+    {
+      "path": "packages/video-studio/src/prd-authority.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/prd-authority.test.ts",
+      "sourceSha256": "2f6096496b72de90fe558e592b5716ad04355d2a59a1cc1c9da6560f644a0e08",
+      "targetSha256": "9628701031c50ec59845db743bc8e498196c8ca144dae09a8d8d62221f7c3119",
+      "sourceBytes": 33825,
+      "targetBytes": 44210
+    },
+    {
+      "path": "packages/video-studio/src/prd-authority.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/prd-authority.ts",
+      "sourceSha256": "fa0c7713e61a6dff8106579b0d07e6c2049f3cca43466efb1f4703d0044c6fb4",
+      "targetSha256": "89c26aa5b9f92f707c80ffc80014d29f8a6901b17a62ad7b858ad07ce19fac72",
+      "sourceBytes": 30063,
+      "targetBytes": 40893
+    },
+    {
+      "path": "packages/video-studio/src/producer-gate.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/producer-gate.test.ts",
+      "sourceSha256": "c40418fdd4a132866034945ac7425bac4f22ca3fceb02dec3e1aca360538b6ee",
+      "targetSha256": "94de3a01696d80137db0accb058861dd053853151483b0c537f05a3bd8a73750",
+      "sourceBytes": 33373,
+      "targetBytes": 21067
+    },
+    {
+      "path": "packages/video-studio/src/producer-gate.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/producer-gate.ts",
+      "sourceSha256": "b04b1cc09b7fb44f13568c589aa5a0e9e3d562b30544adb0c00f923a30784a41",
+      "targetSha256": "146bd47fb5b49a077ea534282141dee485fb516fe387e906cf2bd1ef64822c75",
+      "sourceBytes": 36535,
+      "targetBytes": 36985
+    },
+    {
+      "path": "packages/video-studio/src/requirement-authority.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-authority.test.ts",
+      "sourceSha256": "b9ddfbb7f48277976df7ce1fc2b6227321126ea965cbcaab0749202ad71b7719",
+      "targetSha256": "3e372c980c48979db13d4a43120a9bc8062968ed58fd8e0986cc6ad9a7105376",
+      "sourceBytes": 30605,
+      "targetBytes": 32831
+    },
+    {
+      "path": "packages/video-studio/src/requirement-authority.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-authority.ts",
+      "sourceSha256": "5cb43f08041d0df1668684f5c378cd08e5d264f96fd86011ad6dcc2cc60e3eb2",
+      "targetSha256": "23f57bb286a5f533c67f50da57a2afcac2cad7985591b30171fd59c0edfb679c",
+      "sourceBytes": 12270,
+      "targetBytes": 15319
+    },
+    {
+      "path": "packages/video-studio/src/requirement-contract-production-bridge.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-contract-production-bridge.test.ts",
+      "sourceSha256": "4fd0cf15463e526f3f9768b6590298e1718c98bffb107e03514e5fc8ece6162d",
+      "targetSha256": "04bad529941ff0c0184db3ba99d941be700355a4766af0ed93cca37dc4ef28c4",
+      "sourceBytes": 59825,
+      "targetBytes": 78774
+    },
+    {
+      "path": "packages/video-studio/src/requirement-contract.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-contract.test.ts",
+      "sourceSha256": "bce94809dcccd609c61dad9dcd68c10a909565abb0603da12d651f4d261420b0",
+      "targetSha256": "5087ffa9efc34e1ad6ce301ca1fe9566f403cdbad2c2f7e8bb9650c0aa35e427",
+      "sourceBytes": 52098,
+      "targetBytes": 66653
+    },
+    {
+      "path": "packages/video-studio/src/routed-adapter.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/routed-adapter.test.ts",
+      "sourceSha256": "87641ebcbc52738094d39080b98e77dcd8424d6ceff228e7be1777b1f47a78cb",
+      "targetSha256": "0b7a20bf5ae7a8de1cba5c8717152b6037d046f3fe0af8c909dce2fafc9bf227",
+      "sourceBytes": 14193,
+      "targetBytes": 15519
+    },
+    {
+      "path": "packages/video-studio/src/routed-generation.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/routed-generation.test.ts",
+      "sourceSha256": "99ac218f43c5ecdaec62b757a9463feef8c23c4b214a0427ca29a473fc9c50e7",
+      "targetSha256": "2ef8857b58aa30f9960cbe7ff166667fbe01c65a5932045cb561906e9d428993",
+      "sourceBytes": 9623,
+      "targetBytes": 12529
+    },
+    {
+      "path": "packages/video-studio/src/studio.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/studio.test.ts",
+      "sourceSha256": "2dcfc91a14f3214cae909896d76fdab8469ccd0281ea6be996f18d940751f7b5",
+      "targetSha256": "95ae7020f82f28f022d7827de42ebbba4e789b8e7c8f4f84868f4a72f5df5b33",
+      "sourceBytes": 35942,
+      "targetBytes": 56467
+    },
+    {
+      "path": "packages/video-studio/src/studio.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/studio.ts",
+      "sourceSha256": "c08ff3a534ab41b79e0ffa392acde8cd4e0e48535154d9868b471e3435502d19",
+      "targetSha256": "0284bc329ca3a85b45ee2f251c7bf22ffc02b1375501fcbc1547a1ac28aa5234",
+      "sourceBytes": 33809,
+      "targetBytes": 56469
+    },
+    {
+      "path": "packages/video-studio/src/vendor-compat.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/vendor-compat.test.ts",
+      "sourceSha256": "a265b3dee29498ab532682b77081070a96b2b30ea3795fe7779cde44f3c8c6f6",
+      "targetSha256": "4ca9c5817d351863083aaee729ba0e294a73606ca9e409b2b9c8dbb7e87a42a7",
+      "sourceBytes": 58983,
+      "targetBytes": 73821
+    },
+    {
+      "path": "packages/video-studio/src/vendor-compat.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/vendor-compat.ts",
+      "sourceSha256": "c76a74494514c1d59e169a5e7f29a723691c401fcdf20f7404a32ee5ff79cec3",
+      "targetSha256": "495a383687d1cb999a04ca4596d54c4389bfe9c85d3c219731ba57c83df6c225",
+      "sourceBytes": 110847,
+      "targetBytes": 120298
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "targetPath": "engines/video-edit/pnpm-lock.yaml",
+      "sourceSha256": "834833a61b50ff153fd0ed456a306d5fe0a3d2bffb51b8665fc0cf8b85d684e8",
+      "targetSha256": "6c13d3b6da9c3658653af2887fd872a2f37a4d57b58bcacb1dbb682fbcdc0b8f",
+      "sourceBytes": 273793,
+      "targetBytes": 274062
+    },
+    {
+      "path": "README.md",
+      "targetPath": "engines/video-edit/README.md",
+      "sourceSha256": "f64edcfa652171195a52bd76bba5be664d9f9b7359e715a1dbbbc10409b7b51c",
+      "targetSha256": "361782ec2bcad2d14180aebda2870f144aaf653162e477877aad7a3d62649fc4",
+      "sourceBytes": 40574,
+      "targetBytes": 42076
+    },
+    {
+      "path": "scripts/ci/install-private-ui.mjs",
+      "targetPath": "engines/video-edit/scripts/ci/install-private-ui.mjs",
+      "sourceSha256": "cf9d8490f2a8aca3a99a5baba04f2457a416a146db491b67d5dc23909413265c",
+      "targetSha256": "1610b71bd27f8bba9fdc4b5f72d589a93d4641612526cbab90eb24d601e86b2e",
+      "sourceBytes": 3757,
+      "targetBytes": 3840
+    },
+    {
+      "path": "scripts/ci/install-private-ui.test.mjs",
+      "targetPath": "engines/video-edit/scripts/ci/install-private-ui.test.mjs",
+      "sourceSha256": "af2cf57d818188893601287cd2fc44ada865d719f763a3bbd6a46fbf763f8b60",
+      "targetSha256": "8046bf8123533a1c6596453539cefd64ecb637dcd3f28acaea82502bd389ae78",
+      "sourceBytes": 18063,
+      "targetBytes": 18268
+    },
+    {
+      "path": "scripts/ci/ui-auth-bootstrap.mjs",
+      "targetPath": "engines/video-edit/scripts/ci/ui-auth-bootstrap.mjs",
+      "sourceSha256": "35426ec0d6ad4e522f271980a8dd57711aab5c94b4bd69b39c68905eed05bb6e",
+      "targetSha256": "6461ba023b81168f29daa15ebaede9cd5b3ff3e53563d084eb920ade21e6b758",
+      "sourceBytes": 28487,
+      "targetBytes": 34673
+    },
+    {
+      "path": "scripts/doctor.sh",
+      "targetPath": "engines/video-edit/scripts/doctor.sh",
+      "sourceSha256": "8cf4d362d7ca25e26eb5c996e0be2f9984067b86e4774007c8bf8579254108bd",
+      "targetSha256": "6616257ddb6b5ddf3f859f11973eb2afa320c2f324eb707fc08299df2720340d",
+      "sourceBytes": 8432,
+      "targetBytes": 8767
+    },
+    {
+      "path": "scripts/tools/edit-post.mts",
+      "targetPath": "engines/video-edit/scripts/tools/edit-post.mts",
+      "sourceSha256": "c0d8c6a6a4d78080bdaebed98b3c3c20d02a10b6a3e29ae93e66ba5c17cb1b74",
+      "targetSha256": "e643a5c913173653f3830fdbb6d18d997a38fe50050f69fbeec061898c315122",
+      "sourceBytes": 74692,
+      "targetBytes": 78701
+    },
+    {
+      "path": "scripts/tools/edit-talk-asr.mts",
+      "targetPath": "engines/video-edit/scripts/tools/edit-talk-asr.mts",
+      "sourceSha256": "5b4923a280c36e9ddfae2cd4353669c19898e17dd86aa7d484e0be88908ab91a",
+      "targetSha256": "48e532e4a4d0b989feee1cda1f15976630b661a698c2135cdefee2bcce21abd6",
+      "sourceBytes": 20051,
+      "targetBytes": 20113
+    },
+    {
+      "path": "scripts/tools/explainer-run.mts",
+      "targetPath": "engines/video-edit/scripts/tools/explainer-run.mts",
+      "sourceSha256": "76a4a5d05f797f870161a310b097774d975b393c400542b4d0fba32622886ea2",
+      "targetSha256": "b59d7b691ea7be3dcfbbfecdc041f85d6ff6f1f8e14b831465a118e487b6d6e4",
+      "sourceBytes": 12369,
+      "targetBytes": 12151
+    },
+    {
+      "path": "scripts/tools/portrait-agent.mts",
+      "targetPath": "engines/video-edit/scripts/tools/portrait-agent.mts",
+      "sourceSha256": "a932fad838df885ccad279d32969336f5e4f5281cd5d642171a15c85e57fef53",
+      "targetSha256": "baa4214c5a496268f8cff9f34b76fb6479336585570044ed22599a1d7aa0be03",
+      "sourceBytes": 32934,
+      "targetBytes": 32507
+    },
+    {
+      "path": "scripts/tools/portrait-set-from-asset.mts",
+      "targetPath": "engines/video-edit/scripts/tools/portrait-set-from-asset.mts",
+      "sourceSha256": "3796e6384269acd8305a80020a14377cc76130c12a93cf31c4e7725542f4743d",
+      "targetSha256": "858d2b1bfe01f418c039923b7201c26076e6311c1bd54dbe672761c22fa48285",
+      "sourceBytes": 35301,
+      "targetBytes": 35221
+    },
+    {
+      "path": "scripts/tools/route-video.mts",
+      "targetPath": "engines/video-edit/scripts/tools/route-video.mts",
+      "sourceSha256": "7963bf2446f365e5ef6d65f9c4645bb341142834075066aaea0e6466df89751f",
+      "targetSha256": "034be9cd67ac0a48b5d3caf47b8dd78a4dc0adebd19a30487ca1e5484cb8d431",
+      "sourceBytes": 8961,
+      "targetBytes": 8496
+    },
+    {
+      "path": "scripts/tools/talkcraft-asr-words.py",
+      "targetPath": "engines/video-edit/scripts/tools/talkcraft-asr-words.py",
+      "sourceSha256": "e0a83d55dc164553ef3f04f49c0c1bf7713fc761e2157cd9b8d693aff891bcca",
+      "targetSha256": "f169684df8b29b25bda84214fe4043dc74fe1af9e7439aa3284798b8704b5f5c",
+      "sourceBytes": 6905,
+      "targetBytes": 8122
+    },
+    {
+      "path": "vendor/supermickey/hyperreality-system/engines/data-mining-engine/agents/cross-verifier.js",
+      "targetPath": "engines/video-edit/vendor/supermickey/hyperreality-system/engines/data-mining-engine/agents/cross-verifier.js",
+      "sourceSha256": "083116bb4b9113d3fd0f76bc4d0215ddf74756c81b93b8fbace3555635d3d055",
+      "targetSha256": "146b3b9c5a4cbc26c6fe5877dcf32a718d77c41b70fabd4ef0fd6d288f20e6ee",
+      "sourceBytes": 8133,
+      "targetBytes": 8324
+    },
+    {
+      "path": "vendor/supermickey/hyperreality-system/engines/data-mining-engine/contracts/summary-cards.js",
+      "targetPath": "engines/video-edit/vendor/supermickey/hyperreality-system/engines/data-mining-engine/contracts/summary-cards.js",
+      "sourceSha256": "5fd20d336d229477dd0660b6de776556f3c0875c29497bba402eeb7df4b1ed7b",
+      "targetSha256": "3f8b1e40c7115b3b2d1a51cea0ad8558c2241861c8fcbb95eada8125d99dfff9",
+      "sourceBytes": 7925,
+      "targetBytes": 8570
+    },
+    {
+      "path": "vendor/supermickey/hyperreality-system/engines/requirement-discovery-engine.js",
+      "targetPath": "engines/video-edit/vendor/supermickey/hyperreality-system/engines/requirement-discovery-engine.js",
+      "sourceSha256": "d372d61aa6c851e8f4c5976ab2bb97604722d101054aabe3fae9b31c835697b6",
+      "targetSha256": "371dfa9b526d8e241b49495b9d1f879a6ad275dd8017721938848142e8d1d003",
+      "sourceBytes": 39359,
+      "targetBytes": 39623
+    }
+  ],
+  "targetOwnedFiles": [
+    {
+      "path": "apps/server/src/service/embedded-paths.test.ts",
+      "mode": "100644",
+      "bytes": 2888,
+      "targetSha256": "b5ce3ad6a46da74a83aa5bb9593b61a93b271a79af3bfb6df4b89dd95edac3f5",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "apps/server/src/service/embedded-paths.ts",
+      "mode": "100644",
+      "bytes": 2902,
+      "targetSha256": "8d6a776390a57c7fd75e12397775bd056db72532a94a1bf182111365cb7b22bb",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "apps/server/src/service/llm-environment.test.ts",
+      "mode": "100644",
+      "bytes": 6301,
+      "targetSha256": "db24a32139bc574ba19ceb1ee5cce375614676c4d977d5fe369391b50b1d0b4e",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind.",
+      "targetBytes": 6671
+    },
+    {
+      "path": "apps/server/src/service/llm-environment.ts",
+      "mode": "100644",
+      "bytes": 2153,
+      "targetSha256": "4e9243c7fa053680398b424c3f51c41184ae8c612ddeb96116c2900d2b5656d1",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "apps/server/src/service/llm-verification.ts",
+      "mode": "100644",
+      "bytes": 1945,
+      "targetSha256": "59d31dd741078289f52d6b794033e42e8bfceedc2185d37e2e7468b9c1849f8d",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "apps/server/src/service/onboarding-readiness.test.ts",
+      "mode": "100644",
+      "bytes": 11794,
+      "targetSha256": "9fe8d0e9e677f19629133525c95dc6eb1ac3756cb0d82114a84ce4e9a26f302b",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "apps/server/src/service/onboarding-readiness.ts",
+      "mode": "100644",
+      "bytes": 11762,
+      "targetSha256": "0bd118b0c1e2cc222b96a5500462e3e4602de92386cef06d0f7cb26a7e75ac15",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "bundles/ai-video/library/fonts/LICENSE-SOURCES.json",
+      "mode": "100644",
+      "bytes": 2260,
+      "targetSha256": "849464ff730eb18d7d19e20f0c8cc5f3e1eadee6297698aff422ab8664071f04",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "bundles/ai-video/library/fonts/licenses/EMBEDDED-NOTICES.txt",
+      "mode": "100644",
+      "bytes": 2228,
+      "targetSha256": "24990d865fe7f9e5a156aa54c67c229061924a6bcdc9d9241c55bc6b8e6937e0",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "bundles/ai-video/library/fonts/licenses/lxgw-wen-kai-OFL.txt",
+      "mode": "100644",
+      "bytes": 5171,
+      "targetSha256": "1a25e35da1031c6c3436fde545bb9cb5aca954e9873afe510c834b8b79bd21a0",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "bundles/ai-video/library/fonts/licenses/noto-sans-sc-OFL.txt",
+      "mode": "100644",
+      "bytes": 4388,
+      "targetSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "bundles/ai-video/library/fonts/licenses/noto-serif-sc-OFL.txt",
+      "mode": "100644",
+      "bytes": 4350,
+      "targetSha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "bundles/ai-video/library/fonts/licenses/smiley-sans-OFL.txt",
+      "mode": "100644",
+      "bytes": 4422,
+      "targetSha256": "9401f4050f1b66c26b6ccdc8b0e14a3c1cc37aac122eda84386f25854a9bec72",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "bundles/ai-video/library/fonts/licenses/source-han-sans-OFL.txt",
+      "mode": "100644",
+      "bytes": 4463,
+      "targetSha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "bundles/ai-video/library/fonts/licenses/zcool-xiaowei-OFL.txt",
+      "mode": "100644",
+      "bytes": 4400,
+      "targetSha256": "a094514ca57cf8f9c5e8d8d1adab5d8cd3a377297ff016f9df2c05b3ecd77f0a",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "docs/pengmanager-local-tools.md",
+      "mode": "100644",
+      "bytes": 4119,
+      "targetSha256": "d9a41b07dba3be8e5a583aae264c2970b3e11290a2260b35616b50520226308a",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "NOTICE",
+      "mode": "100644",
+      "bytes": 479,
+      "targetSha256": "fb006fc5810a8c9f9db9abf9d2b2f9ab3b55d603c744dc210dd44d609cb40533",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/base/bundles/pengmanager-role-preservation.test.ts",
+      "mode": "100644",
+      "bytes": 5777,
+      "targetSha256": "3d342d8b173dbe3f20c43ea73f4171f61b5bca045a2791ff07afc4a05fb5aac6",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/base/model-router/assets/deepseek-v4-tokenizer.json",
+      "mode": "100644",
+      "bytes": 6367096,
+      "targetSha256": "89085f12ef79460ac5f66d1119325ddfc694b4ab209d80bbd81d35f081dc9614",
+      "evidence": "B",
+      "reason": "PengManager model-routing integration added after the complete upstream rebind."
+    },
+    {
+      "path": "packages/base/model-router/assets/README.md",
+      "mode": "100644",
+      "bytes": 547,
+      "targetSha256": "f678388b4bfa476957bd4526d20e66c2f56cba0c75ddac455ab48a780408e9de",
+      "evidence": "B",
+      "reason": "PengManager model-routing integration added after the complete upstream rebind."
+    },
+    {
+      "path": "packages/base/model-router/deepseek-policy.ts",
+      "mode": "100644",
+      "bytes": 2620,
+      "targetSha256": "a844bfef61f1e543f030862d69b26f9ce46cd01ad84290da40d9872c8c368543",
+      "evidence": "B",
+      "reason": "PengManager model-routing integration added after the complete upstream rebind."
+    },
+    {
+      "path": "packages/runtime/src/declared-skill-context.test.ts",
+      "mode": "100644",
+      "bytes": 4262,
+      "targetSha256": "edb18b35c05f0e8e18f729f4ea0a272e65aed3d63621ede717475b55c009e6cc",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/runtime/src/declared-skill-context.ts",
+      "mode": "100644",
+      "bytes": 2533,
+      "targetSha256": "47229f34569e8b5b2dda07a18a962dcc0ede835a9e33d429f888e798b18d1e09",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/builtin-character-selection.ts",
+      "mode": "100644",
+      "bytes": 23735,
+      "targetSha256": "727643188119a1cc86d119d7eba016bd5b9cf73957782318b1f991439102094d",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/local-bundle.ts",
+      "mode": "100644",
+      "bytes": 4670,
+      "targetSha256": "2109e8fed20ec7d9d471ca932800931d3587bf91710a29b263fc6198c66a2ae1",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/product-research-archive.ts",
+      "mode": "100644",
+      "bytes": 28119,
+      "targetSha256": "3cbbd82aafb745a98f5df38ee30421b901d57488600bac0fd6952a0298eb645f",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/product-visual-authority.test.ts",
+      "mode": "100644",
+      "bytes": 1639,
+      "targetSha256": "3d57ded3dd5850ff8a52ae8e99bf56810cfb815e8ff6a1a4f7412dae05a29421",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/product-visual-authority.ts",
+      "mode": "100644",
+      "bytes": 3960,
+      "targetSha256": "3a97a99d0bef51c7bd07ceb5655dbb1b231b50fca6c9d2d1e1106e984b4e4168",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/research-contracts.ts",
+      "mode": "100644",
+      "bytes": 1717,
+      "targetSha256": "21bc15897ce33ccc9893458ac1764314b6092c17c7010533e0abb0f029053d65",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/research-facts.ts",
+      "mode": "100644",
+      "bytes": 8611,
+      "targetSha256": "5f75ad1b5ab0a7f3fd399ff083d607c87a7640400b6aa1e8859634b0f6bdeaad",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/research-json.ts",
+      "mode": "100644",
+      "bytes": 1475,
+      "targetSha256": "35a870be14fd112b866242066181c7c6a3652573eea668620e0c26e3fa65f67e",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/research-source.ts",
+      "mode": "100644",
+      "bytes": 7182,
+      "targetSha256": "c6f603ba1aa26ab9ae99cfee40e772620595d6f2e4d60a358c5550358c342e6d",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/video-library.ts",
+      "mode": "100644",
+      "bytes": 7764,
+      "targetSha256": "3e20040a68e42fb76507b1a32488e0229d08a4ddcfc2927de9d84d8c477d61bd",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/video-text-client.test.ts",
+      "mode": "100644",
+      "bytes": 3126,
+      "targetSha256": "2e8efc56276622e3de03f1069041e2e2ea785f8e54660f6281f1797e20537626",
+      "evidence": "B",
+      "reason": "PengManager model-routing integration added after the complete upstream rebind."
+    },
+    {
+      "path": "packages/video-studio/src/video-text-client.ts",
+      "mode": "100644",
+      "bytes": 11392,
+      "targetSha256": "ef1af9315c69eb217cb71881b93a2ff4d2fdc7d53497d0b9e5de5e89200c21db",
+      "evidence": "B",
+      "reason": "PengManager model-routing integration added after the complete upstream rebind."
+    },
+    {
+      "path": "PENGMANAGER_RUNTIME.md",
+      "mode": "100644",
+      "bytes": 5775,
+      "targetSha256": "09f6f9e13524022c450c69fb97ee752619a5512c801254c0572b426575ceb372",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "pengmanager-capabilities.json",
+      "mode": "100644",
+      "bytes": 1058420,
+      "targetSha256": "c1e3f14b04b81ce504ed2a0154d4fb64b690b42c91167e209265fcf6593c5421",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "pengmanager-toolchain.lock.json",
+      "mode": "100644",
+      "bytes": 6606,
+      "targetSha256": "837a3e17436dfe98573ee48791f045609dbd37ee8caa62a764c2ec5b28879ec7",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "scripts/ci/ui-public-release.mjs",
+      "mode": "100644",
+      "bytes": 9616,
+      "targetSha256": "55277c86d4ecf6e27d4f42fc8aaea40d70d602de6b7c0d65c05cfe66d1195452",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "scripts/ci/ui-public-release.test.mjs",
+      "mode": "100644",
+      "bytes": 11408,
+      "targetSha256": "a38e96bcfebca5b97807fce610e4cb84c3d4c3bd962e20a4d9331df06be948a4",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "scripts/pengmanager-asr.test.py",
+      "mode": "100644",
+      "bytes": 6168,
+      "targetSha256": "fad28b1400bd327e892c84aad7f4d38068618ae793ca5ce64a9bead3126c5ad1",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "scripts/pengmanager-capabilities.mjs",
+      "mode": "100644",
+      "bytes": 18132,
+      "targetSha256": "c39bdb9e9143be01c57a05c76da7189dce18371fd9ef661207855c750e3dca92",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "scripts/pengmanager-models.py",
+      "mode": "100644",
+      "bytes": 9101,
+      "targetSha256": "eed2229b306cea838e5e9debe66a039c9ac1a320040f3bb4b0660887e2f3d151",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "scripts/pengmanager-startup.test.mjs",
+      "mode": "100644",
+      "bytes": 2173,
+      "targetSha256": "10d1dd8c4221b61a014118aa278705fa88ddc89e4183045784095ff16b4b3adf",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "scripts/pengmanager-tools.mjs",
+      "mode": "100644",
+      "bytes": 37517,
+      "targetSha256": "679cbaf74845e174e28b620591a213334a3246ba20e95c7fd9c473fbb134ad6d",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "scripts/pengmanager-tools.test.mjs",
+      "mode": "100644",
+      "bytes": 17973,
+      "targetSha256": "33fcd3bb9255da06b992780338195d61ebfb1371de7b10efba9b6c639f7bee6b",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "scripts/tools/product-research-import.mts",
+      "mode": "100644",
+      "bytes": 1444,
+      "targetSha256": "fafd5164b87d8d1b02c5917ba3ac4f0d4d25a2b7fbc6d57e4cfdac1d2346d067",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "scripts/tools/video-library.mts",
+      "mode": "100644",
+      "bytes": 2106,
+      "targetSha256": "912789e41c455a852ad8694f603ae0841296d823e218bdde1bd269c8a9b8e7f7",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "UPSTREAM_README.md",
+      "mode": "100644",
+      "bytes": 38561,
+      "targetSha256": "dfd557e58605d6ba67bd77a75c5dd91b1bc78fd98731477ebeede4b5684788c4",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "vendor/compositor-kit/bin/darwin-arm64/compositor-cli",
+      "mode": "100755",
+      "bytes": 1364112,
+      "targetSha256": "cdff8a11c32426623d02912ed4f4adc3feb5c081b1f96880465b2421cb319dd0",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "vendor/compositor-kit/bridge.py",
+      "mode": "100644",
+      "bytes": 65170,
+      "targetSha256": "afc68452835753a273aa3d6dd68a41b3def889164370cf117737e65362377a72",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "vendor/compositor-kit/LICENSE",
+      "mode": "100644",
+      "bytes": 1076,
+      "targetSha256": "dd4ed477fc9654db5aca736b822c1a61ae75c325b38742905d010d070b2f9a19",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "vendor/compositor-kit/PINNED.json",
+      "mode": "100644",
+      "bytes": 1431,
+      "targetSha256": "1595b6fe09da73ba63b9c9bb734ff6b81cb76adf8d52e5574b94b9d29e24c903",
+      "evidence": "B",
+      "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    }
+  ],
+  "targetDigestsRefreshedAt": "2026-11-03T20:03:55.365414+00:00"
+}

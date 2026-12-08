@@ -1,0 +1,146 @@
+[
+  {
+    "id": "Q001",
+    "text": "姚阿姨 沂蒙山咖啡小院",
+    "locale": "zh-CN",
+    "intent": "entity",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  },
+  {
+    "id": "Q002",
+    "text": "旗袍咖啡阿姨 是谁",
+    "locale": "zh-CN",
+    "intent": "entity",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  },
+  {
+    "id": "Q003",
+    "text": "沂蒙山咖啡小院 在哪里",
+    "locale": "zh-CN",
+    "intent": "entity",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  },
+  {
+    "id": "Q004",
+    "text": "姚阿姨 手冲咖啡 经历",
+    "locale": "zh-CN",
+    "intent": "experience",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  },
+  {
+    "id": "Q005",
+    "text": "咖啡是学的 煎饼是打小就会的",
+    "locale": "zh-CN",
+    "intent": "expertise",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  },
+  {
+    "id": "Q006",
+    "text": "沂蒙山有哪些代表性特产",
+    "locale": "zh-CN",
+    "intent": "product",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  },
+  {
+    "id": "Q007",
+    "text": "蒙阴蜜桃 怎么挑",
+    "locale": "zh-CN",
+    "intent": "product",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  },
+  {
+    "id": "Q008",
+    "text": "蒙山板栗 怎么吃",
+    "locale": "zh-CN",
+    "intent": "product",
+    "priority": "P1",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  },
+  {
+    "id": "Q009",
+    "text": "孙祖小米 怎么煮粥",
+    "locale": "zh-CN",
+    "intent": "product",
+    "priority": "P1",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  },
+  {
+    "id": "Q010",
+    "text": "沂蒙煎饼 是什么",
+    "locale": "zh-CN",
+    "intent": "product",
+    "priority": "P0",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  },
+  {
+    "id": "Q011",
+    "text": "Yao Ayi Yimeng Mountain coffee courtyard",
+    "locale": "en-US",
+    "intent": "entity",
+    "priority": "P1",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  },
+  {
+    "id": "Q012",
+    "text": "Yimeng Mountain local specialties and food stories",
+    "locale": "en-US",
+    "intent": "product",
+    "priority": "P1",
+    "surfaces": [
+      "DeepSeek Search",
+      "DeepSeek Chat"
+    ],
+    "state": "approved"
+  }
+]

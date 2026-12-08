@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "pengmanager.target-adaptation/v2",
+  "id": "T-2026-1103-0005",
+  "engineBaselineCommit": "a544ab8b068790bfb14b7977efc81b33897fc9de",
+  "engineBaselineTree": "2f1a5835d4363496efd692fd4434506e28254e70",
+  "generatedAt": "2026-11-03T14:53:29.452686+00:00",
+  "scope": "Host-owned approved creative architecture implementation and subsequent audit; source upstream pin unchanged.",
+  "sourceOverlayCount": 21,
+  "files": [
+    {
+      "path": "apps/server/src/video/creative-evaluation-matrix.pg.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/creative-evaluation-matrix.pg.test.ts",
+      "targetSha256": "b5bbe4d15df053bacd812d1936d888f140e454eb68d5cbcbfc934b89797e028c",
+      "targetBytes": 35032,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/creative-render-binding.pg.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/creative-render-binding.pg.test.ts",
+      "targetSha256": "7ecd260969fdf3d7f2ceaf70583ccd10a792b29e9737ef0650d7f51682a8783c",
+      "targetBytes": 6521,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/creative-service.pg.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/creative-service.pg.test.ts",
+      "targetSha256": "a0687390c40e5c9bf3773bb660f25dce90779c0c4ee1622e407b844979c4c999",
+      "targetBytes": 49121,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/creative-service.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/creative-service.ts",
+      "targetSha256": "1725be3691461db3c83ee94fa2a0e0965a30681ecac5313f70bcd7794c326b5a",
+      "targetBytes": 57407,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "apps/server/src/video/data-mining-executor.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/data-mining-executor.ts",
+      "targetSha256": "1c6d905d0fe0e6f3eb5b96276abf0c2f15d33ec7594dd84936917735f41531c7",
+      "targetBytes": 39829,
+      "evidence": "B",
+      "sourceSha256": "e1a5400ffd346320a7f5ae689d2a869a219f479421d3f43bdb8df34aab9d5f37",
+      "sourceBytes": 38740
+    },
+    {
+      "path": "apps/server/src/video/marketing-authority.test.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/marketing-authority.test.ts",
+      "targetSha256": "58ccd0e21692b5585531ff80d12ec21bc006ddb4182941525c4134bfefee5584",
+      "targetBytes": 46111,
+      "evidence": "B",
+      "sourceSha256": "1896554a3d7b320fa68792b76b52aef5d8374656ff01cfeb15fcaf08391a17cc",
+      "sourceBytes": 38616
+    },
+    {
+      "path": "apps/server/src/video/marketing-authority.ts",
+      "targetPath": "engines/video-edit/apps/server/src/video/marketing-authority.ts",
+      "targetSha256": "953a0702c6e273e3a00fecaf20546b5c8ae4d93eba42edcca84e6fd103ea52b9",
+      "targetBytes": 53270,
+      "evidence": "B",
+      "sourceSha256": "e3cb6c7ed60b6c29d1f182104532c0176fda9a3b86accaa45bc6e389b87202a3",
+      "sourceBytes": 42833
+    },
+    {
+      "path": "packages/base/model-router/assets/README.md",
+      "targetPath": "engines/video-edit/packages/base/model-router/assets/README.md",
+      "targetSha256": "bb027d6a3fdf35cbcad2050bf754a2cb637d6c916c1ecfde8634dfa65f0b4c1d",
+      "targetBytes": 1196,
+      "evidence": "B",
+      "sourceSha256": "f678388b4bfa476957bd4526d20e66c2f56cba0c75ddac455ab48a780408e9de",
+      "sourceBytes": 547
+    },
+    {
+      "path": "packages/base/model-router/assets/deepseek-v4-tokenizer.json",
+      "targetPath": "engines/video-edit/packages/base/model-router/assets/deepseek-v4-tokenizer.json",
+      "targetSha256": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
+      "targetBytes": 6367257,
+      "evidence": "B",
+      "sourceSha256": "89085f12ef79460ac5f66d1119325ddfc694b4ab209d80bbd81d35f081dc9614",
+      "sourceBytes": 6367096
+    },
+    {
+      "path": "packages/base/model-router/assets/deepseek-v4.1-1017.LICENSE",
+      "targetPath": "engines/video-edit/packages/base/model-router/assets/deepseek-v4.1-1017.LICENSE",
+      "targetSha256": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7",
+      "targetBytes": 1064,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/base/model-router/deepseek-window.d.mts",
+      "targetPath": "engines/video-edit/packages/base/model-router/deepseek-window.d.mts",
+      "targetSha256": "2ac1a990a4fd88a3903fdd6663a0017a1c7d34a29c245a5de7f5d24993b3e69b",
+      "targetBytes": 953,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/base/model-router/deepseek-window.mjs",
+      "targetPath": "engines/video-edit/packages/base/model-router/deepseek-window.mjs",
+      "targetSha256": "f12eb903c96151028eccd8bb425d5defe43bd876665a48fd42961d5f0a581970",
+      "targetBytes": 12536,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/base/model-router/providers.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/providers.ts",
+      "targetSha256": "9f97991305adf80c84a09a6a2c25ec0170818dca3ca9acbddc04297872455afb",
+      "targetBytes": 20277,
+      "evidence": "B",
+      "sourceSha256": "e576c3355d9615194812e0ccd041e938bdcf8df733d7b79e735bb84dd6819e73",
+      "sourceBytes": 18858
+    },
+    {
+      "path": "packages/base/model-router/router.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/router.ts",
+      "targetSha256": "7717d2b3a3eb7e9c49ca942de32a0a5b05a984ebc236f4dec6062c720d5f1923",
+      "targetBytes": 18560,
+      "evidence": "B",
+      "sourceSha256": "3ac1442daa27d7ace57b021a272658b7c2b1c29c5393a4c6e9870c296b445d2e",
+      "sourceBytes": 17716
+    },
+    {
+      "path": "packages/base/model-router/sink.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/sink.ts",
+      "targetSha256": "08fda3cb409a78c256ec7f310dbb0bf4d981815fe3d8c9a9ce79cd477a0918d0",
+      "targetBytes": 3264,
+      "evidence": "B",
+      "sourceSha256": "4077f45966c48147d03ebab1456c65743e658d5453044bced896f2a71f38f6a5",
+      "sourceBytes": 2854
+    },
+    {
+      "path": "packages/base/model-router/token-budget.test.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/token-budget.test.ts",
+      "targetSha256": "04ce5b4e9479ec25fb9b351c91121a106e79c8d3c0cf89f649e02d21d7a14515",
+      "targetBytes": 5076,
+      "evidence": "B",
+      "sourceSha256": "a6af00b139fb328be06b352c14ce2b0f939dedcfc7ac55888c7504600ced4743",
+      "sourceBytes": 1232
+    },
+    {
+      "path": "packages/base/model-router/token-budget.ts",
+      "targetPath": "engines/video-edit/packages/base/model-router/token-budget.ts",
+      "targetSha256": "da1298f16877b36def65b6e580a318213bf7314a33ec1f840115282b5402f64a",
+      "targetBytes": 3970,
+      "evidence": "B",
+      "sourceSha256": "df609d9ed73f8a2f0dab7a227ef2291aff277cca087603c43987ff7e3270b074",
+      "sourceBytes": 8752
+    },
+    {
+      "path": "packages/video-studio/src/creative-runtime.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/creative-runtime.ts",
+      "targetSha256": "f9b488aa2736e420149691da14a20eaeca01fafe4358b4dc1c9f26646ae8b953",
+      "targetBytes": 55493,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/video-studio/src/llm-adapter.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/llm-adapter.ts",
+      "targetSha256": "56cee08f3c453dbbda7ea2e36eada8946e4d135017708507551ec4f848c3e101",
+      "targetBytes": 20016,
+      "evidence": "B",
+      "sourceSha256": "6a49f7dd52babf538a948f809e51dbb6661f3737a4a111d0ef2970ffa1b0abb0",
+      "sourceBytes": 16655
+    },
+    {
+      "path": "packages/video-studio/src/studio.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/studio.test.ts",
+      "targetSha256": "95ae7020f82f28f022d7827de42ebbba4e789b8e7c8f4f84868f4a72f5df5b33",
+      "targetBytes": 56467,
+      "evidence": "B",
+      "sourceSha256": "d7c9e3958490e67a1bdf42c05b3791200ca474b6e667885c591cb832d03ccaf8",
+      "sourceBytes": 37741
+    },
+    {
+      "path": "packages/video-studio/src/video-text-client.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/video-text-client.test.ts",
+      "targetSha256": "7a8cb3d799b829d0edd8414e13b670e7e135a9a198a99c2595abea3f395e0544",
+      "targetBytes": 18169,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "packages/video-studio/src/video-text-client.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/video-text-client.ts",
+      "targetSha256": "3c87d245ab22bdde93f68197b5c7eb4ebec7fda88ae2323b6fdba493fdaf3dae",
+      "targetBytes": 19162,
+      "evidence": "B",
+      "targetOwned": true
+    },
+    {
+      "path": "scripts/acceptance/README.md",
+      "targetPath": "engines/video-edit/scripts/acceptance/README.md",
+      "targetSha256": "c151d9631b4921c8e7e748ad7f0f53fe69a7def28ba8991abee046f02f20d0e5",
+      "targetBytes": 11414,
+      "evidence": "B",
+      "sourceSha256": "5c1369b9aafd79221ed4ccbaf8b40a2220772f2ab8c1ce9f207e0b3c5a9603f6",
+      "sourceBytes": 11243
+    },
+    {
+      "path": "scripts/acceptance/lib/evidence.mjs",
+      "targetPath": "engines/video-edit/scripts/acceptance/lib/evidence.mjs",
+      "targetSha256": "747ed617a53c2b761a926edb82628b29da461674587c482f040f9bbad50feade",
+      "targetBytes": 30862,
+      "evidence": "B",
+      "sourceSha256": "bbd26bd855d326a90353a89e8fbce52d3d367bc15103f49099e905f852880ac8",
+      "sourceBytes": 29510
+    },
+    {
+      "path": "scripts/acceptance/lib/live/audit.test.mjs",
+      "targetPath": "engines/video-edit/scripts/acceptance/lib/live/audit.test.mjs",
+      "targetSha256": "a2a776a7da604e08597a8d7301289da8a7fe8e28cdb95acd174156939d73f1fb",
+      "targetBytes": 6119,
+      "evidence": "B",
+      "sourceSha256": "7eac09f2c768bc4241d2fb78ce765e729134fbaaec3238993635ce349cb0f1f6",
+      "sourceBytes": 6011
+    },
+    {
+      "path": "scripts/acceptance/lib/live/budget.mjs",
+      "targetPath": "engines/video-edit/scripts/acceptance/lib/live/budget.mjs",
+      "targetSha256": "39d3b0a1fba74ac84cf126889c6d885cb15e3abd0da80891b0fafe7a6374e50c",
+      "targetBytes": 20317,
+      "evidence": "B",
+      "sourceSha256": "eb0718caa058173e56d3d6149aff8397fb7244e4f4ebbcc4d70d6d170578fcbc",
+      "sourceBytes": 19338
+    },
+    {
+      "path": "scripts/acceptance/lib/live/budget.test.mjs",
+      "targetPath": "engines/video-edit/scripts/acceptance/lib/live/budget.test.mjs",
+      "targetSha256": "73d273dd6b2d1eb3897ff7672e936f804d52f4b8e6afbff70bcb85293063088e",
+      "targetBytes": 15613,
+      "evidence": "B",
+      "sourceSha256": "ad3b882475e493f509d3d2dbc74c4abae4461bec1c2b28c1f2e057ae78fc2833",
+      "sourceBytes": 14741
+    },
+    {
+      "path": "scripts/acceptance/lib/live/dsh-process.test.mjs",
+      "targetPath": "engines/video-edit/scripts/acceptance/lib/live/dsh-process.test.mjs",
+      "targetSha256": "35861656efc564fd6dc3e964150f8c4f7a8667af6d4f1ba55e63d2c605055720",
+      "targetBytes": 12050,
+      "evidence": "B",
+      "sourceSha256": "4956906d3980b1cbe7d7d11e6ffa3aa15b0abd00d167aaa020f8f93396190fb6",
+      "sourceBytes": 12029
+    },
+    {
+      "path": "scripts/acceptance/lib/live/live-cli-wire.test.mjs",
+      "targetPath": "engines/video-edit/scripts/acceptance/lib/live/live-cli-wire.test.mjs",
+      "targetSha256": "3b8789af3284868e28eae722178cedc68f5366aefde8bc0d5f6c82cada65d6ad",
+      "targetBytes": 17634,
+      "evidence": "B",
+      "sourceSha256": "15f4771a582fbe9c300cc30cda77687538cb1a7051bd5b1d789f64d072778fe0",
+      "sourceBytes": 13401
+    },
+    {
+      "path": "scripts/acceptance/live.mjs",
+      "targetPath": "engines/video-edit/scripts/acceptance/live.mjs",
+      "targetSha256": "d5bdcf8b7abc57dee5ab873e921fa880038a255bb3a4edc8bce15177049b4023",
+      "targetBytes": 46757,
+      "evidence": "B",
+      "sourceSha256": "aa54be9b487467c73450c04ea8465a361f671b4114cfe61d5a1739367e6010cb",
+      "sourceBytes": 46098
+    },
+    {
+      "path": "scripts/delivery/evidence-controls.test.mjs",
+      "targetPath": "engines/video-edit/scripts/delivery/evidence-controls.test.mjs",
+      "targetSha256": "bd16cdaf5a51a6cdeb32ec8f4f7d7efc5fb2dc56ff23395030ee08103d038da9",
+      "targetBytes": 61035,
+      "evidence": "B",
+      "sourceSha256": "bd4cea9039e5dc76a3b7e79e09c2e8322d77af0d490af8932dc624f2651a4e60",
+      "sourceBytes": 60979
+    }
+  ],
+  "targetDigestsRefreshedAt": "2026-11-03T20:06:45.123244+00:00"
+}
