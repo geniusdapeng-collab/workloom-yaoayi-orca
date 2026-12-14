@@ -762,7 +762,10 @@ describe("Phase3 宿主融合桥（C1）", () => {
 const uninstall = installVendorPhase3FusionBridge();
 const agent = new PromptFusionAgent({ semanticRefinement: false });
 let attempts = 0;
-agent._callLLM = async () => { throw new Error("No external model allowed"); };
+agent._callLLM = async (_prompt, schema) => {
+ if (schema.required?.length === 1 && schema.required[0] === "picks") return { result: { picks: [] }, degraded: false };
+ throw new Error("No external model allowed");
+};
 agent._fuseSingleShotWithDeadline = async shot => {
  attempts++;
  return { ...shot, prompt: "【场景】规则生成的表盘微距，固定机位。", degraded: true };
@@ -781,6 +784,10 @@ console.log("RESULT " + JSON.stringify({ attempts, code, success, checkpoints: c
 const uninstall = installVendorPhase3FusionBridge();
 const agent = new PromptFusionAgent({ semanticRefinement: false });
 let attempts = 0;
+agent._callLLM = async (_prompt, schema) => {
+ if (schema.required?.length === 1 && schema.required[0] === "picks") return { result: { picks: [] }, degraded: false };
+ throw new Error("No external model allowed");
+};
 agent._fuseSingleShotWithDeadline = async shot => {
  attempts++;
  if (attempts === 1) throw new Error("fixture transient failure");
@@ -804,7 +811,10 @@ console.log("RESULT " + JSON.stringify({ attempts, success: output?.success ?? f
 const uninstall = installVendorPhase3FusionBridge();
 const agent = new PromptFusionAgent({ semanticRefinement: false });
 let attempts = 0;
-agent._callLLM = async () => { throw new Error("No external model allowed"); };
+agent._callLLM = async (_prompt, schema) => {
+ if (schema.required?.length === 1 && schema.required[0] === "picks") return { result: { picks: [] }, degraded: false };
+ throw new Error("No external model allowed");
+};
 agent._fuseSingleShotWithDeadline = async () => { attempts++; throw new Error("fixture permanent failure"); };
 agent._fillMissingFieldsWithRetry = async () => { throw new Error("fixture fill failure"); };
 agent._extractFieldsFromShot = () => ({ scene: "手表商品表盘微距，固定机位观察材质。" });
@@ -843,6 +853,10 @@ console.log("RESULT " + JSON.stringify({ errors, checkpoints: counters.checkpoin
 const uninstall = installVendorPhase3FusionBridge();
 const agent = new PromptFusionAgent({ semanticRefinement: false });
 let attempts = 0;
+agent._callLLM = async (_prompt, schema) => {
+ if (schema.required?.length === 1 && schema.required[0] === "picks") return { result: { picks: [] }, degraded: false };
+ throw new Error("No external model allowed");
+};
 agent._fuseSingleShotWithDeadline = async () => { attempts++; throw new Error("fixture permanent failure"); };
 agent._fillMissingFieldsWithRetry = async () => { throw new Error("fixture fill failure"); };
 agent._extractFieldsFromShot = () => ({});
@@ -971,7 +985,10 @@ try { await makePhase({ process: async shots => {
  return { shots: shots.map(s => ({ ...s, prompt: "【场景】合法完整提示词。", degraded: true })), degraded: false, stats: { failed: 0, total: 1 } };
 } }).execute(makeState({ degraded: true })); } catch (e) { inheritedError = e.code; }
 const agent = new PromptFusionAgent({ semanticRefinement: false });
-agent._callLLM = async () => { throw new Error("No external model allowed"); };
+agent._callLLM = async (_prompt, schema) => {
+ if (schema.required?.length === 1 && schema.required[0] === "picks") return { result: { picks: [] }, degraded: false };
+ throw new Error("No external model allowed");
+};
 let recoveredAttempts = 0;
 agent._fuseSingleShotWithDeadline = async shot => {
  recoveredAttempts++;

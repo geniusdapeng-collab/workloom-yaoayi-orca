@@ -20,6 +20,7 @@ import fs from "node:fs";
 import fsp from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 import { assessProcessingQuality, clarityFilter, resolveColorManagement } from "./processing-quality.mjs";
 
@@ -87,7 +88,7 @@ export function isColorTool(name) {
 
 /** ffmpeg/ffprobe 解析顺序：显式环境变量 → 仓内工位工具链 → PATH。 */
 export function resolveBinaries(env = process.env) {
-  const here = path.dirname(new URL(import.meta.url).pathname);
+  const here = path.dirname(fileURLToPath(import.meta.url));
   const bundled = path.resolve(here, "../../../../.workloom-tools/color");
   const pick = (explicit, name) => {
     if (explicit && fs.existsSync(explicit)) return explicit;
@@ -165,11 +166,11 @@ async function runBin(bin, args, { timeoutMs = 300_000, label = "ffmpeg" } = {})
     const stdout = [];
     const stderr = [];
     let settled = false;
+    let timedOut = false;
     const timer = setTimeout(() => {
       if (settled) return;
-      settled = true;
+      timedOut = true;
       child.kill("SIGKILL");
-      reject(new ColorError(`${label} 执行超时（${timeoutMs}ms）`, "timeout", true));
     }, timeoutMs);
 
     child.stdout.on("data", (chunk) => stdout.push(chunk));
@@ -182,17 +183,21 @@ async function runBin(bin, args, { timeoutMs = 300_000, label = "ffmpeg" } = {})
       const missing = /ENOENT/.test(message);
       reject(new ColorError(`${label} 启动失败：${message}`, missing ? "ffmpeg_not_installed" : "engine_failed"));
     });
-    child.on("close", (code) => {
+    child.on("close", (code, signal) => {
       if (settled) return;
       settled = true;
       clearTimeout(timer);
       const out = Buffer.concat(stdout);
       const err = Buffer.concat(stderr).toString("utf8");
-      if (code === 0) {
+      if (code === 0 && !timedOut) {
         resolve({ stdout: out, stderr: err });
         return;
       }
-      reject(new ColorError(`${label} 退出码 ${code}：${err.split("\n").filter(Boolean).slice(-3).join(" | ")}`, "ffmpeg_failed", true));
+      const reason = timedOut ? `执行超时（${timeoutMs}ms）` : signal ? `终止信号 ${signal}` : `退出码 ${code}`;
+      const failure = new ColorError(`${label} ${reason}：${err.split("\n").filter(Boolean).slice(-3).join(" | ").slice(-800)}`,
+        timedOut ? "timeout" : "ffmpeg_failed", true);
+      failure.subprocess = { label, status: code, signal, timedOut };
+      reject(failure);
     });
   });
 }
@@ -873,10 +878,10 @@ export async function detectDefects({ input, at = [0], maxFrames = 4, bins = res
 /* ---------- 题材×场景调色配方库（调色师的专业知识底座） ---------- */
 
 const RECIPE_FILE = path.resolve(
-  path.dirname(new URL(import.meta.url).pathname),
+  path.dirname(fileURLToPath(import.meta.url)),
   "../../library/color-recipes/recipes.json",
 );
-const LUT_DIR = path.resolve(path.dirname(new URL(import.meta.url).pathname), "../../library/luts");
+const LUT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../library/luts");
 
 let recipeCache = null;
 
@@ -1717,7 +1722,10 @@ export async function grade({
     // 交付元数据（T-04）：显式打 Rec.709 三标签，避免下游平台按容器默认值误判色域。
     "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-color_range", "tv",
   ];
-  if (probe.audio) args.push("-c:a", "aac", "-b:a", "192k");
+  // No audio transform is requested here. Re-encoding AAC will expose the last
+  // padded packet as sound beyond the contracted cut (up to 1023 samples).
+  if (probe.audio?.codec === "aac" && /\.(mp4|mov|m4v)$/i.test(output)) args.push("-c:a", "copy");
+  else if (probe.audio) args.push("-c:a", "aac", "-b:a", "192k");
   args.push("-movflags", "+faststart", output);
 
   await runBin(bins.ffmpeg, args, { label: "ffmpeg(grade)", timeoutMs: gradeTimeoutMsFor(quality) });

@@ -1449,6 +1449,15 @@ export function installPrdProductionBridge(deps: ProductionDependencies): () => 
     const creative = currentCreativeRuntime();
     return creative ? creative.compiledPromptFor(shot, fields) : Reflect.apply(original, this, [shot, fields, ...args]);
   });
+  if (typeof systemPrototype._reportDirection === "function") add(systemPrototype, "_verifyCreativeDirection", () => async function (production) {
+    const creative = currentCreativeRuntime();
+    if (!creative) return false;
+    const scope = productionScope(this);
+    if (scope) check(scope);
+    await creative.verifyDirectorHandoff(production);
+    if (scope) check(scope);
+    return true;
+  }, true);
   if (typeof systemPrototype._confirmPrompts === "function") add(systemPrototype, "_confirmPrompts", original => async function (shots, ...args) {
     await currentCreativeRuntime()?.verifyHandoff(shots);
     return Reflect.apply(original, this, [shots, ...args]);

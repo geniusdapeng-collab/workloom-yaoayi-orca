@@ -140,3 +140,19 @@ describe("creative theme host contract", () => {
     expect(task.target_audience).toBe("客户未明确指定；任何人群假设均为待审核");
   });
 });
+
+describe("explicit creative intensity in the theme and discovery material", () => {
+  it.each([0, 0.25, 1])("binds %s without mutating the model response", creativeIntensity => {
+    const original = { tasks: [{ creative_style: 0.6 }, { creative_style: 0.5 }] };
+    const normalized = normalizeCreativeThemeContract(original, { creativeIntensity });
+    expect(normalized.changes).toContain("explicit-creative-intensity-bound");
+    expect(normalized.result.tasks).toMatchObject([{ creative_style: creativeIntensity }, { creative_style: creativeIntensity }]);
+    expect(original.tasks.map(row => row.creative_style)).toEqual([0.6, 0.5]);
+  });
+  it.each([undefined, null, -1, 1.1, "1", NaN, Infinity])("keeps the original for %s", creativeIntensity => {
+    const original = { tasks: [{ creative_style: 0.6 }] };
+    const normalized = normalizeCreativeThemeContract(original, { creativeIntensity });
+    expect(normalized.changes).not.toContain("explicit-creative-intensity-bound");
+    expect(normalized.result.tasks).toMatchObject([{ creative_style: 0.6 }]);
+  });
+});

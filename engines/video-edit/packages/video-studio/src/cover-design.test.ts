@@ -7,7 +7,7 @@
  *   ③ 渲染后的机检必须能识别"字没画上/人物层没合成/底图带字幕/文字压进遮挡区"四类事故。
  */
 import { describe, expect, it } from "vitest";
-import { coverPrefersNightBackground } from "./cover-design.js";
+import { coverPrefersNightBackground, requestedCoverPlan } from "./cover-design.js";
 import {
   COVER_DIFF_PSNR_DB,
   COVER_LOWER_BAND_SAFE_AREA,
@@ -186,6 +186,23 @@ describe("封面设计稿", () => {
     expect(() => validateCoverPlan(fitting, { ...input, platform: "抖音" })).not.toThrow();
   });
 
+  it("按成片实际画布校验文字宽度，不把横版封面套进竖版平台参考画布", () => {
+    const landscape: CoverPlan = {
+      ...validPlan,
+      headline: "看山吃饺子",
+      typography: { ...validPlan.typography, headlineSizeRatio: 0.1167 },
+    };
+    expect(() => validateCoverPlan(landscape, {
+      ...input,
+      platform: "微信视频号",
+      canvas: { width: 320, height: 180 },
+    })).not.toThrow();
+    expect(() => validateCoverPlan(landscape, {
+      ...input,
+      platform: "微信视频号",
+    })).toThrow(/版面宽度/);
+  });
+
   it("解析容忍 markdown 包裹，非法 JSON 明确抛错", () => {
     const raw = "```json\n" + JSON.stringify(validPlan) + "\n```";
     const parsed = parseCoverPlan(raw, input);
@@ -361,4 +378,18 @@ describe("coverPrefersNightBackground（封面夜景意图）", () => {
   it("空文本 → 不触发（不凭空假设夜景）", () => {
     expect(coverPrefersNightBackground("")).toBe(false);
   });
+});
+
+it("诗词风景用宋体及留白，账号字体和色板仍优先", () => {
+  const poetry: CoverDesignInput = { ...input, archetype: "subject-led", theme: "文化诗词" };
+  const options = { headline: "落霞秋水", heroShotId: "SC-05" };
+  const plan = requestedCoverPlan(poetry, options);
+  expect(plan.typography.fontId).toBe("noto-serif");
+  expect(plan.background.treatment).toBe("scrim");
+  expect(plan.person.enabled).toBe(false);
+  const pinned = requestedCoverPlan({ ...poetry, accountProfile: {
+    account_id: "custom", visual_hammer: { fontId: "smiley-sans", palette: ["#FFFFFF", "#123456"] }
+  } }, options);
+  expect(pinned.typography.fontId).toBe("smiley-sans");
+  expect(pinned.typography.accentColor).toBe("#123456");
 });
