@@ -8,7 +8,7 @@
   "scope": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution.",
   "upstreamUpgradeClaimed": false,
   "wholeEngineUpgradeClaimed": false,
-  "sourceOverlayCount": 85,
+  "sourceOverlayCount": 86,
   "targetOwnedFileCount": 36,
   "files": [
     {
@@ -552,6 +552,15 @@
       "targetSha256": "a360ca06d195c55fbc2593e4460f01ae9822ae1228176f5490f58f7a1207cf88",
       "evidence": "B",
       "targetOwned": true
+    },
+    {
+      "path": "packages/video-studio/src/requirement-authority.test.ts",
+      "targetPath": "engines/video-edit/packages/video-studio/src/requirement-authority.test.ts",
+      "targetBytes": 32831,
+      "targetSha256": "4daf968f8dabdc24d4cb077583c8a3e09c540438b6e49d39b9877d703d2955be",
+      "evidence": "B",
+      "sourceSha256": "f4c1f66a2f8f65cb14672204d11f8748b817a11918db378c9b4bb811effabec1",
+      "sourceBytes": 30612
     },
     {
       "path": "packages/video-studio/src/rhythm-plan.test.ts",
