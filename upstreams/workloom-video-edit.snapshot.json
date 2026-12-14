@@ -28491,9 +28491,9 @@
       "bytes": 30612,
       "targetBytes": 32831,
       "sourceSha256": "f4c1f66a2f8f65cb14672204d11f8748b817a11918db378c9b4bb811effabec1",
-      "targetSha256": "3e372c980c48979db13d4a43120a9bc8062968ed58fd8e0986cc6ad9a7105376",
+      "targetSha256": "4daf968f8dabdc24d4cb077583c8a3e09c540438b6e49d39b9877d703d2955be",
       "evidence": "B",
-      "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/requirement-authority.ts",

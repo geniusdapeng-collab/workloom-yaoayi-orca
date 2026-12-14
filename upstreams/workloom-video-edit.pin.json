@@ -10,7 +10,7 @@
   "sourceFileCount": 3650,
   "sourceBytes": 336706560,
   "snapshot": "upstreams/workloom-video-edit.snapshot.json",
-  "snapshotSha256": "3513f4a60952beaab0e32698d3e37b7c7b6b7592744b9f530687159fceddbd47",
+  "snapshotSha256": "878b2e483522f22c8f5954bee8cca3ee151a8b5604554ddc037bd0b1c148d9e8",
   "capabilityCatalog": "engines/video-edit/pengmanager-capabilities.json",
   "capabilities": [
     "ai-video-generation",
@@ -120,7 +120,7 @@
     {
       "id": "filmcraft-rhythm-and-review",
       "receipt": "upstreams/filmcraft-rhythm-and-review.target-overlay.json",
-      "receiptSha256": "522fefc843f764b9b251bddb33a760b436d04f1da225a1b1f2c0c5d2b575d345",
+      "receiptSha256": "d8227f3ffa3c2243d8e398a0e2b551176b5850eba1c5dc793342f4f943d9045c",
       "scope": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution.",
       "upstreamUpgradeClaimed": false,
       "wholeEngineUpgradeClaimed": false
