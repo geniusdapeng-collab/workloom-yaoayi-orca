@@ -55,6 +55,8 @@ export interface PlausibilityShotInput {
   action?: string;
   props?: string;
   character?: string;
+  wardrobeId?: string;
+  costume?: string;
   dialogue?: unknown;
   dialogueFree?: boolean;
   product?: string;
@@ -67,6 +69,8 @@ export interface PlausibilityProductFacts {
   category?: string;
   sourceKind?: string;
   reviewStatus?: string;
+  referencePolicy?: string;
+  ownerDecision?: string;
   dimensions?: Record<string, unknown>;
   photoAngles?: string[];
   parameters?: Array<{ name: string; value: string }>;
@@ -80,7 +84,13 @@ export interface PlausibilityContextInput {
   aspect?: string;
   resolution?: string;
   durationSeconds?: number;
-  character?: { name?: string; height?: string; appearance?: string } | null;
+  character?: {
+    name?: string;
+    height?: string;
+    appearance?: string;
+    activeWardrobeId?: string | null;
+    wardrobes?: Array<{ id: string; name?: string; detail?: string; scene?: string }>;
+  } | null;
   products?: PlausibilityProductFacts[];
   shots: PlausibilityShotInput[];
   /** 画面证据（第二遍：关键帧），标签→文件路径 */
@@ -135,6 +145,7 @@ export function buildPlausibilityContext(input: PlausibilityContextInput): Recor
     products: (input.products ?? []).map((product) => ({
       id: product.id, displayName: product.displayName ?? null, brand: product.brand ?? null,
       category: product.category ?? null, sourceKind: product.sourceKind ?? null, reviewStatus: product.reviewStatus ?? null,
+      referencePolicy: product.referencePolicy ?? null, ownerDecision: product.ownerDecision ?? null,
       dimensions: product.dimensions ?? null, photoAngles: product.photoAngles ?? [], appearance: product.appearance ?? null,
       features: product.features ?? [], parameters: product.parameters ?? [],
     })),
@@ -142,6 +153,7 @@ export function buildPlausibilityContext(input: PlausibilityContextInput): Recor
       shotId: shot.shotId, durationSec: shot.durationSec ?? null,
       scene: shot.scene ?? null, sceneDescription: shot.sceneDescription ?? null,
       action: shot.action ?? null, props: shot.props ?? null, character: shot.character ?? null,
+      wardrobeId: shot.wardrobeId ?? null, costume: shot.costume ?? null,
       dialogue: shot.dialogue ?? null, dialogueFree: shot.dialogueFree === true,
       product: shot.product ?? null,
       promptText: shot.promptText ?? null,
@@ -190,7 +202,8 @@ export function parsePlausibilityAnswer(raw: string): { verdict: "pass" | "block
   const value = parseJsonObjectLoose(stripped) as Record<string, unknown>;
   const verdict = value.verdict === "block" ? "block" : value.verdict === "pass" ? "pass" : null;
   if (!verdict) throw new Error("PLAUSIBILITY_VERDICT_INVALID: 缺少 verdict(pass|block)");
-  const findingsRaw = Array.isArray(value.findings) ? value.findings : [];
+  const findingsRaw = value.findings === undefined ? [] : value.findings;
+  if (!Array.isArray(findingsRaw)) throw new Error("PLAUSIBILITY_FINDING_INVALID: findings 必须是数组");
   const findings: PlausibilityFinding[] = findingsRaw.map((item, index) => {
     const row = item && typeof item === "object" ? item as Record<string, unknown> : {};
     const severity = row.severity === "blocker" ? "blocker" : row.severity === "warning" ? "warning" : null;
@@ -213,7 +226,11 @@ export function parsePlausibilityAnswer(raw: string): { verdict: "pass" | "block
     if (!shotId || clauses.length === 0) throw new Error("PLAUSIBILITY_PATCH_INVALID: promptPatches 需 {shotId, clauses[]}");
     return { shotId, clauses };
   });
-  if (verdict === "block" && !findings.some((finding) => finding.severity === "blocker")) {
+  const hasBlocker = findings.some((finding) => finding.severity === "blocker");
+  if (verdict === "pass" && hasBlocker) {
+    throw new Error("PLAUSIBILITY_VERDICT_INVALID: verdict=pass 但存在 blocker finding");
+  }
+  if (verdict === "block" && !hasBlocker) {
     throw new Error("PLAUSIBILITY_VERDICT_INVALID: verdict=block 但没有 blocker finding");
   }
   return { verdict, findings, promptPatches: patches, reason: trim(value.reason) || (verdict === "block" ? "存在不成立的事实/常识" : "实体与物理常识通过") };
@@ -238,7 +255,7 @@ function encodeImages(images: Array<{ label: string; path: string }>): ModelCont
 /**
  * 调用评审模型做一次审核。
  * · 无模型 / HTTP 失败 / 结构非法 → `unverified`（**由调用方 fail-closed**：事实闸不允许静默放行）；
- * · 模型给出 blocker → `block`；只有 warning 或没有 finding → `pass`。
+ * · 结论与 blocker 明细冲突时返回 `unverified`，不采用本次提示词补丁。
  */
 export async function reviewPlausibility(
   input: PlausibilityContextInput,
@@ -273,9 +290,10 @@ export async function reviewPlausibility(
       text: [
         "你是影视监制中的【实体与物理常识审核 agent】。用你自己的世界知识判断，不要假设观众或审查方已提供任何品类规则表。",
         "对每个镜头逐条回答下列问题；不能确定的写进 warning 并说明缺什么证据，不要编造。",
+        "若商品档案的 reviewStatus=owner-confirmed 且 referencePolicy=exact-copy，则参考图中已有的品牌名、号码、赞助标识、配色与结构是产品所有者的明确事实口径：不得判为需要删除/模糊/改写；只审查生成画面是否按参考原样复刻。",
         ...PLAUSIBILITY_RUBRIC.map((line, index) => `${index + 1}. ${line}`),
         input.stage === "pre-submit"
-          ? "本轮附有关键帧画面（逐镜）：比例、身份、装备、品牌保真与真实感必须结合画面判断；只凭文字看不到的缺陷要在本轮报出。"
+          ? "本轮是付费视频提交前的参考件审核，不是成片审片：附带的商品准备件、人物/服装定妆参考和上一版审阅帧不是本轮首帧。参考件中的静止支撑、影棚背景、露脸造型或不同头盔状态，若最终提示词已明确替换为本镜要求的真实赛道、封闭全盔或骑行动态，不应单独判 blocker；只拦直接矛盾、物理不可能或无法由最终提示词纠正的缺陷。比例、身份锚点、最终装备状态和品牌保真仍需结合全部送审事实判断。"
           : "本轮只有卡片与提示词：请判断逻辑/常识/口径层面是否成立（无人驾驶、缺装备、比例无锚、台词与语言、叙事逻辑等）。",
         "送审事实（JSON，完整）：",
         JSON.stringify(context),
@@ -298,7 +316,7 @@ export async function reviewPlausibility(
     });
     const parsed = parsePlausibilityAnswer(result.text);
     const blockers = parsed.findings.filter((finding) => finding.severity === "blocker");
-    const verdict = parsed.verdict === "block" && blockers.length > 0 ? "block" : "pass";
+    const verdict = parsed.verdict;
     log(`[plausibility][${input.stage}] ${verdict}：blocker ${blockers.length} · warning ${parsed.findings.length - blockers.length}`);
     return {
       ...base, verdict, findings: parsed.findings, promptPatches: parsed.promptPatches,

@@ -67,6 +67,42 @@ describe("实体与物理常识审核 agent", () => {
     expect(JSON.stringify(large)).toContain("长".repeat(2_000));
   });
 
+  it("多服装角色把默认服装和逐镜选择同时交给审核，避免把默认装当全片硬约束", () => {
+    const context = buildPlausibilityContext({
+      ...baseContext,
+      character: {
+        name: "李英子",
+        appearance: "成年虚构女性，黑色马尾",
+        activeWardrobeId: "w1",
+        wardrobes: [
+          { id: "w1", name: "日常夹克", detail: "无头盔" },
+          { id: "w2", name: "赛道装备", detail: "全盔与全覆赛车服" },
+        ],
+      },
+      shots: [{ ...baseContext.shots[0]!, wardrobeId: "w2", costume: "本镜启用 w2 赛道装备" }],
+    });
+    const typed = context as {
+      character?: { activeWardrobeId?: string | null; wardrobes?: unknown[] };
+      shots: Array<Record<string, unknown>>;
+    };
+    expect(typed.character).toMatchObject({ activeWardrobeId: "w1" });
+    expect(typed.character?.wardrobes).toHaveLength(2);
+    expect(typed.shots[0]).toMatchObject({ wardrobeId: "w2", costume: "本镜启用 w2 赛道装备" });
+  });
+  it("商品所有者的 exact-copy 裁定完整进入审核事实", () => {
+    const context = buildPlausibilityContext({
+      ...baseContext,
+      products: [{
+        ...baseContext.products[0]!,
+        reviewStatus: "owner-confirmed",
+        referencePolicy: "exact-copy",
+        ownerDecision: "用户给什么就用什么，商品图原样复刻",
+      }],
+    });
+    expect(JSON.stringify(context)).toContain('"referencePolicy":"exact-copy"');
+    expect(JSON.stringify(context)).toContain("用户给什么就用什么");
+  });
+
   it("解析模型输出：blocker/warning 与提示词补丁；结构非法即抛错（上层 fail-closed）", () => {
     const parsed = parsePlausibilityAnswer(JSON.stringify({
       verdict: "block",
@@ -81,7 +117,39 @@ describe("实体与物理常识审核 agent", () => {
     expect(() => parsePlausibilityAnswer(JSON.stringify({ verdict: "pass", findings: [{ severity: "bad", issue: "x" }] }))).toThrow(/PLAUSIBILITY/);
   });
 
-  it("模型给出 blocker → block；给出 pass → pass（同一条代码路径适配任意品类）", async () => {
+  it("拒绝 pass 与 blocker 并存，即使阻断项在警告后或答复带围栏", () => {
+    const blocker = { severity: "blocker", shotId: "SC-01", issue: "主体缺少支撑" };
+    for (const findings of [[blocker], [{ severity: "warning", issue: "建议补充场景" }, blocker]]) {
+      const raw = JSON.stringify({ verdict: "pass", findings, reason: "通过" });
+      expect(() => parsePlausibilityAnswer("```json\n" + raw + "\n```")).toThrow(/PLAUSIBILITY_VERDICT_INVALID.*pass.*blocker/);
+    }
+  });
+
+  it("非数组的 findings 不能被当成空清单而丢掉 blocker", () => {
+    const raw = JSON.stringify({ verdict: "pass", findings: { severity: "blocker", issue: "缺少支撑" } });
+    expect(() => parsePlausibilityAnswer(raw)).toThrow(/PLAUSIBILITY_FINDING_INVALID/);
+  });
+
+  it.each(["pre-render", "pre-submit"] as const)("%s 不放行结论冲突的审核，也不应用其提示词补丁", async (stage) => {
+    let calls = 0;
+    const result = await reviewPlausibility({ ...baseContext, stage }, {
+      env: llmEnv,
+      fetchImpl: async () => {
+        calls += 1;
+        return jsonResponse({
+          verdict: "pass",
+          findings: [{ severity: "blocker", shotId: "SC-01", issue: "主体缺少支撑" }],
+          promptPatches: [{ shotId: "SC-01", clauses: ["补充支撑物"] }],
+          reason: "通过",
+        });
+      },
+    });
+    expect(calls).toBe(1);
+    expect(result).toMatchObject({ stage, verdict: "unverified", promptPatches: [] });
+    expect(result.reason).toContain("PLAUSIBILITY_VERDICT_INVALID");
+  });
+
+  it("结论一致时保留 blocker 阻断与 warning 放行", async () => {
     const blocked = await reviewPlausibility(baseContext, {
       env: llmEnv,
       fetchImpl: (async () => jsonResponse({

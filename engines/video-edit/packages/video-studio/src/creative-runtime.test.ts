@@ -89,21 +89,21 @@ function fieldsForSchema(schema: Obj, fields: Obj) {
 }
 
 describe("enforced native creative runtime and HTTP boundary", () => {
-  it("uses the actual native late writer and approval seams while retaining verified supplier bytes only in enforce", async () => {
+  it("verifies the real director handoff and approval without rewriting reviewed creative or legacy prompts", async () => {
     const root = "../../../vendor/supermickey/hyperreality-system/";
     const entry = require.resolve(`${root}index.js`), source = readFileSync(entry, "utf8");
-    const start = source.indexOf("const { enhancedShots, report } = routeAndEnhance(productionResult.shots");
-    const end = source.indexOf("console.log(`   ✅ 导演技能注入完成`);", start);
+    const start = source.indexOf("async _reportDirection("), end = source.indexOf("\n  async _confirmPrompts(", start);
     expect(start).toBeGreaterThan(0); expect(end).toBeGreaterThan(start);
-    const applyDirectorSkills = compileFunction(source.slice(start, end), ["routeAndEnhance", "productionResult"], { filename: entry });
-    const { routeAndEnhance } = require(`${root}skills/hollywood-cinematography/cinematography-skill-router.js`);
+    const { routeAndEnhance, recordSkillUsage } = require(`${root}skills/hollywood-cinematography/cinematography-skill-router.js`);
+    const reportDirection = compileFunction(`return ({ ${source.slice(start, end)} })._reportDirection`,
+      ["routeAndEnhance", "recordSkillUsage"], { filename: entry })(routeAndEnhance, recordSkillUsage);
     const { DualArraySync } = require(`${root}utils/dual-array-sync.js`);
     const { PromptGuardian } = require(`${root}engines/prompt-guardian.js`);
     const directory = mkdtempSync(join(tmpdir(), "wl-creative-native-"));
     const confirmStart = source.indexOf("async _confirmPrompts("), confirmEnd = source.indexOf("\n  async _confirmPreproductionResult(", confirmStart);
     const confirm = compileFunction(`return ${source.slice(confirmStart, confirmEnd).replace("async _confirmPrompts", "async function _confirmPrompts")}`, [], { filename: entry })();
     const unused = (...keys: string[]) => Object.fromEntries(keys.map(key => [key, () => { throw new Error(`unexpected fixture seam ${key}`); }]));
-    const systemPrototype = { ...unused("create", "_optimizeOpeningTitle", "_generatePromptsReport"), _confirmPrompts: confirm };
+    const systemPrototype = { ...unused("create", "_optimizeOpeningTitle", "_generatePromptsReport"), _confirmPrompts: confirm, _reportDirection: reportDirection };
     const nativeStandardizer = require(`${root}engines/field-standardizer.js`);
     const dispose = installPrdProductionBridge({ systemPrototype,
       dualSyncPrototype: DualArraySync.prototype, promptGuardianPrototype: PromptGuardian.prototype,
@@ -121,7 +121,16 @@ describe("enforced native creative runtime and HTTP boundary", () => {
       const input = nativeInputs();
       Object.assign(input.shots[0]!, { description: "雨夜的街头，手持跟拍", camera: "handheld, close follow" });
       Object.assign(input.shots[1]!, { description: "舞蹈场景，斯坦尼康环绕拍摄", camera: "steadicam, circular orbit" });
+      const system = Object.assign(Object.create(systemPrototype), {
+        options: { skillUsageDir: directory, skillUsageRunId: "fixture" }, directorOptimizationAgent: { enabled: false },
+      });
+      const observe = async (production: Obj, approved: boolean) => {
+        const result = { stages: { productionEngine: {} } as Obj };
+        await system._reportDirection(production, result, approved);
+        return result.stages.directorSkills;
+      };
       let legacyInput: Obj[] = [];
+      let detachedReceipt: Obj | undefined;
       const guardian = new PromptGuardian({ strictMode: true, logPath: join(directory, "prompt-guardian.json") });
       await f.run(async () => {
         const fused = await f.runtime.executePhase3(input, f.agent);
@@ -130,8 +139,9 @@ describe("enforced native creative runtime and HTTP boundary", () => {
         const expected = originals.map(shot => shot.prompt);
         legacyInput = structuredClone(originals);
         const sync = new DualArraySync(), state = sync.detach(originals, originals);
-        applyDirectorSkills.call({ dualSync: sync }, routeAndEnhance, state);
-        expect(state.shots.every((shot: Obj) => Array.isArray(shot._appliedSkills) && shot._appliedSkills.length > 0)).toBe(true);
+        // The old named seam can still carry advice. It cannot replace reviewed bytes.
+        state.shots[0].prompt += "unreviewed director advice";
+        sync.syncShotsToPrompts("DirectorSkills", state.shots, state.prompts);
         expect(state.shots.map((shot: Obj) => shot.prompt)).toEqual(expected);
         expect(state.prompts.map((shot: Obj) => shot.prompt)).toEqual(expected);
         const advice = guardian.guard(state.prompts);
@@ -145,17 +155,47 @@ describe("enforced native creative runtime and HTTP boundary", () => {
           },
         }, advice.prompts);
         expect(review.approved).toBe(true); expect(reports).toEqual([expected.join("\n")]);
+        const production = { ...state, stages: input.result.stages };
+        detachedReceipt = structuredClone(production);
+        expect(await observe(production, review.approved)).toMatchObject({
+          status: "unverified", visualReview: "unverified", enhancedShots: 0, totalShots: 2, telemetry: "written",
+        });
+        expect(production.prompts.map((shot: Obj) => shot.prompt)).toEqual(expected);
         await f.runtime.verifyHandoff(state.shots);
+        for (const mutate of [
+          (p: typeof production) => { delete p.stages.phase3Fusion; },
+          (p: typeof production) => { delete p.stages.creativeFieldVerification; },
+          (p: typeof production) => { p.stages.creativeFieldVerification.status = "failed"; },
+          (p: typeof production) => { p.stages.phase3Fusion.contractHash = "stale"; },
+          (p: typeof production) => { p.stages.phase3Fusion.shotHashes[0].outputHash = "forged"; },
+          (p: typeof production) => { p.stages.skillPrematch = []; },
+          (p: typeof production) => { delete p.shots[1]._workloomCreativeCompiler; },
+          (p: typeof production) => { delete p.prompts[0]._workloomCreativeShot; },
+          (p: typeof production) => { p.prompts[0]._workloomCreativeCompiler.promptHash = "changed"; },
+          (p: typeof production) => { p.shots[0]._workloomCreativeShot.sourceHash = "changed"; },
+          (p: typeof production) => { p.prompts[0]._workloomSkillPlan = {}; },
+          (p: typeof production) => { p.prompts[0].prompt += "after review"; },
+          (p: typeof production) => { p.shots.reverse(); },
+        ]) {
+          const changed = structuredClone(production);
+          mutate(changed);
+          await expect(observe(changed, true)).rejects.toThrow(/CREATIVE_(DIRECTION_UNVERIFIED|COMPILED_CHANGED|SHOT_ORDER_CHANGED)/);
+        }
         const other = sync.detach(state.shots, state.prompts);
         other.shots[0].prompt += "unauthorized writer";
         sync.syncShotsToPrompts("OtherWriter", other.shots, other.prompts);
         await expect(f.runtime.verifyHandoff(other.prompts)).rejects.toThrow("CREATIVE_COMPILED_CHANGED");
       });
       // Both off and shadow call the vendor without a private creative runtime.
-      const sync = new DualArraySync(), legacy = sync.detach(legacyInput, legacyInput);
-      applyDirectorSkills.call({ dualSync: sync }, routeAndEnhance, legacy);
-      expect(legacy.prompts[0].prompt).not.toBe(legacyInput[0]!.prompt);
-      expect(legacy.prompts[0].prompt).toContain("技能增强");
+      await expect(observe(detachedReceipt!, true)).rejects.toThrow("DIRECTOR_HANDOFF_INVALID");
+      const ordinary = legacyInput.map(({ _workloomCreativeCompiler, _workloomCreativeShot, ...rest }) => rest);
+      const sync = new DualArraySync(), legacy = sync.detach(ordinary, ordinary);
+      await expect(observe({ ...legacy, stages: { phase3Fusion: { status: "passed" } } }, true))
+        .rejects.toThrow("DIRECTOR_HANDOFF_INVALID");
+      expect(await observe(legacy, false)).toMatchObject({ status: "unverified", enhancedShots: 0 });
+      expect(legacy.prompts).toEqual(ordinary);
+      const log = readFileSync(join(directory, "skill-usage.jsonl"), "utf8");
+      expect(log.trim().split("\n").map(line => JSON.parse(line).promptApproved)).toEqual([true, false, false, false]);
       const legacyGuardian = new PromptGuardian({ logPath: join(directory, "legacy-prompt-guardian.json") });
       expect(legacyGuardian.guard(legacy.prompts).fixes).not.toHaveLength(0);
       expect(f.requests).toHaveLength(2);

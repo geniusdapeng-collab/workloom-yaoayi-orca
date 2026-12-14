@@ -2732,10 +2732,11 @@
       "sourceMode": "100644",
       "gitBlob": "6ac7ae08cb0fffe0c60687df4fd900bb9b775cdd",
       "bytes": 2937,
-      "targetBytes": 2937,
+      "targetBytes": 4208,
       "sourceSha256": "bd54f18d625f5eebb699d9e5302f81152ddaf5003e1c7731d824a52460d1996b",
-      "targetSha256": "bd54f18d625f5eebb699d9e5302f81152ddaf5003e1c7731d824a52460d1996b",
-      "evidence": "B"
+      "targetSha256": "c29eb190cab2237c10139fbdb91402d23a020ffd08bab544ff81dfd21289e99a",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "apps/server/src/video/platform-routing.ts",
@@ -2743,10 +2744,11 @@
       "sourceMode": "100644",
       "gitBlob": "296f1d98058df8ce43e67b7a34a561bfc8263223",
       "bytes": 2682,
-      "targetBytes": 2682,
+      "targetBytes": 3511,
       "sourceSha256": "9f727f8bf94d102a80f25166200313ecc5c766062a7ccea351fc2a5394defc80",
-      "targetSha256": "9f727f8bf94d102a80f25166200313ecc5c766062a7ccea351fc2a5394defc80",
-      "evidence": "B"
+      "targetSha256": "bc9077aa1907a4eb1eb358e8444efe996f4b600af96527c53557a5719db1cf84",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "apps/server/src/video/portrait-reuse-acceptance.test.ts",
@@ -4957,10 +4959,11 @@
       "sourceMode": "100644",
       "gitBlob": "cf23c4f7121dec51400c32833742e753253020d2",
       "bytes": 41549,
-      "targetBytes": 41549,
+      "targetBytes": 44013,
       "sourceSha256": "ce17de30159c599df01de664e239ba880367b042620f334dd6f8a555917865af",
-      "targetSha256": "ce17de30159c599df01de664e239ba880367b042620f334dd6f8a555917865af",
-      "evidence": "B"
+      "targetSha256": "99c84bb5f8f41d80e90ca90d66efae3adfa05dc169fed4559e7ce286f1f3a5a7",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "apps/web/src/extensions/ai-video/pages/MediaCollections.tsx",
@@ -4979,10 +4982,11 @@
       "sourceMode": "100644",
       "gitBlob": "8e594f1d50918a02c917c13a465d91eca560e5e4",
       "bytes": 10422,
-      "targetBytes": 10422,
+      "targetBytes": 11900,
       "sourceSha256": "78ec0eabe90d24422ed0f72397e095637f07242940b2553460493e9832e90d54",
-      "targetSha256": "78ec0eabe90d24422ed0f72397e095637f07242940b2553460493e9832e90d54",
-      "evidence": "B"
+      "targetSha256": "bfad3b9e83e1c77b8ffad43d7ef6ae5429007ebfae5bebc886c4a49100ae8120",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "apps/web/src/extensions/ai-video/pages/MediaLibrary.tsx",
@@ -4990,10 +4994,11 @@
       "sourceMode": "100644",
       "gitBlob": "4454782860c3551cbe95282ff54b11bafebf3749",
       "bytes": 29385,
-      "targetBytes": 29385,
+      "targetBytes": 31708,
       "sourceSha256": "0935c78180fcd858746abb38d5f377baf5624577770052c4965dd1dfbe8e96eb",
-      "targetSha256": "0935c78180fcd858746abb38d5f377baf5624577770052c4965dd1dfbe8e96eb",
-      "evidence": "B"
+      "targetSha256": "66b34dc942ac6c7e775b4eb123e88791d9fac9992b1b9ace1d9a2b26b4e17ecf",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "apps/web/src/extensions/ai-video/pages/MediaProducts.tsx",
@@ -5959,10 +5964,11 @@
       "sourceMode": "100644",
       "gitBlob": "192de3fbf545d8db4ff580ad65c232c6a159e6c6",
       "bytes": 16286,
-      "targetBytes": 16286,
+      "targetBytes": 16719,
       "sourceSha256": "8292296e769fa177a280159f305a42aa3a1dec5d9b281c671b463679b88c73e9",
-      "targetSha256": "8292296e769fa177a280159f305a42aa3a1dec5d9b281c671b463679b88c73e9",
-      "evidence": "B"
+      "targetSha256": "4a44e7fc23df5b139321d0d40cb2827050739362b027a7149c09d9d70ff85bbc",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "apps/web/src/styles/subtitle.css",
@@ -6742,9 +6748,9 @@
       "bytes": 143105,
       "targetBytes": 143389,
       "sourceSha256": "1ccefd2276959ccdc06ec6dc95a7b5c45ec14a0f94d4c30406b3b92a6bd58983",
-      "targetSha256": "20f00798c3d887c96698fd0f9bd0101d0ab9af64d0f883be1e3b13178e0642de",
+      "targetSha256": "d71e58f400dff13cd1a1ed88857576e8ec19c643231c30273989fa06d03e2bd5",
       "evidence": "B",
-      "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/connectors/bgm-bridge/audio-stems-mix.test.mjs",
@@ -7137,10 +7143,11 @@
       "sourceMode": "100644",
       "gitBlob": "2d6f99a494b4e24a8f86561a7611a1809b6ecf86",
       "bytes": 9436,
-      "targetBytes": 9436,
+      "targetBytes": 9475,
       "sourceSha256": "596f8d75c73c1bcf20d69cce4260f1556de4b0ed3601acb6d48d4bddfd0dc2fc",
-      "targetSha256": "596f8d75c73c1bcf20d69cce4260f1556de4b0ed3601acb6d48d4bddfd0dc2fc",
-      "evidence": "B"
+      "targetSha256": "81c06300c77d21ce41735dc1e093669cc6e6d2f41c8b602b7e9302a305a6713a",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/connectors/cine-kb-bridge/core.mjs",
@@ -7150,8 +7157,9 @@
       "bytes": 92502,
       "targetBytes": 92502,
       "sourceSha256": "41a4beede1b06a08ff17d11f4ffb999724789e3c9314845e0a599f53768f3304",
-      "targetSha256": "41a4beede1b06a08ff17d11f4ffb999724789e3c9314845e0a599f53768f3304",
-      "evidence": "B"
+      "targetSha256": "8c284eaddcc54b7cdea72052a040eab3c99de5b4650a3b3cb3cf657fc9642028",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/connectors/cine-kb-bridge/core.test.ts",
@@ -7159,10 +7167,11 @@
       "sourceMode": "100644",
       "gitBlob": "1c8879c4ebb27f93b293309c07130e4ea7f281f6",
       "bytes": 8943,
-      "targetBytes": 8943,
+      "targetBytes": 12284,
       "sourceSha256": "5feb3a5f7afbc94a33777e8fd7cfb1f6db99d98be63aafb2fcc6cf532182e6c4",
-      "targetSha256": "5feb3a5f7afbc94a33777e8fd7cfb1f6db99d98be63aafb2fcc6cf532182e6c4",
-      "evidence": "B"
+      "targetSha256": "ecc0d79ed54375bf3fcf7b3703e278bd683fe50ae6071c692dff9aaa04c2b6e6",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/connectors/cine-kb-bridge/intent-regression.test.ts",
@@ -7203,10 +7212,11 @@
       "sourceMode": "100644",
       "gitBlob": "644f64d74a1c55bf2b9bedaf2aa29994b3818929",
       "bytes": 14734,
-      "targetBytes": 14734,
+      "targetBytes": 14832,
       "sourceSha256": "b113a4a49a75098721a85d01d0170c7c3d1c8521b16ccf9c403d1fe56c7ea8f1",
-      "targetSha256": "b113a4a49a75098721a85d01d0170c7c3d1c8521b16ccf9c403d1fe56c7ea8f1",
-      "evidence": "B"
+      "targetSha256": "27d21ccf6cdda2353b0f926c2005f5e04185446852790838145092a5561a5cfd",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/connectors/color-bridge/core.mjs",
@@ -7214,10 +7224,11 @@
       "sourceMode": "100644",
       "gitBlob": "a379b402fd2cfd6995c5c5fa26d77bf782785fde",
       "bytes": 117787,
-      "targetBytes": 117787,
+      "targetBytes": 118298,
       "sourceSha256": "42fb81c57d2ba26cacdf5f1d807107ce9d100e86e8b12f14b1788a0114e221df",
-      "targetSha256": "42fb81c57d2ba26cacdf5f1d807107ce9d100e86e8b12f14b1788a0114e221df",
-      "evidence": "B"
+      "targetSha256": "6cf7fd90d3e2bc0a7462b21a3df879d2d07e4a09303125164ae555e0f24a144b",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/connectors/color-bridge/core.test.ts",
@@ -7412,10 +7423,11 @@
       "sourceMode": "100644",
       "gitBlob": "296ffc75e49bac7635bd2f1fa3f88c9116a63b8d",
       "bytes": 29668,
-      "targetBytes": 29668,
+      "targetBytes": 30099,
       "sourceSha256": "e525891a539ed709adcb949a4868cc8ce7f7b7dd0bd74b219499e15e744cb0f7",
-      "targetSha256": "e525891a539ed709adcb949a4868cc8ce7f7b7dd0bd74b219499e15e744cb0f7",
-      "evidence": "B"
+      "targetSha256": "0d0b4544321917cb5a9763919663fd778c52abb8329a753646e1f6b8356c79f8",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/connectors/cover-kb-bridge/core.test.ts",
@@ -7423,10 +7435,11 @@
       "sourceMode": "100644",
       "gitBlob": "f5c8ec91ba23b2352aa9dc207a3730e6093b663f",
       "bytes": 10544,
-      "targetBytes": 10544,
+      "targetBytes": 11314,
       "sourceSha256": "8f64f750febe677dd2a46b5ea34ef82b091f62b26ee4a42af210b68a84a761e4",
-      "targetSha256": "8f64f750febe677dd2a46b5ea34ef82b091f62b26ee4a42af210b68a84a761e4",
-      "evidence": "B"
+      "targetSha256": "d9d756c41966ad5d28d771f6e1a334619f0d0403351fd412bd10354befe3ad82",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/connectors/enhance-bridge/core.mjs",
@@ -7590,11 +7603,11 @@
       "sourceMode": "100644",
       "gitBlob": "b0b37bae36f08dd1f50dbaf040dd2e0286365e27",
       "bytes": 45673,
-      "targetBytes": 45868,
+      "targetBytes": 46511,
       "sourceSha256": "607ab07f064ed8f412ca8037555afcb64051c995f99a991b6670f4affaf1d310",
-      "targetSha256": "ecca53aa3fbd99c8fa86e43493d3e851cc0d56456102b902bb7e7235632ae607",
+      "targetSha256": "a115aa005df38bab85799e8fef352bbf2a035e8d967ed0f374669c304f62dfc3",
       "evidence": "B",
-      "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/connectors/post-bridge/quality-gate.test.mjs",
@@ -7712,10 +7725,11 @@
       "sourceMode": "100644",
       "gitBlob": "3268958223242bdeed65d605937f5480bbab4b09",
       "bytes": 165318,
-      "targetBytes": 165318,
+      "targetBytes": 175187,
       "sourceSha256": "f852a072a85759b2ca264101ccc06c6cb5a8fdaf19ba7620bb74fd674cfbe430",
-      "targetSha256": "f852a072a85759b2ca264101ccc06c6cb5a8fdaf19ba7620bb74fd674cfbe430",
-      "evidence": "B"
+      "targetSha256": "cd3c815ee26512406b7bff919fa7950de6627eb9cff9dafb56b8bebcc1dec96f",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/connectors/subtitle-bridge/demo-artifacts.mjs",
@@ -7866,10 +7880,11 @@
       "sourceMode": "100644",
       "gitBlob": "f796a95947aac5b1cbc0dddb969a22c100fc114d",
       "bytes": 19248,
-      "targetBytes": 19248,
+      "targetBytes": 20590,
       "sourceSha256": "71e91184012519e5d57391ffcadc33c389b6ff9f0b7a4b359b75f657ae4f4699",
-      "targetSha256": "71e91184012519e5d57391ffcadc33c389b6ff9f0b7a4b359b75f657ae4f4699",
-      "evidence": "B"
+      "targetSha256": "26397eb4e9d90ff7655d2ff3ab8f8d4b6f97a0393ef627a53b2c214e593407c9",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/connectors/subtitle-bridge/transition-retime.test.ts",
@@ -9873,10 +9888,11 @@
       "sourceMode": "100644",
       "gitBlob": "9aa5dcaa63b28a675fe891fb78081c6b8d92bc24",
       "bytes": 3853,
-      "targetBytes": 3853,
+      "targetBytes": 4076,
       "sourceSha256": "d37f14d2a43e63e11facba49ce7d53a1ddc3212c95cdaf6172efad008833159c",
-      "targetSha256": "d37f14d2a43e63e11facba49ce7d53a1ddc3212c95cdaf6172efad008833159c",
-      "evidence": "B"
+      "targetSha256": "211839b86f3465c0052bc9d8783964a013b123f3663e3be429a9e3c541b29ce8",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/library/cinematography-kb/CINE-001-运镜语言.md",
@@ -9906,10 +9922,11 @@
       "sourceMode": "100644",
       "gitBlob": "2d6802976bdb6c1164c17c9bc3ed3ef0ddfc2cd8",
       "bytes": 2949,
-      "targetBytes": 2949,
+      "targetBytes": 6426,
       "sourceSha256": "03b4c18d202ad78169be84f16e3b573f2854814b77037e1e7695cbfecbfe0ae2",
-      "targetSha256": "03b4c18d202ad78169be84f16e3b573f2854814b77037e1e7695cbfecbfe0ae2",
-      "evidence": "B"
+      "targetSha256": "f5a1bb41aee055bfd5296904a2660f3c5e2ed451ceeeabac7584c1e23405ba3d",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/library/cinematography-kb/COLOR-001-色调与配色.md",
@@ -10302,10 +10319,11 @@
       "sourceMode": "100644",
       "gitBlob": "a02c397c99adbee9d4e948fdce7bb32f81ac5e49",
       "bytes": 3754,
-      "targetBytes": 3754,
+      "targetBytes": 3769,
       "sourceSha256": "075c94408f4d73f6dc318e7bb4ce5b1380f529c48b1c18613f1cfc1cb2a1284a",
-      "targetSha256": "075c94408f4d73f6dc318e7bb4ce5b1380f529c48b1c18613f1cfc1cb2a1284a",
-      "evidence": "B"
+      "targetSha256": "c3c3040394e526f17721c80920d3449c07710f56d8fa22aa32b4de2f2629b08a",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/library/cover-kb/ACCT-001-账号定位到视觉锤.md",
@@ -10445,10 +10463,11 @@
       "sourceMode": "100644",
       "gitBlob": "caa084ccca1c730c1dc4f06e7f376f9d565a0955",
       "bytes": 13794,
-      "targetBytes": 13794,
+      "targetBytes": 14398,
       "sourceSha256": "ca5fcb9b304892985d3fb7dbb8b47ea810c98fac53b3e0765880e667ecb3f9a9",
-      "targetSha256": "ca5fcb9b304892985d3fb7dbb8b47ea810c98fac53b3e0765880e667ecb3f9a9",
-      "evidence": "B"
+      "targetSha256": "2a63f3d5aeaba528b4cf95147da574dfc663a84833d3c365c16b445d443d2476",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/library/cover-kb/THEME-002-题材到配色与字体映射.md",
@@ -10456,10 +10475,11 @@
       "sourceMode": "100644",
       "gitBlob": "c4a92aada3e3cd9aeab7bc462889889788493386",
       "bytes": 9814,
-      "targetBytes": 9814,
+      "targetBytes": 10147,
       "sourceSha256": "5223422e96336d9ad97b00447dc1b08ac6d54f47efdc444408a6236ff3a9106b",
-      "targetSha256": "5223422e96336d9ad97b00447dc1b08ac6d54f47efdc444408a6236ff3a9106b",
-      "evidence": "B"
+      "targetSha256": "ee06b2494fa21f62e6cd1101b9df5b4f830388ed8425d9990545e65593d7a0fc",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/library/font-catalog/font_db.json",
@@ -15301,10 +15321,11 @@
       "sourceMode": "100644",
       "gitBlob": "30f29d7c73ea7aa4a6c63b3972a4c4a8d2d88198",
       "bytes": 6090,
-      "targetBytes": 6090,
+      "targetBytes": 6124,
       "sourceSha256": "a71a4a7635047e3e8d5b3cfc00b99aee8b812120b49f68f39963df3c7a63f0bd",
-      "targetSha256": "a71a4a7635047e3e8d5b3cfc00b99aee8b812120b49f68f39963df3c7a63f0bd",
-      "evidence": "B"
+      "targetSha256": "79d4d03b94f55f9da845796fe97d960095414b2df6114d0f19557edbec09aeaa",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/ai-video/skills/color-delivery-spec/SKILL.md",
@@ -15666,10 +15687,11 @@
       "sourceMode": "100644",
       "gitBlob": "29ebd7442eea2a9e7c1fb872c528047d0eeb2cf8",
       "bytes": 7539,
-      "targetBytes": 7539,
+      "targetBytes": 8128,
       "sourceSha256": "0a60deb4f0a7dd5b45afe7bbbf9958de5fd77e98efdbaa12c2f02534c5a3d05b",
-      "targetSha256": "0a60deb4f0a7dd5b45afe7bbbf9958de5fd77e98efdbaa12c2f02534c5a3d05b",
-      "evidence": "B"
+      "targetSha256": "65c3194820aec80ffeda75759b38eb995d7d0d1a897caabfcf6029099208407b",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/geo-growth/capabilities/preview.mjs",
@@ -17332,8 +17354,9 @@
       "bytes": 10559,
       "targetBytes": 10559,
       "sourceSha256": "98a0f0c09ab8f2295dcdc45db4589c151873eaa0ff9dacee801f254cef4ee96e",
-      "targetSha256": "98a0f0c09ab8f2295dcdc45db4589c151873eaa0ff9dacee801f254cef4ee96e",
-      "evidence": "B"
+      "targetSha256": "c0a232983b4c8b145d6a8de32c1d4aeb4c3e06ac7be3e3a39dfc5b5424f22e53",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/video-edit/eval/questions.json",
@@ -17660,10 +17683,11 @@
       "sourceMode": "100644",
       "gitBlob": "555e86870c62e092a3002d7a3734e921f288d5c7",
       "bytes": 18708,
-      "targetBytes": 18708,
+      "targetBytes": 18710,
       "sourceSha256": "205aca61cc16602df8cf1b128ed145f9778d9ee5ed28ceea1beb5ac78a312448",
-      "targetSha256": "205aca61cc16602df8cf1b128ed145f9778d9ee5ed28ceea1beb5ac78a312448",
-      "evidence": "B"
+      "targetSha256": "2c2764897b17af52fa6a6cb993282c7f38da2833a85cfd1d350c2982327766ad",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/video-edit/schemas/stages.json",
@@ -17814,10 +17838,11 @@
       "sourceMode": "100644",
       "gitBlob": "70b0ba6362f31307054405750c2abf5f812a0ac8",
       "bytes": 5966,
-      "targetBytes": 5966,
+      "targetBytes": 6147,
       "sourceSha256": "a650fa8b4f09a15acb9a9495a10b21b57b3943d85ac7fda3855f2c7c17be052a",
-      "targetSha256": "a650fa8b4f09a15acb9a9495a10b21b57b3943d85ac7fda3855f2c7c17be052a",
-      "evidence": "B"
+      "targetSha256": "07aad72108fe5b764c34e4783e12426266bc5fa22b14fa784b1ac656a1222bc5",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "bundles/video-edit/skills/talk-cutting/SKILL.md",
@@ -26649,10 +26674,11 @@
       "sourceMode": "100644",
       "gitBlob": "396a5ba7683e019598b2ba1ace2b3d0eb486edd0",
       "bytes": 15976,
-      "targetBytes": 15976,
+      "targetBytes": 27288,
       "sourceSha256": "c3cdebaa21e0f2a4af10eaba5fd9299fc9157f1df19b49836757a05605ec464c",
-      "targetSha256": "c3cdebaa21e0f2a4af10eaba5fd9299fc9157f1df19b49836757a05605ec464c",
-      "evidence": "B"
+      "targetSha256": "492d325e6c73978a5e7f30682d3f9ca9d310f3c74c3e505d9bd273570bb13ea0",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/confirmation.test.ts",
@@ -26704,10 +26730,11 @@
       "sourceMode": "100644",
       "gitBlob": "00115bc5b8d7153fa36c195ef10b2f2ce84273b4",
       "bytes": 19942,
-      "targetBytes": 19942,
+      "targetBytes": 21290,
       "sourceSha256": "23e83f43001e733deab27df1fb79db8f9d0d6cad73c3afd2c6500ec1942f79c3",
-      "targetSha256": "23e83f43001e733deab27df1fb79db8f9d0d6cad73c3afd2c6500ec1942f79c3",
-      "evidence": "B"
+      "targetSha256": "d8c645dab5c3fc133c40067a791600fe5f2a92b578ed6d049cced085f645ac1a",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/cover-design.ts",
@@ -26715,10 +26742,11 @@
       "sourceMode": "100644",
       "gitBlob": "ec82c4f6b31575049fd028e136fad4865edc2cd6",
       "bytes": 45955,
-      "targetBytes": 45955,
+      "targetBytes": 46910,
       "sourceSha256": "320540b740daddd645a8c9a0c0c14cd6e1f549c9cb91a31adf8ac9b42275d332",
-      "targetSha256": "320540b740daddd645a8c9a0c0c14cd6e1f549c9cb91a31adf8ac9b42275d332",
-      "evidence": "B"
+      "targetSha256": "0b5de0599e72dd9e20a53aca2aa08064cca2f45dbad85e83fa19fbd69f6890ed",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/cover-platforms.test.ts",
@@ -26759,11 +26787,11 @@
       "sourceMode": "100644",
       "gitBlob": "9f181d0e59b0dc098f93a89456de877b8db498a7",
       "bytes": 4423,
-      "targetBytes": 8539,
+      "targetBytes": 9614,
       "sourceSha256": "6117c0a18b8fd67b95dfd10b996b912b523be6d138122e52a4aa41af314d188b",
-      "targetSha256": "7852b755c06fd8b9f322bec458c5252f39a2493e6e9f64b60786f209de52e68a",
+      "targetSha256": "986b68876e26c25f56956abfcfb26b5f0a318fbe6101a5f752676a213ef065d3",
       "evidence": "B",
-      "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/creative-theme-contract.ts",
@@ -26771,11 +26799,11 @@
       "sourceMode": "100644",
       "gitBlob": "32ae8357f635933ee4a64be35028024813bc53f8",
       "bytes": 9598,
-      "targetBytes": 15755,
+      "targetBytes": 16206,
       "sourceSha256": "9257f1bcc596d57d882ebee69f31d8e7f05909675ac93c2b530467fb4228728a",
-      "targetSha256": "ccb7a6031f2f99617309f356772f496d49f6a81f7385fbad18b467748997ce35",
+      "targetSha256": "a7d862ca36a79faaa5cef9929f950ef004a793f4bb5ca565e4885d41adc5ede3",
       "evidence": "B",
-      "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/data-mining-engine.test.ts",
@@ -26872,10 +26900,11 @@
       "sourceMode": "100644",
       "gitBlob": "d4f298a763283581023ecbf42aae7519a0c93be5",
       "bytes": 11409,
-      "targetBytes": 11409,
+      "targetBytes": 12668,
       "sourceSha256": "39cbf934d02ca530582d613714a0c167e49de23820a38e56bead7a6ac824d1d3",
-      "targetSha256": "39cbf934d02ca530582d613714a0c167e49de23820a38e56bead7a6ac824d1d3",
-      "evidence": "B"
+      "targetSha256": "4b8968efbe8fcca72ebf403a50d28d1d2b39215bcb36542c4793b0b54e625b8e",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/duration-contract.test.ts",
@@ -26916,10 +26945,11 @@
       "sourceMode": "100644",
       "gitBlob": "8b09832ebf6579f8d333023b521a57d515995d3d",
       "bytes": 7482,
-      "targetBytes": 7482,
+      "targetBytes": 15204,
       "sourceSha256": "fd7378dee94465ac092de556d009eebf1184c929796b1bd813e75786464e5184",
-      "targetSha256": "fd7378dee94465ac092de556d009eebf1184c929796b1bd813e75786464e5184",
-      "evidence": "B"
+      "targetSha256": "bf490ada007ca85ae961192a74742edc6b426e1aac6195fd8c14d560e10a23b1",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/duration-projection.ts",
@@ -26927,10 +26957,11 @@
       "sourceMode": "100644",
       "gitBlob": "07eab035d975b0a1c4c444b9d0994d9920083b5d",
       "bytes": 16147,
-      "targetBytes": 16147,
+      "targetBytes": 23071,
       "sourceSha256": "bf4f30eeca967f49e725cb84667fc552857b063ffc9ea0277c229068dd57a074",
-      "targetSha256": "bf4f30eeca967f49e725cb84667fc552857b063ffc9ea0277c229068dd57a074",
-      "evidence": "B"
+      "targetSha256": "ab56c917cb979bea3eac5a367ed9cc9f8aa98d35e6881fb76ac02eb6a58eaf34",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/duration-rules.test.ts",
@@ -27312,10 +27343,11 @@
       "sourceMode": "100644",
       "gitBlob": "02201f52c9f87fd60a1e792ba1b14c840a372704",
       "bytes": 7301,
-      "targetBytes": 7301,
+      "targetBytes": 6070,
       "sourceSha256": "fa64c572ae9fab4ad9219cf2d9f6a6a00e0ad8d220ea4fdff1cf03188ce9510d",
-      "targetSha256": "fa64c572ae9fab4ad9219cf2d9f6a6a00e0ad8d220ea4fdff1cf03188ce9510d",
-      "evidence": "B"
+      "targetSha256": "a2c6a7c4906742117210d1864fd672e58073c7d2f717ca0d9d4f2aeb765657bd",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/edit/rhythm-director.ts",
@@ -27323,10 +27355,11 @@
       "sourceMode": "100644",
       "gitBlob": "02a0dd2780b0ff69b126e3bcc38db16957692ed0",
       "bytes": 32299,
-      "targetBytes": 32299,
+      "targetBytes": 44958,
       "sourceSha256": "27a42fb52f074628eb0b94333d2d7c00d4d2b12735893e025dbdf3d4b482c883",
-      "targetSha256": "27a42fb52f074628eb0b94333d2d7c00d4d2b12735893e025dbdf3d4b482c883",
-      "evidence": "B"
+      "targetSha256": "98fbb380981d7f5e79a56eaf0e75c89aaaf6cd23269052cd288d6ff1af99fe4a",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/edit/talk.test.ts",
@@ -27334,10 +27367,11 @@
       "sourceMode": "100644",
       "gitBlob": "205ed66866ad74d30feb3ef1fb68deace762bf58",
       "bytes": 31335,
-      "targetBytes": 31335,
+      "targetBytes": 39496,
       "sourceSha256": "ffd55a3bed9618ba53afe4c0dbc631565a35c098c479ed4001b044aaea195e3b",
-      "targetSha256": "ffd55a3bed9618ba53afe4c0dbc631565a35c098c479ed4001b044aaea195e3b",
-      "evidence": "B"
+      "targetSha256": "7b4ca0df256f766a0f2221ba76c19d3dc9328c5cf4fb4129fa65e4f88fddb822",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/edit/talk.ts",
@@ -27345,10 +27379,11 @@
       "sourceMode": "100644",
       "gitBlob": "8c298dc0edc8cdc5da10bb742dcd0c282c518f32",
       "bytes": 120967,
-      "targetBytes": 120967,
+      "targetBytes": 119056,
       "sourceSha256": "04dc04e910ad1bcce4e97a8e580ba5a92767179e954cbe525651e09fe2b8a987",
-      "targetSha256": "04dc04e910ad1bcce4e97a8e580ba5a92767179e954cbe525651e09fe2b8a987",
-      "evidence": "B"
+      "targetSha256": "5a5c0f506d2fd4e130dde4c27be373cafe5bb31b7882efe6cf54aa15bc07d144",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/edit/timecode.test.ts",
@@ -27389,10 +27424,11 @@
       "sourceMode": "100644",
       "gitBlob": "d0cca5068a60b63794f287ee45b03bf5b93b4c2d",
       "bytes": 39438,
-      "targetBytes": 39438,
+      "targetBytes": 39534,
       "sourceSha256": "f0103f7929f06036ca5bd7af391ff2be9d2cf5dcbcf6f0bf2a29dcfbbe6b9914",
-      "targetSha256": "f0103f7929f06036ca5bd7af391ff2be9d2cf5dcbcf6f0bf2a29dcfbbe6b9914",
-      "evidence": "B"
+      "targetSha256": "a508669145034679be940f7069f250f9572005c3307a8839215fd807efcd7b16",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/edit/transitions.test.ts",
@@ -27400,10 +27436,11 @@
       "sourceMode": "100644",
       "gitBlob": "2e3eced0250a5a0b1921516d0e93c6a937ff1774",
       "bytes": 11131,
-      "targetBytes": 11131,
+      "targetBytes": 11877,
       "sourceSha256": "e3202adeda678826146b2432009428556a54f1dce1552be3873af3e507b96225",
-      "targetSha256": "e3202adeda678826146b2432009428556a54f1dce1552be3873af3e507b96225",
-      "evidence": "B"
+      "targetSha256": "cd0f00463fc12cb36e429cbace58585e75f8421a93315d6cd952915a2cae1428",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/edit/transitions.ts",
@@ -27411,10 +27448,11 @@
       "sourceMode": "100644",
       "gitBlob": "212deb7bb5f8df43cb5e2839367a7bd6d9efba32",
       "bytes": 14705,
-      "targetBytes": 14705,
+      "targetBytes": 14786,
       "sourceSha256": "c3d38d2f60d59d54a5b1ffd20af0df49da4c4ed32c520088df908e621d9b1977",
-      "targetSha256": "c3d38d2f60d59d54a5b1ffd20af0df49da4c4ed32c520088df908e621d9b1977",
-      "evidence": "B"
+      "targetSha256": "7b3d6c81745f1a7f8bac8d8ab3c3c478e735e5cd47f01d339f477185de52e653",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/era-profile.test.ts",
@@ -27848,10 +27886,11 @@
       "sourceMode": "100644",
       "gitBlob": "bf41230b7a3092c57d9d6b181b1989e8b7a98eec",
       "bytes": 12406,
-      "targetBytes": 12406,
+      "targetBytes": 14329,
       "sourceSha256": "3811e845fadb7eb19bedc4aa6d034a7fb3b8d8a85d1c7e64471c931c96804cdb",
-      "targetSha256": "3811e845fadb7eb19bedc4aa6d034a7fb3b8d8a85d1c7e64471c931c96804cdb",
-      "evidence": "B"
+      "targetSha256": "04099ffe96d6039b427ebbfc95b094afb201ed0bb6f9aa0d58ac4968ba84a76f",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/pipeline-router.test.ts",
@@ -27949,10 +27988,11 @@
       "sourceMode": "100644",
       "gitBlob": "1658607910f5ff3f766c0c9abf7e1ea0205fbb0f",
       "bytes": 7539,
-      "targetBytes": 7539,
+      "targetBytes": 10643,
       "sourceSha256": "c177ac56d02063f9d80eb706c8f34c1d306af465a3df01ba87fb2627e29c8f25",
-      "targetSha256": "c177ac56d02063f9d80eb706c8f34c1d306af465a3df01ba87fb2627e29c8f25",
-      "evidence": "B"
+      "targetSha256": "0b30a81eed9f7994371335856ff7ed0c5ab5645819ba49db1c90d636a95f9005",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/plausibility-review.ts",
@@ -27960,10 +28000,11 @@
       "sourceMode": "100644",
       "gitBlob": "d857f74b40321b7df89ab2f2936f8dc3c0d69dea",
       "bytes": 17741,
-      "targetBytes": 17741,
+      "targetBytes": 19065,
       "sourceSha256": "d837584a553ac908d555a5e36af6b10ef1a5363751e390e1766d70ff6ac8b358",
-      "targetSha256": "d837584a553ac908d555a5e36af6b10ef1a5363751e390e1766d70ff6ac8b358",
-      "evidence": "B"
+      "targetSha256": "2267ca07c6a2cb53b4f877f87083ef28f80ad081d3da1767277da9dd7105b895",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/portrait-agent.test.ts",
@@ -28130,11 +28171,11 @@
       "sourceMode": "100644",
       "gitBlob": "8010979f6ee2d4b793e118fd24d4f6e9b53ff630",
       "bytes": 82133,
-      "targetBytes": 115300,
+      "targetBytes": 115709,
       "sourceSha256": "a5db02886290313f7cc00032eedc622536381290348ee1e5058d4bed727f8236",
-      "targetSha256": "30e8319334704d6ef2d152099cce9c862577ef7c61c4e3edb42283efe199604f",
+      "targetSha256": "07f6bf74c350843ca99ad98c8a5297c74fc74127f9ec03bf24389290762b71fa",
       "evidence": "B",
-      "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/prd-authority.test-support.ts",
@@ -28597,10 +28638,11 @@
       "sourceMode": "100644",
       "gitBlob": "c0a33fde5023a3c1b4452d9869114df31ff758d0",
       "bytes": 6653,
-      "targetBytes": 6653,
+      "targetBytes": 10831,
       "sourceSha256": "8e03cb145aaea670a9206fd78b7fe654459e0e616a77a87b2024063b8e54bca4",
-      "targetSha256": "8e03cb145aaea670a9206fd78b7fe654459e0e616a77a87b2024063b8e54bca4",
-      "evidence": "B"
+      "targetSha256": "328a771f3e0fd747e78ba85c249edf716ee011006887e2e29704d03255e3296a",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/rhythm-plan.ts",
@@ -28608,10 +28650,11 @@
       "sourceMode": "100644",
       "gitBlob": "47e58eaf0099f33e2db5e1b6ecc43fd6a4e52994",
       "bytes": 13489,
-      "targetBytes": 13489,
+      "targetBytes": 18692,
       "sourceSha256": "21ee0c2b6dcff49115a184552842de53dbda1457c3099156466859a28acbfb5f",
-      "targetSha256": "21ee0c2b6dcff49115a184552842de53dbda1457c3099156466859a28acbfb5f",
-      "evidence": "B"
+      "targetSha256": "95eb8c975b4fac26f50be660bd4c759dfa006958eabb58189e40313000eb7aac",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/route-preflight.test.ts",
@@ -28874,11 +28917,11 @@
       "sourceMode": "100644",
       "gitBlob": "227d18da24659e350cc030e7ee42922eb19a3858",
       "bytes": 61634,
-      "targetBytes": 73821,
+      "targetBytes": 74666,
       "sourceSha256": "8dc50e5f27e1dfc1fe342abccfbca0e68dc4f03fdf1e64d26e8330bb7403bb11",
-      "targetSha256": "4ca9c5817d351863083aaee729ba0e294a73606ca9e409b2b9c8dbb7e87a42a7",
+      "targetSha256": "27a338dc6732ff3b1d5370c9f052eb1d4474189131dca1200bfd4aa1d9040f98",
       "evidence": "B",
-      "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/vendor-compat.ts",
@@ -28886,11 +28929,11 @@
       "sourceMode": "100644",
       "gitBlob": "5b0dbbafba056a32bb96b8fbada6bd0d43994029",
       "bytes": 112202,
-      "targetBytes": 120298,
+      "targetBytes": 122600,
       "sourceSha256": "f2075440476e696dc73c676313107e96bbe8d252f6df66a935b2cde4906fc3bf",
-      "targetSha256": "495a383687d1cb999a04ca4596d54c4389bfe9c85d3c219731ba57c83df6c225",
+      "targetSha256": "70ac9aa80a6e28949a60eb521b08353dcea1341321564be8a4fe2cb9e3dc8abb",
       "evidence": "B",
-      "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/vendor-requirement-entry.test.ts",
@@ -28900,8 +28943,9 @@
       "bytes": 29304,
       "targetBytes": 29304,
       "sourceSha256": "2479377e2e34b59cfe1615999dd53ca02783c897bc2b4206e6fb683a250032c8",
-      "targetSha256": "2479377e2e34b59cfe1615999dd53ca02783c897bc2b4206e6fb683a250032c8",
-      "evidence": "B"
+      "targetSha256": "5b305e4ec068c3e240aabf87088297a29bfe79adc6540d84f8aa208b4337be6c",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/vendor-requirement-entry.ts",
@@ -28911,8 +28955,9 @@
       "bytes": 14157,
       "targetBytes": 14157,
       "sourceSha256": "ac9c6a34ba8ad06cf1c9325dd640a51c162699c56351afdbc45ce14742ebc3d3",
-      "targetSha256": "ac9c6a34ba8ad06cf1c9325dd640a51c162699c56351afdbc45ce14742ebc3d3",
-      "evidence": "B"
+      "targetSha256": "8975cc2512ce97dfa5f1b1777240921bf73949bbdc17fb257129967e39aa17a7",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "packages/video-studio/src/video-pipeline-host-contract.test.ts",
@@ -31631,10 +31676,11 @@
       "sourceMode": "100644",
       "gitBlob": "b02e429d7fc03f60a81a6d733b7e05914afb839b",
       "bytes": 25057,
-      "targetBytes": 25057,
+      "targetBytes": 29600,
       "sourceSha256": "1864db9018fabebd9e25a9c3330471bfb91527a8e201ed62076ee43e2788c9d6",
-      "targetSha256": "1864db9018fabebd9e25a9c3330471bfb91527a8e201ed62076ee43e2788c9d6",
-      "evidence": "B"
+      "targetSha256": "753a333b01079d37da0764adcae482d0b583628acbd8476cf4e4eb739591deed",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/cover-delivery-policy.node-test.mts",
@@ -31741,10 +31787,11 @@
       "sourceMode": "100644",
       "gitBlob": "5fc5c3d4620d7b8dcf052c7344d073d5c676c597",
       "bytes": 15856,
-      "targetBytes": 15856,
+      "targetBytes": 17516,
       "sourceSha256": "ae7109c636626bec9b849d66b9a85a4dc39bbc5f21b82b925eb64aea33cad498",
-      "targetSha256": "ae7109c636626bec9b849d66b9a85a4dc39bbc5f21b82b925eb64aea33cad498",
-      "evidence": "B"
+      "targetSha256": "b36ed2101caee8578a8b6c04da158a23460f957bf44b2efd52d64b89b572a61a",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/edit-cards.mts",
@@ -31774,10 +31821,11 @@
       "sourceMode": "100644",
       "gitBlob": "ccddb8478011aece9d11cd1f39161cf57a86ac09",
       "bytes": 5511,
-      "targetBytes": 5511,
+      "targetBytes": 7954,
       "sourceSha256": "75372ecb23587e3fc279904620f1f38c74c80e7959d215b2153fc72fb3f6765a",
-      "targetSha256": "75372ecb23587e3fc279904620f1f38c74c80e7959d215b2153fc72fb3f6765a",
-      "evidence": "B"
+      "targetSha256": "ecf0c29da73a8bd65146da2cc62a90695c4f9774b1ff8939d707d76622f056b3",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/edit-cover.mts",
@@ -31785,10 +31833,11 @@
       "sourceMode": "100644",
       "gitBlob": "5539bdf75121f62728616f37cbd3d816e1378b62",
       "bytes": 67027,
-      "targetBytes": 67027,
+      "targetBytes": 66961,
       "sourceSha256": "f52553759347159e94c108b009b960bf47a95fe7eebfc1dc9b9190c3ef599dd1",
-      "targetSha256": "f52553759347159e94c108b009b960bf47a95fe7eebfc1dc9b9190c3ef599dd1",
-      "evidence": "B"
+      "targetSha256": "ce44f14ad0c837e761841b38738f55b516297d25066ade9a9702028ffe72df30",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/edit-creative-check.mts",
@@ -31906,11 +31955,11 @@
       "sourceMode": "100644",
       "gitBlob": "c8ddaffabc04fb2b036ce9756c504df17af19ce8",
       "bytes": 74692,
-      "targetBytes": 78701,
+      "targetBytes": 79193,
       "sourceSha256": "c0d8c6a6a4d78080bdaebed98b3c3c20d02a10b6a3e29ae93e66ba5c17cb1b74",
-      "targetSha256": "e643a5c913173653f3830fdbb6d18d997a38fe50050f69fbeec061898c315122",
+      "targetSha256": "d76e09dbba311ec6bb9d784d19d95f10fdd8d54cada708b36bc51565ff40e1af",
       "evidence": "B",
-      "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/edit-probe.mts",
@@ -31940,10 +31989,11 @@
       "sourceMode": "100644",
       "gitBlob": "e4a20f432b226e02beb37cd6de4f7ad95fe533d4",
       "bytes": 3791,
-      "targetBytes": 3791,
+      "targetBytes": 7879,
       "sourceSha256": "b3e9abb91d520750bbdbaee0167a09d7619dbd4b29999f5568821eba7c68f8e2",
-      "targetSha256": "b3e9abb91d520750bbdbaee0167a09d7619dbd4b29999f5568821eba7c68f8e2",
-      "evidence": "B"
+      "targetSha256": "7e5b9ba73f3b373b6d142ffe20b6bff3e64d34e36a788e675776285ed204653b",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/edit-rhythm-director.node-test.mts",
@@ -31951,10 +32001,11 @@
       "sourceMode": "100644",
       "gitBlob": "66aec30ce8e242708c57252f7eb9adde081b61e4",
       "bytes": 10980,
-      "targetBytes": 10980,
+      "targetBytes": 23361,
       "sourceSha256": "85133f013e486088bf5f66db5d2c9cf966ccb83f06f10ead8657925ab9342077",
-      "targetSha256": "85133f013e486088bf5f66db5d2c9cf966ccb83f06f10ead8657925ab9342077",
-      "evidence": "B"
+      "targetSha256": "40e9d7bcc0867d0b55fc98561d7a076d0d842684770465e46769ff563632e9de",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/edit-rhythm-media.node-test.mts",
@@ -32006,10 +32057,11 @@
       "sourceMode": "100644",
       "gitBlob": "165db5e0914688090468180b19e2908ac73eca82",
       "bytes": 10391,
-      "targetBytes": 10391,
+      "targetBytes": 13344,
       "sourceSha256": "2a594f3f200599cd1076c612d34a2b0acc6e2ec9aafa1c25f3d1bdbb0840d081",
-      "targetSha256": "2a594f3f200599cd1076c612d34a2b0acc6e2ec9aafa1c25f3d1bdbb0840d081",
-      "evidence": "B"
+      "targetSha256": "f221c1d0a8910fbe9c1ddc0f40e2bfad8753463aa348fe6f6da6d99e8da32352",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/edit-talk-asr.mts",
@@ -32017,11 +32069,11 @@
       "sourceMode": "100644",
       "gitBlob": "7e2e86183e422763bf33ad4ee799ae5abe9a21d5",
       "bytes": 20051,
-      "targetBytes": 20113,
+      "targetBytes": 20793,
       "sourceSha256": "5b4923a280c36e9ddfae2cd4353669c19898e17dd86aa7d484e0be88908ab91a",
-      "targetSha256": "48e532e4a4d0b989feee1cda1f15976630b661a698c2135cdefee2bcce21abd6",
+      "targetSha256": "016afa377e1518b720fbfe203122a16ce9dfd8682e8e9efa2b600e44a4e4fb84",
       "evidence": "B",
-      "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/edit-talk-cut.mts",
@@ -32029,10 +32081,11 @@
       "sourceMode": "100644",
       "gitBlob": "0e008dfcb7bcb01dce5dddc679ffecf4e8f6cd01",
       "bytes": 13966,
-      "targetBytes": 13966,
+      "targetBytes": 14841,
       "sourceSha256": "2357c0ff2cc1826b0a123b4ffb59ebb2542c036b43e15edb4a323d4e499dba9f",
-      "targetSha256": "2357c0ff2cc1826b0a123b4ffb59ebb2542c036b43e15edb4a323d4e499dba9f",
-      "evidence": "B"
+      "targetSha256": "87630a1ea99e6d16a0a2c7f65195129870c28af8d792b9662fd1992c6e64ff13",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/edit-talk-emotion.mts",
@@ -32040,10 +32093,11 @@
       "sourceMode": "100644",
       "gitBlob": "35c45fc1a43b0a406990a3aac6fe2420b41a747c",
       "bytes": 6737,
-      "targetBytes": 6737,
+      "targetBytes": 7118,
       "sourceSha256": "2f9aa7c3a69b200d2ec6887b90f1306b966810f0258d35330e7d108613562f9f",
-      "targetSha256": "2f9aa7c3a69b200d2ec6887b90f1306b966810f0258d35330e7d108613562f9f",
-      "evidence": "B"
+      "targetSha256": "6d7ffbc2b29bab89030f3e6b67ac59a3b2dfa03050f88d4149b52308a69991c0",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/edit-talk-pipeline.test.ts",
@@ -32051,10 +32105,11 @@
       "sourceMode": "100644",
       "gitBlob": "f66dda635fa0f31d3adafb472261d40fdf400b5c",
       "bytes": 7318,
-      "targetBytes": 7318,
+      "targetBytes": 15112,
       "sourceSha256": "d446ae2142698d84d4772456441e4485ec2964900f74b8f4d6d61f15359ad35f",
-      "targetSha256": "d446ae2142698d84d4772456441e4485ec2964900f74b8f4d6d61f15359ad35f",
-      "evidence": "B"
+      "targetSha256": "abf9ba8b298e87b92693736261294986a77f58f45f225c5481335f40e609f812",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/edit-talk-revise.mts",
@@ -32194,10 +32249,11 @@
       "sourceMode": "100644",
       "gitBlob": "f506f78b92fb11ab15a0e2f44b85c6436558744d",
       "bytes": 44247,
-      "targetBytes": 44247,
+      "targetBytes": 52719,
       "sourceSha256": "dd9801842d91754d95980d8cd591ed70f2f7704fc48c6cb8731013db98c0e3a4",
-      "targetSha256": "dd9801842d91754d95980d8cd591ed70f2f7704fc48c6cb8731013db98c0e3a4",
-      "evidence": "B"
+      "targetSha256": "b0f6b2548276921c133b627f59560dab362e15a6d8de891ee16df4fb1bccdaa6",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/full-chain-film.mts",
@@ -32205,10 +32261,11 @@
       "sourceMode": "100644",
       "gitBlob": "b6c4987d3d54684e25ad757e09d4995463b8661c",
       "bytes": 448035,
-      "targetBytes": 448035,
+      "targetBytes": 518674,
       "sourceSha256": "458ff433bdd50ba8581f15e7d3d0ab6c5436385d74a9ad63ee2ee8e76cb6fc3a",
-      "targetSha256": "458ff433bdd50ba8581f15e7d3d0ab6c5436385d74a9ad63ee2ee8e76cb6fc3a",
-      "evidence": "B"
+      "targetSha256": "b412d12f944f44c0bd47a2f5a9425c35267309f4f9d214f5bac70467de4a841b",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/full-chain-persistent-subtitle.test.mjs",
@@ -32216,10 +32273,11 @@
       "sourceMode": "100644",
       "gitBlob": "40032b62cc8b20d17bdb76f276d824b9c75e9117",
       "bytes": 13226,
-      "targetBytes": 13226,
+      "targetBytes": 45168,
       "sourceSha256": "5c9e34ec3e276fd8cf1c5c887384b059614e4464f145a47a869f1d6f10913181",
-      "targetSha256": "5c9e34ec3e276fd8cf1c5c887384b059614e4464f145a47a869f1d6f10913181",
-      "evidence": "B"
+      "targetSha256": "a754504a5d9e88243115e2ad82de430deffe14ec96738ed4e638078a30d37a8f",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/gate-ledger-report.mts",
@@ -32249,10 +32307,11 @@
       "sourceMode": "100644",
       "gitBlob": "2f0a7fa6400a3f97550d9b1d2ec086ab7958c519",
       "bytes": 3813,
-      "targetBytes": 3813,
+      "targetBytes": 3868,
       "sourceSha256": "a94e55feb1de408149bcd2103e19f56f63504385dc5dec815132a42713f652c2",
-      "targetSha256": "a94e55feb1de408149bcd2103e19f56f63504385dc5dec815132a42713f652c2",
-      "evidence": "B"
+      "targetSha256": "0550ad5dd7ef769d68b993c5913628791827cdb5b4ec0b4ff82b810b94cd95af",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/generation-quality.mjs",
@@ -32260,10 +32319,11 @@
       "sourceMode": "100644",
       "gitBlob": "6eb4f904828c516d5fa77086b6c3abde1530cfbd",
       "bytes": 29366,
-      "targetBytes": 29366,
+      "targetBytes": 37190,
       "sourceSha256": "1484cfb8f2fae9f2506300133cdabf614f832f81f7d50357f08c941d84d3b4cf",
-      "targetSha256": "1484cfb8f2fae9f2506300133cdabf614f832f81f7d50357f08c941d84d3b4cf",
-      "evidence": "B"
+      "targetSha256": "71e8fa7f597ad45be5f429a48838e1a67857248ee44b3eb6d14818564525d863",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/generation-quality.test.mjs",
@@ -32447,10 +32507,11 @@
       "sourceMode": "100644",
       "gitBlob": "5053a51272ad757b864ad36d2282d825bcd6d1b9",
       "bytes": 17563,
-      "targetBytes": 17563,
+      "targetBytes": 18003,
       "sourceSha256": "1ba1e7d3cab47780138de5260cecb3616e81319f1773a4357580b8d845ba7903",
-      "targetSha256": "1ba1e7d3cab47780138de5260cecb3616e81319f1773a4357580b8d845ba7903",
-      "evidence": "B"
+      "targetSha256": "cc450a7aea3b092732b115a28caea85473439cd76ff9d8835fdbe3881287a22f",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/plausibility-probe-plates.mts",
@@ -32601,10 +32662,11 @@
       "sourceMode": "100644",
       "gitBlob": "0d7bc774e8f19e0706b8ca863669364cadab972b",
       "bytes": 14565,
-      "targetBytes": 14565,
+      "targetBytes": 15977,
       "sourceSha256": "340b73f857832907b67e40eb31a2af7ff779ee02db8c92ffe1fc3b67173ebdca",
-      "targetSha256": "340b73f857832907b67e40eb31a2af7ff779ee02db8c92ffe1fc3b67173ebdca",
-      "evidence": "B"
+      "targetSha256": "62940aa13e49303ade8ad6d702e8fc17c7dbc1b38b87c1c9d2b3e8b9430f7377",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/rhythm-edit.test.ts",
@@ -32612,10 +32674,11 @@
       "sourceMode": "100644",
       "gitBlob": "2ed4e73c754befdf2ddd86a4d7d13be195bce021",
       "bytes": 10515,
-      "targetBytes": 10515,
+      "targetBytes": 13754,
       "sourceSha256": "2abe544c6fb6ad98377d498a6d5ed0fbfcc89b30b397b5fd8a1b8f71312b0e41",
-      "targetSha256": "2abe544c6fb6ad98377d498a6d5ed0fbfcc89b30b397b5fd8a1b8f71312b0e41",
-      "evidence": "B"
+      "targetSha256": "c1560dbf0886a63f3c2ca8e6a9bba6765e12ad9b854eda3fa818cdc081ea8641",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "scripts/tools/rhythm-post.mts",
@@ -34576,10 +34639,11 @@
       "sourceMode": "100644",
       "gitBlob": "149b07abe0161d677aabbe28a80f66e475bd91ea",
       "bytes": 10728,
-      "targetBytes": 10728,
+      "targetBytes": 5242,
       "sourceSha256": "fb9a5a622a165c56574df859e825341d2ea54933b48035c2fce71ac0b2bb4774",
-      "targetSha256": "fb9a5a622a165c56574df859e825341d2ea54933b48035c2fce71ac0b2bb4774",
-      "evidence": "B"
+      "targetSha256": "3b2c252b10df6a02e8bba47a3d1622048b42351d64c357e8a2fd5a63f4e7003d",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/hyperreality-system/engines/enhancers/micro-motion-adapter.js",
@@ -34653,10 +34717,11 @@
       "sourceMode": "100644",
       "gitBlob": "6f0ffb405bff4e154b5f9009a28925b2050d37e5",
       "bytes": 37430,
-      "targetBytes": 37430,
+      "targetBytes": 38113,
       "sourceSha256": "e5ba6cc6252fb478c90b20eba771eb1e4f8efe200f2e7cc30db601747d737105",
-      "targetSha256": "e5ba6cc6252fb478c90b20eba771eb1e4f8efe200f2e7cc30db601747d737105",
-      "evidence": "B"
+      "targetSha256": "b9f251cf9a0ea55b4af96296c052a79095c98da0e82ed7a17d086f1fe6d0a70f",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/hyperreality-system/engines/field-quality/field-quality-pipeline.js",
@@ -35678,10 +35743,11 @@
       "sourceMode": "100644",
       "gitBlob": "96916a941de8e23b13f83d01f6331b879f7f9ffd",
       "bytes": 205872,
-      "targetBytes": 205872,
+      "targetBytes": 200513,
       "sourceSha256": "acb46563f99b61babb1156858fb83c083a258b052ff21169d3b3e7d5bddec5cf",
-      "targetSha256": "acb46563f99b61babb1156858fb83c083a258b052ff21169d3b3e7d5bddec5cf",
-      "evidence": "B"
+      "targetSha256": "ba498c746d1dabcc540370f0f268a3e8646cd5658ed9be7dc436011c9acc98e6",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/hyperreality-system/infrastructure/event-bus.js",
@@ -35799,10 +35865,11 @@
       "sourceMode": "100644",
       "gitBlob": "c21fca5736d354815d1d21519cbe23e2f2cf5d49",
       "bytes": 15125,
-      "targetBytes": 15125,
+      "targetBytes": 16202,
       "sourceSha256": "65dc49da3c3c9ba05264496e6595c6d449dae26bcbf523d44ca40567bc09c767",
-      "targetSha256": "65dc49da3c3c9ba05264496e6595c6d449dae26bcbf523d44ca40567bc09c767",
-      "evidence": "B"
+      "targetSha256": "ae48776bb5559c9025c6d179f90d5fc53220af4eff63d4da532be673d38e273e",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/hyperreality-system/shields/llm-gateway/llm-gateway-adapter.js",
@@ -35954,10 +36021,11 @@
       "sourceMode": "100644",
       "gitBlob": "154dfa89c74d8b9d822d124b03f138cf7bbbff35",
       "bytes": 62967,
-      "targetBytes": 62967,
+      "targetBytes": 42176,
       "sourceSha256": "73f79310c85d6214a826d9f62cd58d2d1ccc3ffd5f4ac6e62d7aaa25350ce971",
-      "targetSha256": "73f79310c85d6214a826d9f62cd58d2d1ccc3ffd5f4ac6e62d7aaa25350ce971",
-      "evidence": "B"
+      "targetSha256": "bb08c4920a2f69ada094af1610d33d0dd1e52734c71f761edb5fded07e9a3a13",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/hyperreality-system/skills/hollywood-cinematography/skills-compiled.json",
@@ -35965,10 +36033,11 @@
       "sourceMode": "100644",
       "gitBlob": "5de76b273269ca07888a5e58c6ab258846705b87",
       "bytes": 880973,
-      "targetBytes": 880973,
+      "targetBytes": 1754524,
       "sourceSha256": "d89dd6872f851816f16563f9e81c3261b2ad911dd3ed3324d6478163039be5cb",
-      "targetSha256": "d89dd6872f851816f16563f9e81c3261b2ad911dd3ed3324d6478163039be5cb",
-      "evidence": "B"
+      "targetSha256": "2cb94520dc8ee48d4e32160422b9e084fd7d42f1cff03ad0357334d44f810881",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/hyperreality-system/skills/hollywood-cinematography/skills-index.json",
@@ -35976,10 +36045,11 @@
       "sourceMode": "100644",
       "gitBlob": "a7fcb63ea5510b0ebff43c0924ca5570a6e60e3a",
       "bytes": 53367,
-      "targetBytes": 53367,
+      "targetBytes": 79744,
       "sourceSha256": "dd0b91bb8f14ab744572c2b3c1919a3fdcf4251f08c93ea1089bd43a659bcad1",
-      "targetSha256": "dd0b91bb8f14ab744572c2b3c1919a3fdcf4251f08c93ea1089bd43a659bcad1",
-      "evidence": "B"
+      "targetSha256": "4f7571e8fb5efc7653428f477268b3c7f5351b34fa9a28492e7cc3fb29f8dab8",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/hyperreality-system/skills/hollywood-cinematography/taxonomy.json",
@@ -35987,10 +36057,11 @@
       "sourceMode": "100644",
       "gitBlob": "e816fc01755be69f6b6d0aeae89bf5c74305e2e5",
       "bytes": 5508,
-      "targetBytes": 5508,
+      "targetBytes": 8591,
       "sourceSha256": "486031806599fe623451ce76b2639cbc9c1b3ecb19b2cc8e5211f24adb794e97",
-      "targetSha256": "486031806599fe623451ce76b2639cbc9c1b3ecb19b2cc8e5211f24adb794e97",
-      "evidence": "B"
+      "targetSha256": "2f2d08e261993991bddc86b851aee25281d711c17c2a907a153cba10c22b81cb",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/hyperreality-system/skills/marketing-brief/index.js",
@@ -38781,10 +38852,11 @@
       "sourceMode": "100644",
       "gitBlob": "1dcd103f5afc0ae5b847f93d4cc27f39e35c8054",
       "bytes": 4787,
-      "targetBytes": 4787,
+      "targetBytes": 174,
       "sourceSha256": "d2cc0b828288ecf00d010f0c6b4360636f72b812dd3b6173c63ffc39672f9888",
-      "targetSha256": "d2cc0b828288ecf00d010f0c6b4360636f72b812dd3b6173c63ffc39672f9888",
-      "evidence": "B"
+      "targetSha256": "3124b9cd7432f885741afec77e8cd7a185793f89bf38981eefc800fee91e86f9",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/scripts/compile-skills.js",
@@ -38792,10 +38864,11 @@
       "sourceMode": "100644",
       "gitBlob": "f8b3c1b961f5a1c6a63125d82ed9ed1461b7aa28",
       "bytes": 6526,
-      "targetBytes": 6526,
+      "targetBytes": 9400,
       "sourceSha256": "d16f9aaa446ae62bf48b8abce037fff4aa4ab9ba464151d48ea3a826b514e663",
-      "targetSha256": "d16f9aaa446ae62bf48b8abce037fff4aa4ab9ba464151d48ea3a826b514e663",
-      "evidence": "B"
+      "targetSha256": "d4d42e14b74ecd4b6f9e57611da8359637ce52511f840bd157e9dbc98ff90d24",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/scripts/confirm-pending-check.js",
@@ -38891,10 +38964,11 @@
       "sourceMode": "100644",
       "gitBlob": "718e3cf329a483c53110d2781579d5353ea1f1e9",
       "bytes": 1282,
-      "targetBytes": 1282,
+      "targetBytes": 1068,
       "sourceSha256": "e6a93b177278d0e4bf70d45042477c9cfb4eb192b859f782dfb6629fe6477c7b",
-      "targetSha256": "e6a93b177278d0e4bf70d45042477c9cfb4eb192b859f782dfb6629fe6477c7b",
-      "evidence": "B"
+      "targetSha256": "4b414fafbb4453e1b3885adaea2bc4d3ed55a1eb2ada5a38417200055a8355a0",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/scripts/preflight_check.js",
@@ -38902,10 +38976,11 @@
       "sourceMode": "100644",
       "gitBlob": "a7513f83a71d58c1fded43d39a23ff5ddb7b6a52",
       "bytes": 1568,
-      "targetBytes": 1568,
+      "targetBytes": 348,
       "sourceSha256": "335c4c32dae46e2273f1a0299a2d9717f3cf18fd0f6a55619bbf1fd49cacbd79",
-      "targetSha256": "335c4c32dae46e2273f1a0299a2d9717f3cf18fd0f6a55619bbf1fd49cacbd79",
-      "evidence": "B"
+      "targetSha256": "03946f4c2d560352baf26243c71ab898e93f3ebe46725f186aac0c9cbb347e87",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/scripts/preproduction-gatekeeper.js",
@@ -38968,10 +39043,11 @@
       "sourceMode": "100644",
       "gitBlob": "c621290b9e6f2d4e150ce50f1958aa9e9699aa61",
       "bytes": 4791,
-      "targetBytes": 4791,
+      "targetBytes": 4826,
       "sourceSha256": "6d6a892193736949853ffd4f8807e31be15e256824974026ec7c8c50feb973b8",
-      "targetSha256": "6d6a892193736949853ffd4f8807e31be15e256824974026ec7c8c50feb973b8",
-      "evidence": "B"
+      "targetSha256": "d328db851b834cd07f9572021eb9ccde2c25eb3afdcd10b4b90439dbcd584ce4",
+      "evidence": "B",
+      "adaptation": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     },
     {
       "path": "vendor/supermickey/scripts/version-check.js",
@@ -40349,7 +40425,7 @@
       "evidence": "B"
     }
   ],
-  "targetOwnedFileCount": 112,
+  "targetOwnedFileCount": 146,
   "targetOwnedFiles": [
     {
       "path": "apps/server/src/service/embedded-paths.test.ts",
@@ -40906,16 +40982,16 @@
     {
       "path": "packages/video-studio/src/creative-runtime.test.ts",
       "mode": "100644",
-      "bytes": 36683,
-      "targetSha256": "2334b6d17a313897681510d20237df7d00adb7e4aba85dbc672ed109e10483ad",
+      "bytes": 39516,
+      "targetSha256": "38c26c6c8f7ece29cf221ae6d7f3ce6049204e8724ec2804ccac7fbbc47f1979",
       "evidence": "B",
       "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
     },
     {
       "path": "packages/video-studio/src/creative-runtime.ts",
       "mode": "100644",
-      "bytes": 69497,
-      "targetSha256": "0d7a269fdcae05bbd6b1d0650c50070e7bea54f43bfadfbf007a9384aa221f51",
+      "bytes": 71377,
+      "targetSha256": "b99a56bff0bfd51f061d1a6b8fd542e6051e65db386d085063496e20e8e9a338",
       "evidence": "B",
       "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
     },
@@ -41246,6 +41322,278 @@
       "targetSha256": "1595b6fe09da73ba63b9c9bb734ff6b81cb76adf8d52e5574b94b9d29e24c903",
       "evidence": "B",
       "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
+    },
+    {
+      "path": "apps/web/src/extensions/ai-video/components/FilmReview.tsx",
+      "mode": "100644",
+      "bytes": 3395,
+      "targetSha256": "fe9a37f29c5f7e467ebf5e3f3e4403d23c9e78589bb9971bed3f251540eaaa6e",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "apps/web/src/extensions/ai-video/tests/film-review-levels.test.ts",
+      "mode": "100644",
+      "bytes": 2599,
+      "targetSha256": "16a0c8adca5fc659a16d74d66b0fb4f56f8946b5337649122f3b55f2b4e286b1",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "apps/web/src/extensions/ai-video/tests/film-review.test.tsx",
+      "mode": "100644",
+      "bytes": 10158,
+      "targetSha256": "f8dd8e39cf7441db652b10e0cea08bbde18408bef2de8d10568305bc4e3a0399",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "apps/web/src/extensions/ai-video/tests/review-navigation.chrome.mjs",
+      "mode": "100644",
+      "bytes": 10562,
+      "targetSha256": "6fa05d685c5ed46d6beca483835fe7679340d830631cb980a835b3bb3aa83e6f",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "apps/web/src/shell/SideNav.css",
+      "mode": "100644",
+      "bytes": 941,
+      "targetSha256": "164d21ae9d735b1f4cc4ac7ed0307104f3b344f81a709854b6b7cc6a850212cb",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "bundles/ai-video/connectors/post-bridge/film-clock.d.mts",
+      "mode": "100644",
+      "bytes": 1042,
+      "targetSha256": "d05e20ace18ab11e612a2fb1cfa341596035e5333b4420c5c1f24b27d537e69e",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "bundles/ai-video/connectors/post-bridge/film-clock.mjs",
+      "mode": "100644",
+      "bytes": 6378,
+      "targetSha256": "d10bd38e361a3cc358736678527fb9c49e0e36723dd3f87edf2ee9842e1f9456",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "packages/video-studio/src/cinematic-director-integration.test.ts",
+      "mode": "100644",
+      "bytes": 46424,
+      "targetSha256": "534485dafd3ec4b9d4ab821692bc5d63c5fe7355a1cdbf0396a20ac38ccaf83c",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "packages/video-studio/src/film-review/player.d.mts",
+      "mode": "100644",
+      "bytes": 1009,
+      "targetSha256": "3a3f1aae8b6a56e05f6459e801489b07622fb06226431d11c55f5de53fbe7950",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "packages/video-studio/src/film-review/player.mjs",
+      "mode": "100644",
+      "bytes": 27533,
+      "targetSha256": "2351533b921af211b83f0b85cfce23acebb039fb3e5b1a2f1795c9f6115d8b11",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "packages/video-studio/src/frame-cadence.test.ts",
+      "mode": "100644",
+      "bytes": 1574,
+      "targetSha256": "f704bc990e3db61c2ca6e741cd677a0b4e9694294fbe7747c25d50828d05ab35",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "packages/video-studio/src/frame-cadence.ts",
+      "mode": "100644",
+      "bytes": 2827,
+      "targetSha256": "2f2db3c036782d82194ccfcc3be33236c8a1ff22f8bab17dbbae22a36ec9228a",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "packages/video-studio/src/reference-anchor-contract.test.ts",
+      "mode": "100644",
+      "bytes": 3512,
+      "targetSha256": "7d844ce51e98c23b4eee67c98b13066acc7b3f5f67bb23c94f052179a34939ae",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "packages/video-studio/src/reference-anchor-contract.ts",
+      "mode": "100644",
+      "bytes": 7354,
+      "targetSha256": "a360ca06d195c55fbc2593e4460f01ae9822ae1228176f5490f58f7a1207cf88",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/edit-film-review.node-test.mts",
+      "mode": "100644",
+      "bytes": 9983,
+      "targetSha256": "f7cd6095d0075bb4aaca9876dc30544c12c67d70fc73dd2576ca90eee64bc2e5",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/film-clock.test.mjs",
+      "mode": "100644",
+      "bytes": 11957,
+      "targetSha256": "906316005fa68759ba22c956b71e016c9cd576fa0b7f3bf11968f9cca6255f30",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/film-cover-burn.node-test.mts",
+      "mode": "100644",
+      "bytes": 10431,
+      "targetSha256": "bb865f23ff4fc0bafcf798d6ec6eabd341b707dcd47fb4ccb0d116a6d4cb05c0",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/film-cover-proof.node-test.mjs",
+      "mode": "100644",
+      "bytes": 7353,
+      "targetSha256": "e926c327fa8581f667e5637ce5818c081900e9f7e93b91d11d3620739ac1fa37",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/film-cover-subtitles.node-test.mjs",
+      "mode": "100644",
+      "bytes": 9356,
+      "targetSha256": "cf75ddded015a2a4442c2ba7e65ef7ee44a548d23b854ed6a24e263c7ac39937",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/film-review.node-test.mts",
+      "mode": "100644",
+      "bytes": 7956,
+      "targetSha256": "daa7b8b1c0b1df6c1e3c9d287c1d68e6d6833154eefa41de5b8f54fac89113ae",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/full-chain-post-native.test.mjs",
+      "mode": "100644",
+      "bytes": 9084,
+      "targetSha256": "c6198c9858628f136fb6c5b20b4a6672acff782e0f69f96f268772a0a3fd2911",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/lib/edit-film-review.mts",
+      "mode": "100644",
+      "bytes": 7253,
+      "targetSha256": "129046ecd94ee87429a7e10ed00537120d0d00c3530e34213b25b6dd70f7380c",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/lib/film-cover-burn.mts",
+      "mode": "100644",
+      "bytes": 13001,
+      "targetSha256": "6736b52fcc1eb63ccfdf5de2e735546c49afaff95878a4796260c6e44ec2145f",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/lib/film-cover-proof.mjs",
+      "mode": "100644",
+      "bytes": 10034,
+      "targetSha256": "4cdfedc8bc99f11eaab16b6b1e587d7681c295b089019b69f8900d5f63930e20",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/lib/film-cover-subtitles.mjs",
+      "mode": "100644",
+      "bytes": 8769,
+      "targetSha256": "81628e9453ddb32d4c4309e316b7fa04a5018153b58fff04082ad1d2e83a9ad2",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/lib/film-evidence.mjs",
+      "mode": "100644",
+      "bytes": 6498,
+      "targetSha256": "5a1c3bff32681c85884e07e00fad1d668784526dfeb1edc0d778173dc34435b9",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/lib/film-evidence.test.mjs",
+      "mode": "100644",
+      "bytes": 2846,
+      "targetSha256": "8cd32c41c22df3f8d12d091a01d58fa0edf2e980b99ffef4196dea742b928e27",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/lib/film-review.mts",
+      "mode": "100644",
+      "bytes": 9070,
+      "targetSha256": "5cbbc28751038b0db939f910f582141ed569abc6d76d6fcd824ca7ac80bd863d",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "scripts/tools/lib/service-film-receipt.mts",
+      "mode": "100644",
+      "bytes": 7728,
+      "targetSha256": "249a1b4c48704c267cfe0c3875a8558ac5d1ec232146cbe66d60c0dced625868",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "vendor/supermickey/hyperreality-system/skills/hollywood-cinematography/cinematic-actions.js",
+      "mode": "100644",
+      "bytes": 40393,
+      "targetSha256": "6b8f88c9d26e4cb82818b45c704bcdf5a53eb841698918d2dec65894b8a6d087",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "vendor/supermickey/hyperreality-system/skills/hollywood-cinematography/shot-intent.js",
+      "mode": "100644",
+      "bytes": 11703,
+      "targetSha256": "29009ac253927d54e71d771d9313b7e557f604a58891e4af6f5a0db2fc715b29",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "vendor/supermickey/scripts/compile-skills.test.js",
+      "mode": "100644",
+      "bytes": 4077,
+      "targetSha256": "c4eb79e840441b23006913be5b7fd32216cb0670bd2e7b1e02e7336ce0c83e08",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "vendor/supermickey/scripts/package.json",
+      "mode": "100644",
+      "bytes": 35,
+      "targetSha256": "7d38de102f9d211b8a221ab5943610473c4b23aeee36e9a9cf0e22848e04b9d4",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
+    },
+    {
+      "path": "vendor/supermickey/scripts/skill-lifecycle-report.test.js",
+      "mode": "100644",
+      "bytes": 1449,
+      "targetSha256": "e76a0ba6a05b8c38f6a9443b79c930f828a738ac825380ba344e4fc36bd7a625",
+      "evidence": "B",
+      "reason": "Adapt cinematography, creative intent, opening, dialogue, timing, plausibility, aspect ratio, cover, post-production and film review to the existing embedded engine. Check private compiler receipts without claiming a camera plan. Preserve native authorization, routing, asset selection and distribution."
     }
   ]
 }

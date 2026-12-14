@@ -415,6 +415,8 @@ export class CreativeRuntime {
   private titleShotId: string | undefined;
   private productionStarted = false;
   private compiledVerified = false;
+  private phase3EvidenceHash?: string;
+  private fieldVerificationHash?: string;
   constructor(options: CreativeRuntimeOptions) {
     assertCreativeContract(options.contract);
     if (options.contract.feasibility.status !== "feasible") fail("CREATIVE_CONTRACT_NOT_READY", "facts or feasibility are not ready");
@@ -769,6 +771,7 @@ export class CreativeRuntime {
     const blueprint = object(state.adaptedBlueprint, "adapted blueprint");
     const sources = (state.shots as unknown[]).map(value => snapshot(object(value, "source shot")));
     this.sources.clear(); this.accepted.clear(); this.planned.clear(); this.compiledVerified = false;
+    this.phase3EvidenceHash = this.fieldVerificationHash = undefined;
     for (const source of sources) {
       const id = String(source.shotId ?? source.shot_id ?? "");
       if (!id || this.sources.has(id)) fail("CREATIVE_SHOT_ID_INVALID", "missing or duplicate native id");
@@ -940,6 +943,7 @@ export class CreativeRuntime {
     stages.phase3Fusion = { status: "passed", executor: CREATIVE_EXECUTOR_VERSION, contractHash: this.contract.hash,
       shotHashes: irs.map(shot => ({ id: shot.id, sourceHash: shot.sourceHash, outputHash: creativeHash(shot) })),
       telemetry };
+    this.phase3EvidenceHash = creativeHash(stages.phase3Fusion);
     result.stages = stages;
     const output = { success: true, shots: outputs, result, timing: 0 };
     await this.options.completeStage?.("phase3", snapshot(output)); return output;
@@ -1043,13 +1047,38 @@ export class CreativeRuntime {
     if (!this.compiledVerified) fail("CREATIVE_STAGE_UNVERIFIED", "compiled verification did not complete");
     this.assertCompiledShots(shots);
   }
+  /** Only this live executor can attest to its two stage receipts and both handoff arrays. */
+  async verifyDirectorHandoff(value: unknown): Promise<void> {
+    await this.assertCurrent();
+    const production = object(value, "director handoff"), stages = object(production.stages, "production stages");
+    if (!this.compiledVerified || !this.accepted.size || !this.phase3EvidenceHash || !this.fieldVerificationHash
+      || creativeHash(stages.phase3Fusion ?? null) !== this.phase3EvidenceHash
+      || creativeHash(stages.creativeFieldVerification ?? null) !== this.fieldVerificationHash
+      || Object.hasOwn(stages, "skillPrematch")) {
+      fail("CREATIVE_DIRECTION_UNVERIFIED", "creative stage receipts changed or conflict with a camera plan");
+    }
+    for (const values of [production.shots, production.prompts]) {
+      this.assertCompiledShots(values);
+      for (const row of values as Recordish[]) {
+        const ir = this.accepted.get(String(row.shotId));
+        const compiler = { version: CREATIVE_EXECUTOR_VERSION, contractHash: this.contract.hash, promptHash: creativeHash(row.prompt) };
+        if (!ir || creativeHash(row._workloomCreativeShot ?? null) !== creativeHash(ir)
+          || creativeHash(row._workloomCreativeCompiler ?? null) !== creativeHash(compiler)
+          || ["_workloomSkillPlan", "_cinematicDirectives", "_workloomFusion", "_skillMatched"].some(key => Object.hasOwn(row, key))) {
+          fail("CREATIVE_DIRECTION_UNVERIFIED", "missing, changed or mixed creative shot evidence");
+        }
+      }
+    }
+  }
   async verifyCompiledPhase(stateValue: unknown): Promise<Recordish> {
     await this.options.beginStage?.("phase3.5"); await this.assertCurrent();
     const state = object(stateValue, "compiled field verification"), shots = state.shots;
     this.assertCompiledShots(shots);
     const result = object(state.result, "compiled result");
-    object(result.stages, "compiled stages").creativeFieldVerification = { status: "passed", executor: CREATIVE_EXECUTOR_VERSION,
+    const stages = object(result.stages, "compiled stages");
+    stages.creativeFieldVerification = { status: "passed", executor: CREATIVE_EXECUTOR_VERSION,
       contractHash: this.contract.hash, semanticReview: "pending-existing-G6-G7" };
+    this.fieldVerificationHash = creativeHash(stages.creativeFieldVerification);
     const output = { success: true, shots, result, timing: 0 };
     await this.options.completeStage?.("phase3.5", snapshot(output));
     await this.options.beginStage?.("final");
