@@ -9,7 +9,7 @@ export const DEEPSEEK_REQUEST_BODY_LIMIT_BYTES: number;
 export const DEEPSEEK_IMAGE_LIMIT_BYTES: number;
 export const DEEPSEEK_TOKENIZER_SHA256: string;
 export const DEEPSEEK_TOKENIZER_SOURCE: string;
-export const DEEPSEEK_INPUT_TOKEN_BASIS: "deepseek-v4.1-1017-public-prompt-plus-host-margin/v1";
+export const DEEPSEEK_INPUT_TOKEN_BASIS: "deepseek-v4.1-1214-public-prompt-plus-host-margin/v1";
 export function getDeepSeekTokenizer(): Promise<Tokenizer>;
 export function countDeepSeekTokens(text: string): Promise<number>;
 export function renderDeepSeekPrompt(input: DeepSeekWindowOptions): { prompt: string; imageCount: number };

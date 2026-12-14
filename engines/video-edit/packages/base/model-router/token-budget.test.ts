@@ -31,7 +31,7 @@ describe("DeepSeek token budget", () => {
     expect(() => deepSeekInputTokenBudget(1.5)).toThrow("DEEPSEEK_OUTPUT_BUDGET_INVALID");
   });
 
-  it("matches the pinned official 1017 reference prompt for chat, vision, history, tools and schema", () => {
+  it("matches the pinned official 1214 reference prompt for chat, vision, history, tools and schema", () => {
     const cases: Array<{ options: DeepSeekWindowOptions; hash: string }> = [
       { options: { messages: [{ role: "user", content: "连续完整镜头：张雪 820RR-RC / café" }] },
         hash: "3cdc1881983c849b5a0229f7cec499281511fb9a1de343da37445bce54e5c19a" },

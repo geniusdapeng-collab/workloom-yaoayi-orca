@@ -23114,9 +23114,9 @@
       "sourceMode": "100644",
       "gitBlob": "6ed289e31fc9fe7945bd446a1b207a9aca493e5a",
       "bytes": 547,
-      "targetBytes": 1196,
+      "targetBytes": 1234,
       "sourceSha256": "f678388b4bfa476957bd4526d20e66c2f56cba0c75ddac455ab48a780408e9de",
-      "targetSha256": "bb027d6a3fdf35cbcad2050bf754a2cb637d6c916c1ecfde8634dfa65f0b4c1d",
+      "targetSha256": "88b076fb345fbb57f9855b83df551b104e8e527556ce13a9db427a7df9124ca9",
       "evidence": "B",
       "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
     },
@@ -23354,7 +23354,7 @@
       "bytes": 1232,
       "targetBytes": 5076,
       "sourceSha256": "a6af00b139fb328be06b352c14ce2b0f939dedcfc7ac55888c7504600ced4743",
-      "targetSha256": "04ce5b4e9479ec25fb9b351c91121a106e79c8d3c0cf89f649e02d21d7a14515",
+      "targetSha256": "e1703a709fe949c83a36caf925ff580c663be936f374a7768d60e0457e112ee1",
       "evidence": "B",
       "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
     },
@@ -23366,7 +23366,7 @@
       "bytes": 8752,
       "targetBytes": 3970,
       "sourceSha256": "df609d9ed73f8a2f0dab7a227ef2291aff277cca087603c43987ff7e3270b074",
-      "targetSha256": "da1298f16877b36def65b6e580a318213bf7314a33ec1f840115282b5402f64a",
+      "targetSha256": "2d0a3b02233e59a2f1c9d5a1f73840164b99a993d92b0c6f74429c3e85739051",
       "evidence": "B",
       "adaptation": "PengManager host integration preserved during the 2026-10-31 upgrade to WorkLoom-video-edit a544ab8b068790bfb14b7977efc81b33897fc9de; exact target bytes are listed here for runtime verification."
     },
@@ -40828,7 +40828,7 @@
       "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
     },
     {
-      "path": "packages/base/model-router/assets/deepseek-v4.1-1017.LICENSE",
+      "path": "packages/base/model-router/assets/deepseek-v4.1-1214.LICENSE",
       "mode": "100644",
       "bytes": 1064,
       "targetSha256": "1c8f573e830ca9b3ebfeb7ace1823146e22b66f99ee223840e7637c9e745e1c7",
@@ -40839,7 +40839,7 @@
       "path": "packages/base/model-router/deepseek-window.d.mts",
       "mode": "100644",
       "bytes": 953,
-      "targetSha256": "2ac1a990a4fd88a3903fdd6663a0017a1c7d34a29c245a5de7f5d24993b3e69b",
+      "targetSha256": "4210bab2b8248b685c882bf53325ee15da231618329b59eca50960aa716eb5cd",
       "evidence": "B",
       "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
     },
@@ -40847,7 +40847,7 @@
       "path": "packages/base/model-router/deepseek-window.mjs",
       "mode": "100644",
       "bytes": 12536,
-      "targetSha256": "f12eb903c96151028eccd8bb425d5defe43bd876665a48fd42961d5f0a581970",
+      "targetSha256": "2cbcf239b72a989cc87911829d48a69e1cd8091d2f32c6c79aa7426e48d32b4c",
       "evidence": "B",
       "reason": "PengManager host-owned runtime integration, capability, test, documentation, asset, or tool file retained across the full upstream rebind."
     },

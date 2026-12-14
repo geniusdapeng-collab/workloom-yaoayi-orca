@@ -18,7 +18,7 @@ export {
 } from "./deepseek-window.mjs";
 
 export const DEEPSEEK_FLASH_MODEL_ID = "deepseek-flash" as const;
-export const TEXT_PRIMARY_REGISTRY_VERSION = "2026-11-03.1" as const;
+export const TEXT_PRIMARY_REGISTRY_VERSION = "2026-12-14.1" as const;
 export const TEXT_PRIMARY_POLICY_VERSION = "2026-10-30.1" as const;
 
 /** @deprecated Legacy compatibility only. New dispatches use the maximum legal window. */

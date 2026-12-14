@@ -60,7 +60,7 @@ macOS 默认私有目录为 `~/Library/Application Support/YaoAyiORCA/video-runt
 
 模型供应商配置从当前进程环境取得。原生向导保存模型设置时会真实试调，但完整视频运行时把 `WORKLOOM_ENV_PERSIST_MODE` 固定为 `process-only`：配置仅在当前后端进程生效，不写 `.env`。重启后必须重新提供模型配置，且历史试调事件不能替代当前进程的成功试调证明。
 
-文本生成与评审统一解析到 `deepseek-flash`（当前版本 `DeepSeek-V4.1-Flash-1017`，1,048,576-token 上下文、393,216-token 最大输出）。每个请求用仓内固定的官方 tokenizer 计算完整输入，再申请模型与上下文允许的最大输出；不得继续使用固定 8K/16K 或字符阈值。预生产与评审场景默认启用 `high` 思考，严格字段变换默认关闭思考，部署级 `LLM_THINKING_TYPE` 只作经审查的全局回滚开关。空 `content`、`finish_reason=length`、错误模型身份、缺失 usage、JSON 结构非法或跨供应商降级都按失败关闭。
+文本生成与评审统一解析到 `deepseek-flash`（当前版本 `DeepSeek-V4.1-Flash-1214`，1,048,576-token 上下文、393,216-token 最大输出）。每个请求用仓内固定的官方 tokenizer 计算完整输入，再申请模型与上下文允许的最大输出；不得继续使用固定 8K/16K 或字符阈值。预生产与评审场景默认启用 `high` 思考，严格字段变换默认关闭思考，部署级 `LLM_THINKING_TYPE` 只作经审查的全局回滚开关。空 `content`、`finish_reason=length`、错误模型身份、缺失 usage、JSON 结构非法或跨供应商降级都按失败关闭。
 
 原生“启用真实模式”仍检查当前经营主体、岗位、围栏、技能、装配与模型证明；已有 `dataMode=real` 字段本身不会通过该门槛。模型凭据不进入源码、浏览器 HTML 或完整日志；原生事件只保留原有脱敏掩码。
 
